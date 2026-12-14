@@ -15,6 +15,69 @@ header — typically author-derived and **UNVERIFIED** as an empirical model.
 
 > **In plain terms —** these status words are a promise, not a warning label: *Derived* means it was actually proven from the stated axioms; *Conjectured* means the author's honest best guess — plausible, but not yet proven; *Refuted* means the author checked a strong version of the claim and it did not survive, and says so instead of quietly dropping it; *UNVERIFIED* means no outside test has been run against it yet. A note that says "Refuted" about its own headline is doing its job, not failing at it.
 
+## PRINCIPIA OBSERVATORIS — TLICA × SUCC (2026-12-14)
+
+- [Research dossier](principia_observatoris_cucc_2026-12-14/README.md) — common marked observer carrier, complementary reports, objective quotient, Haar information ledger, hidden-state dynamics, time-dependent identity geometry, reflexive control and semantic transport. Conditional mathematical deductions and finite synthetic controls; human-mechanism hypotheses remain UNVERIFIED. Frozen foundation unchanged. Includes [Astra integration handoff](principia_observatoris_cucc_2026-12-14/ASTRA_HANDOFF.md).
+
+## Compartmentalization as nucleation — growth into connected, corrigible frames (2026-11-05)
+
+- [COMPARTMENTALIZATION_AS_NUCLEATION_2026-11-05.md](one_ring_thousand_dominoes_2026-10-21/COMPARTMENTALIZATION_AS_NUCLEATION_2026-11-05.md)
+  — **Author-originated metaphor:** a compartment is a useful nucleation seed, not the final bubble.
+  Integrate by growing explicit, corrigible interfaces between viable local frames, preserving
+  real boundaries, conflicts, and source provenance instead of forcing global uniformity.
+  Extends Cookbook Recipe 004 and the One Ring dossier; includes a conditional finite
+  signed-cycle criterion, a counterexample to naive local-to-global satisfiability, and
+  a pre-registered-style comparative probe. **Research-tier; human mechanism
+  CONJECTURED / UNVERIFIED; frozen foundation and application canon unchanged.**
+
+## Affective Yoneda — partner-specific relational meaning (2026-11-07)
+
+- [Affective Yoneda research dossier](affective_yoneda_2026-11-07/README.md) — the author's Alice/Bob insight about context-specific inside jokes as a candidate **restricted-Yoneda** phenomenon. Includes [typed semantic transport and a finite graph-probe theorem](affective_yoneda_2026-11-07/FORMALISM.md), a [claim ledger and hostile transfer probes](affective_yoneda_2026-11-07/CLAIM_LEDGER_AND_PROBES.md), and [common-ground prior art/handoff](affective_yoneda_2026-11-07/SOURCES_AND_HANDOFF.md). **Research-tier, no foundation change**: categorical toy theorem disclosed; interpersonal reconstruction and predictive advantage **CONJECTURED / UNVERIFIED**.
+
+## JEPA positive views, osmotic imprinting, and active toolkit learning (2026-11-10)
+
+- [jepa_positive_views_2026-11-10/](jepa_positive_views_2026-11-10/README.md)
+  — **Positive-view geometry as a candidate bridge between osmotic proto-patterns
+  and explicit verification-tool acquisition**. Reads Balestriero–LeCun's 2026 JEPA
+  theorem with its exact finite-world / shared-positive / spectral limitations;
+  keeps ambient association, valid positive-pair training, and demonstrated tool
+  access as three separate objects. Connects the frozen substrate and focus
+  apparatus to the existing grokking and frame-scattering dossiers without
+  modifying the foundation. Includes a [complete factorial probe protocol](jepa_positive_views_2026-11-10/PROBE_PROTOCOL.md),
+  [claim ledger](jepa_positive_views_2026-11-10/CLAIM_LEDGER.md),
+  and [source/provenance audit](jepa_positive_views_2026-11-10/SOURCES.md).
+  **Research-tier; computational bridge CONJECTURED / UNVERIFIED; no experiments run.**
+
+## Trust and the contact–integration loop — κ and ρ developing φ capacities (2026-11-12)
+
+- [trust_kappa_rho_phi_2026-11-12/](trust_kappa_rho_phi_2026-11-12/README.md)
+  — **Author-seeded research dossier** preserving the proposal that contextual contact supplies
+  signal/object-persistence relations while integrated interpretation shapes habitual action and
+  future attention; their feedback develops verification capacities and toolkit-relative φ.
+  Trust is proposed as a scoped operating relation affecting interpretation, inquiry, and action,
+  with a separate power/phenomenology analysis. Includes [author corrections](trust_kappa_rho_phi_2026-11-12/AUTHOR_SEED.md),
+  [formalism and probes](trust_kappa_rho_phi_2026-11-12/FORMALISM_AND_PROBES.md), an
+  [exact finite witness](trust_kappa_rho_phi_2026-11-12/finite_witness.py),
+  [claim ledger](trust_kappa_rho_phi_2026-11-12/CLAIM_LEDGER.md),
+  [source reconciliation](trust_kappa_rho_phi_2026-11-12/SOURCES_AND_RECONCILIATION.md), and
+  [integration handoff](trust_kappa_rho_phi_2026-11-12/INTEGRATION_HANDOFF.md).
+  The appended [imprinting and social-scaffolding analysis](trust_kappa_rho_phi_2026-11-12/IMPRINTING_AND_SOCIAL_SCAFFOLDING.md)
+  connects contact-driven osmotic development, a conditional ideal-observer limit, and
+  inherited environments that ease transport of useful models and errors alike.
+  **Research-tier; human mechanisms CONJECTURED / UNVERIFIED; no universal scalar product law,
+  new foundation coordinate, or novelty claim.** Executed checks and their limits are recorded in
+  [validation](trust_kappa_rho_phi_2026-11-12/VALIDATION.md). Frozen foundation unchanged.
+
+## Programmable agency control (2026-12-01)
+
+- [Programmable behavioral machines as epistemic instruments](programmable_agency_control_2026-12-01.md) — R0 computational research proposal, CONJECTURED/UNVERIFIED; no amendment to the frozen foundation or claim of consciousness.
+
+
+## Negotiated Synthetic Personas — TLICA × MINERVA causal self-model (2026-11-20)
+
+- [Research bridge](persona_consent_causal_self_2026-11-20/README.md) — scoped translation of κ/contact, ρ/integration, φ/toolkit discrimination, σ/source-map adequacy, μ/probe availability, affect/focus and consent into a host-managed character with dynamic state, explicit conversational agreement and non-authority-preserving character design.
+- [Preregistered falsifiers and claim ledger](persona_consent_causal_self_2026-11-20/PROBES_AND_LEDGER.md) — adversarial conversational preference elicitation, history collisions, relational transfer, in-character consistency, memory/consent separation, action permissions and optional neural intervention ablations. **Research proposal only, not a new foundation theorem or proof of synthetic consciousness.**
+
 ## Frame scattering and osmotic imprinting — weak-edge response to world noise (2026-10-22)
 
 - [FRAME_SCATTERING_OSMOTIC_IMPRINTING_2026-10-22.md](tlica_higgs_phenomenological_mass_2026-10-21/FRAME_SCATTERING_OSMOTIC_IMPRINTING_2026-10-22.md) — TLICA-HIGGS continuation connecting observer-indexed orientation, finite focus, weak-edge sensitivity, and the foundation's osmotic imprinting. Includes an exact expected-value result for stochastic ambient co-occurrences, a focus-selection asymmetry example, a separate slow learning vertex with a classical covariance loop, a [source-editable diagram](tlica_higgs_phenomenological_mass_2026-10-21/frame_scattering_imprinting.svg), and a [21-test Python witness](tlica_higgs_phenomenological_mass_2026-10-21/frame_scattering_imprinting_witness.py). All new human-mechanism claims **CONJECTURED / UNVERIFIED**; mathematical tests limited to the finite toy; foundation unchanged.
