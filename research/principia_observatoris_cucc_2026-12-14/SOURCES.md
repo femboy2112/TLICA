@@ -45,12 +45,12 @@ These links are review entry points. Pinned heads below are the metadata inspect
 | [18](https://github.com/femboy2112/TLICA/pull/18) | Affective Yoneda | cc5a3c49cde52dbf1cea3c6d0dee199c8e0270cc |
 | [19](https://github.com/femboy2112/TLICA/pull/19) | Positive-view JEPA | 865f2e93cd80deb4e0e0f6a221f70348c7320267 |
 | [20](https://github.com/femboy2112/TLICA/pull/20) | Trust, osmotic and social learning | b562ec788df1bb35a3ff5bcb434d07148fa062c2 |
-| [21](https://github.com/femboy2112/TLICA/pull/21) | Negotiated synthetic persona / consent | da0af0a89892271842f8d57a9d7a2097e1c1f17d |
+| [21](https://github.com/femboy2112/TLICA/pull/21) | Negotiated synthetic persona / consent | da0af0a89892271842f8d57a9d7a2097e1c1f17b |
 | [22](https://github.com/femboy2112/TLICA/pull/22) | Reciprocal shared ground | 3a102cba58e75b5b45f1c122f94ef9e25c9facea |
-| [23](https://github.com/femboy2112/TLICA/pull/23) | Minerva T1 epistemic instrument | re-fetch |
+| [23](https://github.com/femboy2112/TLICA/pull/23) | Minerva T1 epistemic instrument | c58d6b734675d786133cec59903c15dbbb2b6307 |
 | [24](https://github.com/femboy2112/TLICA/pull/24) | Minerva T2 status lattice | 7920733a8b92ebb6df3cd3340e5c45bd1be93b07 |
-| [25](https://github.com/femboy2112/TLICA/pull/25) | Minerva T3 Being invariants | re-fetch |
-| [26](https://github.com/femboy2112/TLICA/pull/26) | Minerva T4 base/sub-Being | re-fetch |
+| [25](https://github.com/femboy2112/TLICA/pull/25) | Minerva T3 Being invariants | 5b6780978d50148e3b0b854bfc6aed50f9f0eaf8 |
+| [26](https://github.com/femboy2112/TLICA/pull/26) | Minerva T4 base/sub-Being | c1dce1d391991343b9af2cf1b2f4a9dc9a709647 |
 | [27](https://github.com/femboy2112/TLICA/pull/27) | Minerva T5 mutation tests | 90dd57ca78a89701990d432092d02f5da1bded9d |
 | [28](https://github.com/femboy2112/TLICA/pull/28) | Grokking Abiogenesis; SUCC [companion](https://github.com/femboy2112/SUCC/blob/677c69b596813486fea59d65d84c8615722ac601/research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md) | 0874ff74d583be2be68a44f795a27da2fbc97320 |
 | [29](https://github.com/femboy2112/TLICA/pull/29) | Programmable agency and epistemic instruments | 11db392ac01057a10d1ab259a4d5634ad684dbf9 |
