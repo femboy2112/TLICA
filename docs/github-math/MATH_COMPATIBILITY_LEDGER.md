@@ -113,3 +113,21 @@ Assistant observations in GitHub's desktop repository preview. The count in the 
 | Coordination, f09abf9 | Nested extrema, cycle lengths, ceiling and error fraction | Visual sample of E3–E4 confirmed the direction of the tolerance test, factor of two and final denominator. |
 
 Coverage is specific to these repository pages. Human review, Android, rendered wiki, PR comment and alternate browser surfaces remain UNVERIFIED. No universal ban or new macro follows.
+
+## 2026-12-14 · Principia Hemisphaeriorum
+
+Desktop GitHub repository preview at [26b8f6d](https://github.com/femboy2112/TLICA/commit/26b8f6d0e8dcd43aba2984fd1cef7d56d276e00a), the first review commit of [#33](https://github.com/femboy2112/TLICA/pull/33). The seven articles had 700 math renderers with 700 math elements, matching the per-file inline and fenced source counts. No literal dollar remnants, missing math children, MathML error nodes or visible parser warnings were detected in those articles.
+
+[Immutable preview URLs](hemispheres-render-review.json)
+
+| Chapter | Elements | Review beyond the count |
+| --- | ---: | --- |
+| [Bifurcationis](../../research/principia_hemisphaeriorum/BIFURCATIO.md) | 254 | Visual sample of the scaled evolution, negative cubic, slow prefactor, and D3 strict bound with different numerator and denominator offsets. |
+| [Bridge](../../research/principia_hemisphaeriorum/BRIDGE.md) | 76 | Visual sample of the squared optimum, negative cross term on the opposed branch, comparison threshold and example costs. |
+| [Imprinting](../../research/principia_hemisphaeriorum/IMPRINTING.md) | 119 | Rendered article scan. |
+| [Societatis](../../research/principia_hemisphaeriorum/SOCIETAS.md) | 105 | Rendered article scan. |
+| [Hemisphaeriorum](../../research/principia_hemisphaeriorum/HEMISPHAERIORUM.md) | 18 | Rendered article scan. |
+| [Reconciliationis](../../research/principia_hemisphaeriorum/RECONCILIATIO.md) | 59 | Visual sample of R4's strict drift condition and boundary. |
+| [Verificationis](../../research/principia_hemisphaeriorum/VERIFICATIO.md) | 69 | Visual sample of all three aligned rows, checking current versus updated indices and denominators. |
+
+These assistant observations cover one repository surface and selected semantic spot checks. They leave human certification, exhaustive visual review, mobile, wiki and PR body rendering unverified.
