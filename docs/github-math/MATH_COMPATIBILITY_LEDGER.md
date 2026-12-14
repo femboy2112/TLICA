@@ -97,3 +97,19 @@ editing preserved or paused work to satisfy a linter is out of scope) and are ad
 **Not touched.** The frozen foundation (`foundation/0..5_*.md`) was read for equation
 projection but not edited; its 130 single-line `$$` display blocks are the
 GitHub-documented form and were deliberately left as-is.
+
+## 2026-12-14 · Principia Observatoris
+
+[Exact page URLs, commits and observed outcomes](observer-render-review.json) · [Validation record](../../research/principia_observatoris/VALIDATION.md)
+
+Assistant observations in GitHub's desktop repository preview. The count in the record, where given, is the number of rendered math elements in the article. The reviewed pages had separate checks for literal dollar remnants and selected visual inspections. A count alone cannot certify mathematical fidelity.
+
+| Context | Challenge | Working comparison and meaning |
+| --- | --- | --- |
+| #19, 865f2e9 to 1478b7b | A focus-weight equation printed raw. Nearby arrow labels collided. | Use backtick-protected inline math and separate labels. Check the dependence on focus, outside contact and the probe set. Normalized pairing kernel sampled again at f09abf9. |
+| #31, 1478b7b to 461d39e | O-04 in a display with two star superscripts, as in `B^*(BB^*)`, became a missing-brace error. | The fenced math version rendered both adjoints and the pseudoinverse. The order of incidence factors and the subtraction from identity are unchanged. |
+| Veritas and Identitas, 461d39e to f09abf9 | `$d$th` and `lag-$k$` printed raw. | Put the isolated variables after “order” and “lag”. Same difference order and covariance index. |
+| Caloris, 461d39e to f09abf9 | The three-row aligned memory expansion with two short strict-inequality sums reported a brace error. | The preceding two-row aligned block worked. Three separate fenced equations with sums from zero through the preceding tick worked. The hidden initial condition and all earlier drives remain. No unique cause attributed to the environment or macro. |
+| Coordination, f09abf9 | Nested extrema, cycle lengths, ceiling and error fraction | Visual sample of E3–E4 confirmed the direction of the tolerance test, factor of two and final denominator. |
+
+Coverage is specific to these repository pages. Human review, Android, rendered wiki, PR comment and alternate browser surfaces remain UNVERIFIED. No universal ban or new macro follows.

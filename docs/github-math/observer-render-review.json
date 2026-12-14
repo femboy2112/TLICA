@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-14",
+  "surface": "GitHub repository Markdown, desktop Chrome, assistant review. Inspection of selected renderings and rendered text does not certify all glyphs.",
+  "pages": [
+    {
+      "revision": "865f2e93cd80deb4e0e0f6a221f70348c7320267",
+      "url": "https://github.com/femboy2112/TLICA/blob/865f2e93cd80deb4e0e0f6a221f70348c7320267/research/jepa_positive_views_2026-11-10/README.md",
+      "outcome": "Raw inline equation and overlapping labels observed"
+    },
+    {
+      "revision": "1478b7b065b2dc74e25c7fbf81afe47d1b47b820",
+      "url": "https://github.com/femboy2112/TLICA/blob/1478b7b065b2dc74e25c7fbf81afe47d1b47b820/research/jepa_positive_views_2026-11-10/README.md",
+      "outcome": "Repaired probe weighting and diagram inspected"
+    },
+    {
+      "revision": "1478b7b065b2dc74e25c7fbf81afe47d1b47b820",
+      "url": "https://github.com/femboy2112/TLICA/blob/1478b7b065b2dc74e25c7fbf81afe47d1b47b820/research/affective_yoneda_2026-11-07/FORMALISM.md",
+      "outcome": "Rendered formalism sampled"
+    },
+    {
+      "revision": "da0af0a89892271842f8d57a9d7a2097e1c1f17b",
+      "url": "https://github.com/femboy2112/TLICA/blob/da0af0a89892271842f8d57a9d7a2097e1c1f17b/research/persona_consent_causal_self_2026-11-20/README.md",
+      "outcome": "Rendered donor or port sampled"
+    },
+    {
+      "revision": "da0af0a89892271842f8d57a9d7a2097e1c1f17b",
+      "url": "https://github.com/femboy2112/TLICA/blob/da0af0a89892271842f8d57a9d7a2097e1c1f17b/research/persona_consent_causal_self_2026-11-20/PROBES_AND_LEDGER.md",
+      "outcome": "Rendered donor or port sampled"
+    },
+    {
+      "revision": "1478b7b065b2dc74e25c7fbf81afe47d1b47b820",
+      "url": "https://github.com/femboy2112/TLICA/blob/1478b7b065b2dc74e25c7fbf81afe47d1b47b820/research/persona_consent_causal_self_2026-11-20/README.md",
+      "outcome": "Rendered donor or port sampled"
+    },
+    {
+      "revision": "1478b7b065b2dc74e25c7fbf81afe47d1b47b820",
+      "url": "https://github.com/femboy2112/TLICA/blob/1478b7b065b2dc74e25c7fbf81afe47d1b47b820/research/persona_consent_causal_self_2026-11-20/PROBES_AND_LEDGER.md",
+      "outcome": "Rendered donor or port sampled"
+    },
+    {
+      "revision": "3a102cba58e75b5b45f1c122f94ef9e25c9facea",
+      "url": "https://github.com/femboy2112/TLICA/blob/3a102cba58e75b5b45f1c122f94ef9e25c9facea/research/reciprocal_shared_ground_2026-11-20/README.md",
+      "outcome": "Sections 6 and 7 inspected, held"
+    },
+    {
+      "revision": "1478b7b065b2dc74e25c7fbf81afe47d1b47b820",
+      "url": "https://github.com/femboy2112/TLICA/blob/1478b7b065b2dc74e25c7fbf81afe47d1b47b820/research/principia_observatoris_cucc_2026-12-14/FORMALISM.md",
+      "outcome": "O-04 superscript error observed"
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris_cucc_2026-12-14/FORMALISM.md",
+      "outcome": "O-04 two adjoints and projector confirmed visually",
+      "rendered_math_elements": 77
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/CARRIER.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 81
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/CROSSWALK.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 19
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/VOLUNTAS.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 140
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/FRAMES.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 119
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/TESTBED.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 105
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/DEADLINES.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 51
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/VERITAS.md",
+      "outcome": "Raw inline before ordinal suffix"
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/IDENTITAS.md",
+      "outcome": "Raw inline after hyphen"
+    },
+    {
+      "revision": "461d39eaa8db282d670ffa3af3c1975399fa2184",
+      "url": "https://github.com/femboy2112/TLICA/blob/461d39eaa8db282d670ffa3af3c1975399fa2184/research/principia_observatoris/CALORIS.md",
+      "outcome": "Aligned CAL-1 emitted a brace error"
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/principia_observatoris/VERITAS.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 94
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/principia_observatoris/IDENTITAS.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 257
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/principia_observatoris/CALORIS.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 176
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/principia_observatoris/COORDINATION.md",
+      "outcome": "Rendered article scan, no raw dollar text observed",
+      "rendered_math_elements": 51
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/jepa_positive_views_2026-11-10/README.md",
+      "outcome": "Normalized kernel inspected visually",
+      "rendered_math_elements": 42
+    },
+    {
+      "revision": "f09abf9fa90b89eeb2ef3d0a6ba794911f923418",
+      "url": "https://github.com/femboy2112/TLICA/blob/f09abf9fa90b89eeb2ef3d0a6ba794911f923418/research/one_ring_thousand_dominoes_2026-10-21/COMPARTMENTALIZATION_AS_NUCLEATION_2026-11-05.md",
+      "outcome": "Rendered article scan",
+      "rendered_math_elements": 27
+    }
+  ]
+}

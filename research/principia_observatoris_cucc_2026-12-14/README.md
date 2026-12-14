@@ -2,6 +2,8 @@
 
 **Date:** 2026-12-14. **Status:** research-tier synthesis and mathematical development program. **Foundation impact:** none. **Author direction:** develop the SUCC × FUCC ∼ CUCC meta-forms around TLICA objects, toward a mathematically complete philosophical theory of the finite human observer. The synthesis, proofs and proposed implementation below are assistant formalizations of that direction, not verbatim author statements or claims of scientific priority.
 
+[Current research volume](../principia_observatoris/README.md) · [Updated claim ledger](../principia_observatoris/LEDGER.md) · [Validation and independent replay](../principia_observatoris/VALIDATION.md). This first cut retains its historical open questions.
+
 ## Executive thesis
 
 TLICA describes the indexed, embodied, historically integrated self; SUCC supplies a source-marked calculus of finite observation, complementary presentations, reconstruction, relational nullspaces, refinement, and constrained intervention. Their joint opportunity is not to replace philosophy by arithmetic or to identify a person with a computational state. It is to construct a common typed carrier on which contact, verification, identity integration, development, source attribution, phenomenology and agency can be related without collapsing them.

@@ -46,11 +46,15 @@ PAPERS := \
 
 FOUNDATION := $(wildcard foundation/*.md)
 
-.PHONY: validate links self-check check-terms check-github-math check-github-math-strict check-math-portable mobile-fallback mobile-fallback-check check-observer pdfs foundation-pdfs all-pdfs pdf wiki wiki-dry help
+.PHONY: validate links self-check check-terms check-github-math check-github-math-strict check-math-portable mobile-fallback mobile-fallback-check check-controls check-observer pdfs foundation-pdfs all-pdfs pdf wiki wiki-dry help
 
 ## validate: run archive invariants and the observer research replays
-validate: links self-check check-terms check-github-math-strict check-math-portable mobile-fallback-check check-observer
-	@echo "validate: OK (links + self-containment + term pins + GitHub math + portable-math + mobile fallback + observer replays)"
+validate: links self-check check-terms check-github-math-strict check-math-portable mobile-fallback-check check-controls check-observer
+	@echo "validate: OK (links + self-containment + term pins + GitHub math + portable-math + mobile fallback + controls + observer replays)"
+
+## check-controls: exercise math fixtures and receipt mutations
+check-controls:
+	@$(PYTHON) -I -B -m unittest discover -s tests
 
 ## check-observer: replay finite observer witnesses against committed receipts (stdlib)
 check-observer:

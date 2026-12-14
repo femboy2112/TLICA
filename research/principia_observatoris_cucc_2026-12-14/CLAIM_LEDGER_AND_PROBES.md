@@ -2,6 +2,8 @@
 
 **Status:** research tier. "Derived" / "Disclosed" below means proof under stated mathematical assumptions, not new historical priority or empirical validation. "Observed" denotes a particular executed witness. "Conjectured" and "UNVERIFIED" are not euphemisms for established science.
 
+[Subsequent verdicts and remaining debt](../principia_observatoris/LEDGER.md). The table below records the original cut.
+
 ## Ledger
 
 | ID | Claim | Status / scope |

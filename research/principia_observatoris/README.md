@@ -35,7 +35,7 @@ In the finite fragment the carrier can recover the licensed TLICA operations. Th
 
 Read I before II. III and IV specify different response laws on I. V uses II for the observer's information, VI–VII use I for matching, and VIII instantiates the distinctions in a finite world. The deadline theorems combine II, V and VII. The [crosswalk](CROSSWALK.md) maps both foundation versions, fourteen papers, the companion and older research onto this structure. It also gives the missing-probe interval and the obstruction to chaining approximate equivalences.
 
-[Donor dispositions](DONORS.md) · [Executable checks](verify.py) · [Frozen results](receipts/)
+[Claim ledger](LEDGER.md) · [Validation](VALIDATION.md) · [Donor dispositions](DONORS.md) · [Executable checks](verify.py) · [Frozen results](receipts/)
 
 ## Boundaries
 
