@@ -2,6 +2,8 @@
 
 [Wiki home](README.md) · [The missing first lesson](the-missing-first-lesson.md) · [Research and proofs](../research/principia_observatoris/README.md)
 
+[Continue to the team case](when-the-checks-meet.md) · A changed departure and a missed connection.
+
 You tell someone the plan has changed. They look right at you and say, “Got it.” Then they go ahead with the old plan.
 
 You know you told them. They know they heard you. Somehow you're still having the same argument.

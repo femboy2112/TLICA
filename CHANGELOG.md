@@ -8,6 +8,11 @@ The **foundation** (Files 0–5) was frozen at v5.3.3 from initialization throug
 `foundation/previous_v5.3.3/`. Earlier entries concern the wiki, the application
 papers, and repository tooling.
 
+## 2026-12-14 — Principia Hemisphaeriorum
+
+- Extended [Principia Observatoris](research/principia_observatoris/README.md) with [interacting observers](research/principia_hemisphaeriorum/README.md), a primary-source review, countermodels and a prospective test.
+- Added six reproducible comparisons to archive validation and a [plain-language case](docs/when-the-checks-meet.md). The frozen foundation is unchanged.
+
 ## 2026-09-22 — Foundation v5.5.2: §8.9–8.11 render + presentation errata
 
 A presentation-only errata on the frozen foundation. Sections 8.9–8.11 of File 3 (the

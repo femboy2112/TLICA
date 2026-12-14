@@ -2,6 +2,18 @@
 
 **14 December 2026** · [Index of dossiers](README.md) · [Frozen v5.5.2](../foundation/0_reading_guide.md) · [Read-only v5.3.3](../foundation/previous_v5.3.3/) · [Donor decisions](principia_observatoris/DONORS.md)
 
+## Principia Hemisphaeriorum · The interacting observer
+
+[**Current dossier**](principia_hemisphaeriorum/README.md) · [Research ledger](principia_hemisphaeriorum/LEDGER.md) · [Synthetic comparisons](principia_hemisphaeriorum/VERIFICATIO.md)
+
+| Question | Conditional advance | Decisive next test |
+| --- | --- | --- |
+| Will people specialize? | [Bifurcationis](principia_hemisphaeriorum/BIFURCATIO.md) separates growth of a common response from a stable split. [Imprinting](principia_hemisphaeriorum/IMPRINTING.md) separates recruitment from maintenance. | Withdraw pay, restore social routing and perturb both sides in the same direction. |
+| Can the split help? | [Sampling](principia_hemisphaeriorum/BRIDGE.md) and [role assignment](principia_hemisphaeriorum/SOCIETAS.md) give opposite effects for different services. | Measure repeated checks, pairing, deadlines and dependence within and between observers. |
+| Can both correct it? | [Reconciliationis](principia_hemisphaeriorum/RECONCILIATIO.md) gives a finite decision procedure with explicit rights. | Hold total bandwidth fixed and reverse who can speak before the decision. |
+
+An equivalent incentive model survives the network comparisons. Human efficacy and a distinctive cultural mechanism remain open. The #22 behavioral gate still applies.
+
 ## Principia Observatoris · The finite observer
 
 [**TLICA × SUCC · Mathematical volume**](principia_observatoris/README.md) · [A worked misunderstanding](../docs/observer-in-practice.md) · [Application crosswalk](principia_observatoris/CROSSWALK.md) · [Initial synthesis, #31](principia_observatoris_cucc_2026-12-14/README.md)

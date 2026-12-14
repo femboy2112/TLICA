@@ -43,6 +43,13 @@ the order of events with what we can reconstruct from them, requiring both accou
 the same history, sources and available actions. The proofs concern specified mathematical
 models. The human explanations remain open.
 
+[**Principia Hemisphaeriorum · Interacting observers**](research/principia_hemisphaeriorum/README.md)
+asks when a division of labor helps, when it strands someone and when it becomes hard to undo.
+[Follow the missed connection](docs/when-the-checks-meet.md) or
+[compare the models](research/principia_hemisphaeriorum/VERIFICATIO.md).
+A rule about payoffs and past choices reproduces the proposed response exactly in one test.
+Whether human cultures develop along these lines remains open.
+
 [How the papers fit together](research/principia_observatoris/CROSSWALK.md) · [Open questions](research/FRONTIER_STATUS.md) · [Integration history](research/principia_observatoris/DONORS.md)
 
 ---
