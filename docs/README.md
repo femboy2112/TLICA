@@ -27,6 +27,8 @@ small set of tools the theory uses, up to the things those tools turn out to exp
 
 - [“I heard you.” So why did nothing change?](observer-in-practice.md) — a changed invitation, an inaccessible room, and two people with different pictures of the same conversation. A first look at the observer research.
 
+- [When both people did their jobs](when-the-checks-meet.md) — how two correct reports still leave a student stranded, and what a shared correction takes.
+
 ## Part 1 — The core theory
 
 **Start here** — the motivating puzzle and the two foundational moves the rest is built on.

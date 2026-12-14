@@ -336,6 +336,18 @@ These terms belong to [Principia Observatoris](../research/principia_observatori
 | Toolkit closure | What existing tools can be combined to do under the rules. A route might exist yet be out of reach today. |
 | Viability | Can one policy using only available information meet the specified constraints in every allowed case? It matters which choices are still open. |
 
+### Interacting observers
+
+[Principia Hemisphaeriorum](../research/principia_hemisphaeriorum/README.md) develops the [missed connection](when-the-checks-meet.md).
+
+| Term | What to check |
+| --- | --- |
+| Orientation | Difference between the effort spent on forward and reciprocal operations divided by their sum. Keep both amounts. Zero effort leaves the contrast undefined. |
+| Cultural bifurcation | A proposed change in the number or stability of persistent patterns as a specified condition varies. Seeing two peaks once does not establish one. |
+| Hysteresis | Different responses at the same setting after different histories. Compare slower sweeps to distinguish settled branches from transient lag. |
+| Collective CUCC | Which same-event distinctions a distributed team can jointly realize for a given task with its actual channels and rights. |
+| Correction | A permitted change that addresses a mismatch before the relevant deadline. Agreement about the mismatch can outlive the chance to correct it. |
+
 ## Borrowed terms — scope pins
 
 The archive is a philosophy built *using* mathematics, so it borrows math/physics-general words

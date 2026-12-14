@@ -1,0 +1,274 @@
+{
+  "audits": {
+    "best_uniform_mean": "2/3",
+    "deterministic_minimax": "3/4",
+    "encoders": 256,
+    "majority": [
+      "3/4",
+      "3/4",
+      "3/4"
+    ],
+    "named": [
+      "0",
+      "1",
+      "1"
+    ],
+    "shared_lottery": [
+      "2/3",
+      "2/3",
+      "2/3"
+    ]
+  },
+  "coverage": {
+    "two_direction_loss": [
+      "2",
+      "1",
+      "0"
+    ],
+    "two_reports_three_signs": 64
+  },
+  "division": {
+    "assignments": [
+      {
+        "a": 2,
+        "b": 1,
+        "split_mixed_crossed": [
+          "2",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "split_mixed_crossed": [
+          "8",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "split_mixed_crossed": [
+          "2",
+          "2",
+          "4"
+        ]
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "split_mixed_crossed": [
+          "2",
+          "0",
+          "2"
+        ]
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "split_mixed_crossed": [
+          "0",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "split_mixed_crossed": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "a": -2,
+        "b": 3,
+        "split_mixed_crossed": [
+          "18",
+          "8",
+          "26"
+        ]
+      }
+    ],
+    "best_split_mixed_at_2_1": [
+      "1",
+      "4"
+    ],
+    "binary_encoders_per_assignment": 16
+  },
+  "polarization": {
+    "cells": [
+      {
+        "a": 1,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "9",
+          "8",
+          "9",
+          "9"
+        ],
+        "roles": "SS"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "SF"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "FS"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "9",
+          "8",
+          "9",
+          "9"
+        ],
+        "roles": "FF"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "SS"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "SF"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "FS"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "roles": "FF"
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "1",
+          "0",
+          "1",
+          "1"
+        ],
+        "roles": "SS"
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "roles": "SF"
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "roles": "FS"
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "matched_late_timely_then_unmatched_late_timely": [
+          "1",
+          "0",
+          "1",
+          "1"
+        ],
+        "roles": "FF"
+      }
+    ],
+    "finite": [
+      {
+        "directed_flips": 64,
+        "mean_A": "0",
+        "mean_product": "0",
+        "n_per_cohort": 2,
+        "r": 1
+      },
+      {
+        "directed_flips": 64,
+        "mean_A": "0",
+        "mean_product": "-15/41",
+        "n_per_cohort": 2,
+        "r": 2
+      },
+      {
+        "directed_flips": 2048,
+        "mean_A": "0",
+        "mean_product": "0",
+        "n_per_cohort": 4,
+        "r": 1
+      },
+      {
+        "directed_flips": 2048,
+        "mean_A": "0",
+        "mean_product": "-85695/135809",
+        "n_per_cohort": 4,
+        "r": 2
+      }
+    ],
+    "rates": [
+      "1",
+      "1/2",
+      "0",
+      "-1"
+    ]
+  }
+}

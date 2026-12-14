@@ -1,0 +1,176 @@
+{
+  "mask_audit": {
+    "best_correct_of_16": {
+      "A": 8,
+      "A+B": 8,
+      "A+B+join": 8,
+      "A+B+join+key": 16,
+      "A+B+key": 8,
+      "A+join": 8,
+      "A+join+key": 8,
+      "A+key": 8,
+      "B": 8,
+      "B+join": 8,
+      "B+join+key": 8,
+      "B+key": 8,
+      "empty": 8,
+      "join": 8,
+      "join+key": 8,
+      "key": 8
+    },
+    "mutant_errors": {
+      "identity_join": 8,
+      "ignore_key": 8
+    }
+  },
+  "panels": {
+    "branch": {
+      "actors": 7,
+      "all": {
+        "pairs_left": 1,
+        "ties": [
+          [
+            "paired",
+            "value_history"
+          ]
+        ]
+      },
+      "arrival": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "cells": 64,
+      "coefficient": {
+        "confidence": "0",
+        "continuum": "0",
+        "motivated": "0",
+        "no_trace": "1/12",
+        "no_transport": "-1/12",
+        "ordinary": "0",
+        "paired": "1/12",
+        "pay": "0",
+        "role_copy": "0",
+        "team": "0",
+        "value_history": "1/12",
+        "values": "0"
+      },
+      "first": {
+        "pairs_left": 3,
+        "ties": [
+          [
+            "paired",
+            "value_history",
+            "no_trace"
+          ]
+        ]
+      },
+      "policies": 12,
+      "raw_sha256": "21aefda751069371fa7699cabaca45f09182f9cbb4318b541628801c53156f3b",
+      "recoded_mutant": "1/12"
+    },
+    "cycle": {
+      "actors": 5,
+      "all": {
+        "pairs_left": 3,
+        "ties": [
+          [
+            "paired",
+            "value_history",
+            "no_transport"
+          ]
+        ]
+      },
+      "arrival": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cells": 64,
+      "coefficient": {
+        "confidence": "0",
+        "continuum": "0",
+        "motivated": "0",
+        "no_trace": "1/12",
+        "no_transport": "1/12",
+        "ordinary": "0",
+        "paired": "1/12",
+        "pay": "0",
+        "role_copy": "0",
+        "team": "0",
+        "value_history": "1/12",
+        "values": "0"
+      },
+      "first": {
+        "pairs_left": 6,
+        "ties": [
+          [
+            "paired",
+            "value_history",
+            "no_trace",
+            "no_transport"
+          ]
+        ]
+      },
+      "policies": 12,
+      "raw_sha256": "7f0fd4c61e9116467507f249f11d46d967fe0e9afbb04d947f2a2b0de0766e13",
+      "recoded_mutant": "-1/12"
+    },
+    "islands": {
+      "actors": 8,
+      "all": {
+        "pairs_left": 1,
+        "ties": [
+          [
+            "paired",
+            "value_history"
+          ]
+        ]
+      },
+      "arrival": [
+        1,
+        2,
+        3,
+        3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cells": 64,
+      "coefficient": {
+        "confidence": "0",
+        "continuum": "0",
+        "motivated": "0",
+        "no_trace": "1/12",
+        "no_transport": "-1/12",
+        "ordinary": "0",
+        "paired": "1/12",
+        "pay": "0",
+        "role_copy": "0",
+        "team": "0",
+        "value_history": "1/12",
+        "values": "0"
+      },
+      "first": {
+        "pairs_left": 3,
+        "ties": [
+          [
+            "paired",
+            "value_history",
+            "no_trace"
+          ]
+        ]
+      },
+      "policies": 12,
+      "raw_sha256": "5e831d60692471f069ed5085415565c6f3dd66e6351ee49fb67335317bf8110f",
+      "recoded_mutant": "1/12"
+    }
+  }
+}

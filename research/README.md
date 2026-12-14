@@ -2,6 +2,14 @@
 
 [Reader’s guide](../README.md) · [Wiki](../docs/README.md) · [Frozen foundation](../foundation/0_reading_guide.md) · [Application papers](../applications/) · [Frontier and open questions](FRONTIER_STATUS.md)
 
+## Principia Hemisphaeriorum · Interacting observers · 14 December 2026
+
+[**Volume and reading order**](principia_hemisphaeriorum/README.md) · [Author's proposal](principia_hemisphaeriorum/ORIGIN.md) · [Primary studies](principia_hemisphaeriorum/SOURCES.md) · [Claims](principia_hemisphaeriorum/LEDGER.md) · [Replay](principia_hemisphaeriorum/VALIDATION.md)
+
+This extension of Principia Observatoris asks when one population develops different roles,
+which roles help a team, and whose correction can reach the decision. It includes countermodels
+with identical observable behavior. Human applications remain unverified.
+
 ## Principia Observatoris · TLICA × SUCC · 14 December 2026
 
 [**Start with the mathematical volume**](principia_observatoris/README.md) or

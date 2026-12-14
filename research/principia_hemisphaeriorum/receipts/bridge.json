@@ -1,0 +1,27 @@
+{
+  "balanced_partial_full_loss_at_4_5": [
+    "3/20",
+    "2/15",
+    "1/5"
+  ],
+  "copy_grid": 450,
+  "independent_grid": 150,
+  "integer_couplings": 539,
+  "permutation_gate_cases": 144,
+  "robust_success_continuous": {
+    "0": "1/2",
+    "1": "1",
+    "1/2": "2/3",
+    "2/3": "3/4",
+    "4/5": "5/6",
+    "6/7": "7/8"
+  },
+  "robust_success_grid": {
+    "0": "1/2",
+    "1": "1",
+    "1/2": "21/32",
+    "2/3": "3/4",
+    "4/5": "33/40",
+    "6/7": "6/7"
+  }
+}

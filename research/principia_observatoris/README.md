@@ -18,6 +18,13 @@ The indexed self lives through a causal history (**SUCC**). To ask what the reco
 
 In the finite fragment the carrier can recover the licensed TLICA operations. The subjective interface is a restriction of that richer record. From inside, it is a substantive question whether that record, or even the part of it required for a decision, is recoverable. A formally complete objective observer distinguishes exactly what the entire specified lawful family can distinguish. That family may miss a real distinction. Even when it separates every target, its tests may be incompatible, unaffordable or unavailable together. This leaves intrinsic truth, the index, source adequacy and a particular observer's verification in different roles.
 
+## From an encounter to a population
+
+[Principia Hemisphaeriorum](../principia_hemisphaeriorum/README.md) extends this volume.
+Its [role game](../principia_hemisphaeriorum/SOCIETAS.md) turns a coordination loss into an incentive to differentiate.
+Its [correction test](../principia_hemisphaeriorum/RECONCILIATIO.md) combines private information, edit permissions and deadlines.
+The new behavioral assumptions are research proposals. The results below retain their original scope.
+
 ## Reading and proof order
 
 | Chapter | Question | Decisive result or failure |
