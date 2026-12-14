@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "future_safe_split": 1,
+    "haar_ledger": 81,
+    "legality_split": 1,
+    "nested_projection": 81,
+    "paired_marginals": 1,
+    "stable_partition": 1,
+    "target_factorization": 4096,
+    "triple_null_contrast": 1,
+    "triple_parity": 1,
+    "variable_weight_derivative": 1225,
+    "wrong_source_control": 1
+  },
+  "factorizable": 1880,
+  "frozen_metric_rejections": 840,
+  "total": 5490
+}

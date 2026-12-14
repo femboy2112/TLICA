@@ -1,0 +1,204 @@
+{
+  "bridge": [
+    {
+      "binary": "0",
+      "free_values": [
+        "0",
+        "1"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ]
+      ],
+      "read_classes": 2,
+      "relaxed": "0"
+    },
+    {
+      "binary": "1/202",
+      "free_values": [
+        "1/103",
+        "102/103"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ],
+        [
+          0,
+          1,
+          "1/101"
+        ]
+      ],
+      "read_classes": 1,
+      "relaxed": "1/206"
+    },
+    {
+      "binary": "1/6",
+      "free_values": [
+        "1/5",
+        "4/5"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ],
+        [
+          0,
+          1,
+          "1/3"
+        ]
+      ],
+      "read_classes": 1,
+      "relaxed": "1/10"
+    },
+    {
+      "binary": "1/2",
+      "free_values": [
+        "1/3",
+        "2/3"
+      ],
+      "raw": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ],
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "read_classes": 1,
+      "relaxed": "1/6"
+    }
+  ],
+  "channel": {
+    "0": 1737,
+    "1": 950,
+    "2": 429,
+    "3": 9
+  },
+  "dynamic": {
+    "1": 149,
+    "2": 138,
+    "3": 72,
+    "4": 81,
+    "incompatible": 856
+  },
+  "gcd": {
+    "1": 505,
+    "3": 7
+  },
+  "holonomy": [
+    {
+      "alphabet": 2,
+      "cases": 4,
+      "read_classes": 1,
+      "sections": 0
+    },
+    {
+      "alphabet": 2,
+      "cases": 4,
+      "read_classes": 2,
+      "sections": 2
+    },
+    {
+      "alphabet": 3,
+      "cases": 72,
+      "read_classes": 1,
+      "sections": 0
+    },
+    {
+      "alphabet": 3,
+      "cases": 108,
+      "read_classes": 2,
+      "sections": 1
+    },
+    {
+      "alphabet": 3,
+      "cases": 36,
+      "read_classes": 3,
+      "sections": 3
+    },
+    {
+      "alphabet": 4,
+      "cases": 3456,
+      "read_classes": 1,
+      "sections": 0
+    },
+    {
+      "alphabet": 4,
+      "cases": 1728,
+      "read_classes": 2,
+      "sections": 0
+    },
+    {
+      "alphabet": 4,
+      "cases": 4608,
+      "read_classes": 2,
+      "sections": 1
+    },
+    {
+      "alphabet": 4,
+      "cases": 3456,
+      "read_classes": 3,
+      "sections": 2
+    },
+    {
+      "alphabet": 4,
+      "cases": 576,
+      "read_classes": 4,
+      "sections": 4
+    }
+  ],
+  "lens": {
+    "loop_controls": {
+      "separate": 0,
+      "simultaneous": 2
+    },
+    "relation_pairs_by_edit_count": {
+      "0": 210,
+      "1": 32,
+      "2": 12,
+      "4": 2
+    },
+    "source_pairs": {
+      "common_edit": 940,
+      "detected_obstruction": 64308,
+      "individual_and_union_false_positive": 288
+    }
+  },
+  "nerve": {
+    "accepted": 48,
+    "vertex_only_false_positive": 276
+  },
+  "status": "PASS"
+}

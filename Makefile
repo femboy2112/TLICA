@@ -46,11 +46,15 @@ PAPERS := \
 
 FOUNDATION := $(wildcard foundation/*.md)
 
-.PHONY: validate links self-check check-terms check-github-math check-github-math-strict check-math-portable mobile-fallback mobile-fallback-check pdfs foundation-pdfs all-pdfs pdf wiki wiki-dry help
+.PHONY: validate links self-check check-terms check-github-math check-github-math-strict check-math-portable mobile-fallback mobile-fallback-check check-observer pdfs foundation-pdfs all-pdfs pdf wiki wiki-dry help
 
-## validate: run every archive invariant (links + self-containment + term pins + GitHub math + portable-math + mobile fallback)
-validate: links self-check check-terms check-github-math-strict check-math-portable mobile-fallback-check
-	@echo "validate: OK (links + self-containment + term pins + GitHub math + portable-math + mobile fallback)"
+## validate: run archive invariants and the observer research replays
+validate: links self-check check-terms check-github-math-strict check-math-portable mobile-fallback-check check-observer
+	@echo "validate: OK (links + self-containment + term pins + GitHub math + portable-math + mobile fallback + observer replays)"
+
+## check-observer: replay finite observer witnesses against committed receipts (stdlib)
+check-observer:
+	@$(PYTHON) -I -B research/principia_observatoris/verify.py
 
 # check-terms GRADUATED into `validate` on 2026-09-08: the terminology sweep
 # cleared the debt -- every borrowed math/physics term used >= THRESHOLD times now

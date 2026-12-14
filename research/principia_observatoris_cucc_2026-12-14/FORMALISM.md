@@ -85,10 +85,10 @@ The uniform binary partition gives ordinary Haar wavelets; arbitrary filtrations
 
 For finite realized paired reports let B be the oriented incidence matrix of the bipartite graph (one edge per retained paired report or explicit parallel mark). A signed edge contrast with zero separate marginals lies in $\ker B$. Since the rank of incidence is vertex count minus component count,
 
-$$
+```math
 \dim\ker B=|E|-|V|+c,\qquad
 P_{\ker B}=I-B^*(BB^*)^+B.
-$$
+```
 
 Counting inner product is declared; different weights change the orthogonal projector. A signed contrast becomes a probability perturbation only around an admissible law with sufficient positive support. On a four-cell square, aligned, anti-aligned and independent distributions have identical uniform marginals, but different joint structure. A forest has no such circulation.
 

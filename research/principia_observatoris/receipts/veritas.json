@@ -1,0 +1,161 @@
+{
+  "chains": [
+    {
+      "all_heads_gap": "1",
+      "autonomous_classes": 5,
+      "d": 1,
+      "ordered_cells": 2,
+      "product_ranks": [
+        5
+      ],
+      "trace_classes": 5
+    },
+    {
+      "all_heads_gap": "1/4",
+      "autonomous_classes": 6,
+      "d": 2,
+      "ordered_cells": 6,
+      "product_ranks": [
+        4,
+        5
+      ],
+      "trace_classes": 5
+    },
+    {
+      "all_heads_gap": "1/18",
+      "autonomous_classes": 7,
+      "d": 3,
+      "ordered_cells": 14,
+      "product_ranks": [
+        4,
+        5,
+        6
+      ],
+      "trace_classes": 6
+    },
+    {
+      "all_heads_gap": "3/256",
+      "autonomous_classes": 8,
+      "d": 4,
+      "ordered_cells": 30,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "trace_classes": 7
+    },
+    {
+      "all_heads_gap": "3/1250",
+      "autonomous_classes": 9,
+      "d": 5,
+      "ordered_cells": 62,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "trace_classes": 8
+    },
+    {
+      "all_heads_gap": "5/10368",
+      "autonomous_classes": 10,
+      "d": 6,
+      "ordered_cells": 126,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "trace_classes": 9
+    },
+    {
+      "all_heads_gap": "45/470596",
+      "autonomous_classes": 11,
+      "d": 7,
+      "ordered_cells": 254,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "trace_classes": 10
+    },
+    {
+      "all_heads_gap": "315/16777216",
+      "autonomous_classes": 12,
+      "d": 8,
+      "ordered_cells": 510,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "trace_classes": 11
+    },
+    {
+      "all_heads_gap": "35/9565938",
+      "autonomous_classes": 13,
+      "d": 9,
+      "ordered_cells": 1022,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "trace_classes": 12
+    },
+    {
+      "all_heads_gap": "567/800000000",
+      "autonomous_classes": 14,
+      "d": 10,
+      "ordered_cells": 2046,
+      "product_ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "trace_classes": 13
+    }
+  ],
+  "corner_deletions": 60,
+  "exact_zero": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "weighted": 375
+}
