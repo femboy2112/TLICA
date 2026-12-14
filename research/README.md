@@ -1,23 +1,40 @@
-# research/ — working notes and provenance
+# TLICA research · Mathematical work and provenance
 
-This folder holds **working research notes and dossiers**: the raw derivations, syntheses,
-and integration notes that feed the application papers. It is **not** the front door to the
-archive, and it is not part of the primary reading path.
+[Reader’s guide](../README.md) · [Wiki](../docs/README.md) · [Frozen foundation](../foundation/0_reading_guide.md) · [Application papers](../applications/) · [Frontier and open questions](FRONTIER_STATUS.md)
 
-If you are looking for the theory, start instead at the root [`README.md`](../README.md) —
-the whole thing in one pass — or the [`docs/` wiki](../docs/README.md), which has one page
-per concept and per application paper. The finished, citable work lives in
-[`foundation/`](../foundation/) and [`applications/`](../applications/); the notes here are
-kept for provenance and are referenced by the papers they informed.
+## Principia Observatoris · TLICA × SUCC · 14 December 2026
 
-Notes are dated (`*_YYYY-MM-DD.md`) rather than versioned, and each carries its own status
-header — typically author-derived and **UNVERIFIED** as an empirical model.
+[**Start with the mathematical volume**](principia_observatoris/README.md) or
+[follow one misunderstanding in ordinary language](../docs/observer-in-practice.md).
+SUCC × FUCC ∼ CUCC asks whether a reconstruction is compatible with the actual
+sequence of events on the same marked history. The observer may lose the very
+distinction needed for a later correction.
 
-> **In plain terms —** these status words are a promise, not a warning label: *Derived* means it was actually proven from the stated axioms; *Conjectured* means the author's honest best guess — plausible, but not yet proven; *Refuted* means the author checked a strong version of the claim and it did not survive, and says so instead of quietly dropping it; *UNVERIFIED* means no outside test has been run against it yet. A note that says "Refuted" about its own headline is doing its job, not failing at it.
+| Research task | Where to look |
+| --- | --- |
+| Follow a claim back to a paper or an earlier model | [Foundation, applications and research crosswalk](principia_observatoris/CROSSWALK.md) |
+| Audit the first synthesis (#31) | [Original dossier](principia_observatoris_cucc_2026-12-14/README.md) · [Astra handoff](principia_observatoris_cucc_2026-12-14/ASTRA_HANDOFF.md) · [Independent implementation](principia_observatoris/replay.py) |
+| Compare rival explanations | [Two-observer testbed](principia_observatoris/TESTBED.md) · [Replay script](principia_observatoris/verify.py) |
+| Trace earlier branches, included work and outstanding gates | [Donor ledger](principia_observatoris/DONORS.md) · [Historical handoffs](../handoffs/) |
 
-## PRINCIPIA OBSERVATORIS — TLICA × SUCC (2026-12-14)
+The dossiers below retain their original dates and local claim labels. **Derived**
+means proved under stated assumptions. **Refuted** marks a failed formulation.
+A conjecture about people can remain **UNVERIFIED** after its mathematical example
+passes every check. The [current foundation](../foundation/) and
+[read-only fallback](../foundation/previous_v5.3.3/) keep their separate authority.
 
-- [Research dossier](principia_observatoris_cucc_2026-12-14/README.md) — common marked observer carrier, complementary reports, objective quotient, Haar information ledger, hidden-state dynamics, time-dependent identity geometry, reflexive control and semantic transport. Conditional mathematical deductions and finite synthetic controls; human-mechanism hypotheses remain UNVERIFIED. Frozen foundation unchanged. Includes [Astra integration handoff](principia_observatoris_cucc_2026-12-14/ASTRA_HANDOFF.md).
+## Programmable agency control (2026-12-01)
+
+- [Programmable behavioral machines as epistemic instruments](programmable_agency_control_2026-12-01.md) (#29) proposes controlled changes to a model agent to distinguish possible mechanisms. R0 proposal, **CONJECTURED / UNVERIFIED**.
+
+## Grokking Abiogenesis (2026-11-26)
+
+- [Recursive differential toolkit closure](grokking_abiogenesis_2026-11-26.md) (#28) extends [the first atomic connection](grokking_as_toolkit_closure_2026-08-29.md). Does the learner encounter usable evidence of how one tool changes the effect of another? The note proposes a test of that learning mechanism. **UNVERIFIED**.
+
+## Minerva and shared ground (2026-11)
+
+- [Minerva liaison notes](../docs/minerva/README.md) (#23–27) give engineering proposals for epistemic status, Being-state invariants, composition and switching. The public notes exclude private host evidence.
+- [Shared-ground pilot](principia_observatoris/shared_ground/README.md) records synthetic answer choices. Proposal #22 remains held for behavioral validation. See the [donor ledger](principia_observatoris/DONORS.md).
 
 ## Compartmentalization as nucleation — growth into connected, corrigible frames (2026-11-05)
 
@@ -68,11 +85,6 @@ header — typically author-derived and **UNVERIFIED** as an empirical model.
   new foundation coordinate, or novelty claim.** Executed checks and their limits are recorded in
   [validation](trust_kappa_rho_phi_2026-11-12/VALIDATION.md). Frozen foundation unchanged.
 
-## Programmable agency control (2026-12-01)
-
-- [Programmable behavioral machines as epistemic instruments](programmable_agency_control_2026-12-01.md) — R0 computational research proposal, CONJECTURED/UNVERIFIED; no amendment to the frozen foundation or claim of consciousness.
-
-
 ## Negotiated Synthetic Personas — TLICA × MINERVA causal self-model (2026-11-20)
 
 - [Research bridge](persona_consent_causal_self_2026-11-20/README.md) — scoped translation of κ/contact, ρ/integration, φ/toolkit discrimination, σ/source-map adequacy, μ/probe availability, affect/focus and consent into a host-managed character with dynamic state, explicit conversational agreement and non-authority-preserving character design.
@@ -122,7 +134,7 @@ header — typically author-derived and **UNVERIFIED** as an empirical model.
   **Research-tier, author-attributed; empirical mechanisms CONJECTURED/UNVERIFIED.
   Public-archive privacy-abstracted, not a verbatim exported transcript; foundation untouched.**
 
-**Continuation addendum (2026-10-21):** [Diogenes–Captain–Iroh leadership and stewardship](one_ring_thousand_dominoes_2026-10-21/LEADERSHIP_IROH_ADDENDUM.md) formalizes the author's chosen-hardship principle: a bidirectional, truth-preserving institutional air gap should turn unavoidable friction into team competence and future agency rather than laundering hidden leader depletion. Preserves direct author wording and corrections; candidate TLICA mapping, rivals, probes, and claim ledger. **Research-tier, empirical mechanisms unverified; main/foundation untouched.**
+**Continuation addendum (2026-10-21):** [Diogenes–Captain–Iroh leadership and stewardship](one_ring_thousand_dominoes_2026-10-21/LEADERSHIP_IROH_ADDENDUM.md) formalizes the author's chosen-hardship principle: a bidirectional, truth-preserving institutional air gap should turn unavoidable friction into team competence and future agency rather than laundering hidden leader depletion. Preserves direct author wording and corrections; candidate TLICA mapping, rivals, probes, and claim ledger. **Research-tier, empirical mechanisms unverified; foundation untouched.**
 
 **Further continuation (2026-10-21):** [Narrative–Causal Coupling and Task-Relative Agent Boundaries](one_ring_thousand_dominoes_2026-10-21/NARRATIVE_CAUSAL_BOUNDARIES_ADDENDUM.md) — direct author seeds, outside σ versus narrated source attribution, identity correlation ρ versus operational agency, no universal privileged agent perimeter, causal feedback without narrative/territory identity, synthetic conditional propositions and a [10-test finite witness](one_ring_thousand_dominoes_2026-10-21/narrative_causal_witness.py). **Unverified empirical applications; unchanged foundation.**
 
@@ -626,7 +638,7 @@ finite-model demonstration. The demos are shared across packages and therefore a
   the promoted application paper (now itself superseded by the publication-hardened **v1.0**,
   [`applications/moreish_ontology_v1_0.md`](../applications/moreish_ontology_v1_0.md), frozen 2026-09-20,
   tag `moreish-v1.0.2`) — it restored the on-`main` paper's bite over v0.2.8's cleaner
-  skeleton and superseded v0.1.0 on 2026-09-17; v0.2.8 is preserved as its immediate predecessor. The **raw Providence
+  skeleton and superseded v0.1.0 on 2026-09-17; v0.2.8 is preserved as its immediate predecessor. The [controller and decentering bridge](moreish_ontology_2026-09-13/CONTROLLER_MINDFULNESS_DECENTERING_BRIDGE_2026-09-29.md) records the later interpretation. The **raw Providence
   continuation** (source transcripts + clinical/biographical detail) is kept research-tier on
   branch `moreish-wwjd-moral-actuator-2026-09-14`, deliberately **off `main`**. Thematically in
   the actualization/recognition family and framed as a *light* on-ramp to
@@ -736,6 +748,10 @@ not run — passed.
   remain explicitly distinct. Includes a retrospective v5.5.0 bridge and a future integration
   handoff while preserving the manifesto's standalone identity. **Research-tier archive;
   foundation and application registration unchanged.**
+
+## Differential field model (2026-09-12)
+
+- [Working model](differential_field_model_2026-09-12/WORKING_MODEL.md) develops the differential reformulation. Compare [Identitatis I3–I4](principia_observatoris/IDENTITAS.md) for the extra assumptions required when weights move and a slow structure switches.
 
 ## Math-justification program — the dynamical substrate (2026-09-08)
 

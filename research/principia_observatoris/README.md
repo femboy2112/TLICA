@@ -30,8 +30,12 @@ In the finite fragment the carrier can recover the licensed TLICA operations. Th
 | [VI–VII · Relativitatis and Interoperabilitatis](FRAMES.md) | Can we share a meaning and still disagree about how to revise it? | Common readouts, loop obstructions, local probes, shared edits, institutional memory and the cost of repair. |
 | [VIII · Verificationis](TESTBED.md) | What did the next question actually buy? | Two observers, one hidden event, incompatible histories, duplicated sources, blind spots and budgeted experiments. |
 | [Synthesis · When did I need to know?](DEADLINES.md) | Was the right thing understood in time? | A least sufficient history and an exact communication criterion. Equal bandwidth can give opposite verdicts. |
+| [Synthesis · When both people are trying](COORDINATION.md) | Can two people with the same goal do their parts using different information? | A cycle measure of unavoidable error, exact communication tests and a sharp gap for pairwise checks. |
+| [Engineering · Minerva](MINERVA.md) | Can a system combine warrants and reverse a change? | The frame veto and the warrant meet differ. A duplicate addition can invalidate undo. |
 
 Read I before II. III and IV specify different response laws on I. V uses II for the observer's information, VI–VII use I for matching, and VIII instantiates the distinctions in a finite world. The deadline theorems combine II, V and VII. The [crosswalk](CROSSWALK.md) maps both foundation versions, fourteen papers, the companion and older research onto this structure. It also gives the missing-probe interval and the obstruction to chaining approximate equivalences.
+
+[Donor dispositions](DONORS.md) · [Executable checks](verify.py) · [Frozen results](receipts/)
 
 ## Boundaries
 

@@ -145,7 +145,7 @@ This increases strictly with $p$ for fixed $`0\le a<1`$. If only a scaled magnit
 
 **Theorem I5.** Two parameter triples $(a,\lambda,g)=(4/5,3/5,3)$ and $(3/5,4/5,4)$ give identical means and autocovariances at **all** lags. Yet the joint distribution of two consecutive signed readings identifies $p$ and $a$ in this family, even without knowing $g$.
 
-**Proof.** Each centered sign process has covariance at lag $k$ $\lambda^{|k|}$ by conditioning successively on the previous sign. On $|z|=1$ sum the two geometric series for its bilateral covariance transform. The filter taking signs to mismatch has lag series $1-(1-a)z/(1-az)$. Expanding both factors in the output covariance multiplies the input transform by the squared modulus of this filter and by $g^2$. All series converge absolutely. Thus
+**Proof.** Each centered sign process has covariance $\lambda^{|k|}$ at lag $k$ by conditioning successively on the previous sign. On $|z|=1$ sum the two geometric series for its bilateral covariance transform. The filter taking signs to mismatch has lag series $1-(1-a)z/(1-az)$. Expanding both factors in the output covariance multiplies the input transform by the squared modulus of this filter and by $g^2$. All series converge absolutely. Thus
 
 ```math
 \sum_{k\in\mathbb Z}\mathbb E[Z_0 Z_k]z^k

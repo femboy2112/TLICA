@@ -14,7 +14,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 RECEIPTS = HERE / "receipts"
 WITNESSES = ("replay", "carrier", "veritas", "identitas", "caloris",
-             "voluntas", "frames", "deadlines", "packing", "minerva")
+             "voluntas", "frames", "deadlines", "packing", "minerva", "coordination")
 SELF_CHECKS = ("testbed.py", "shared_ground/verify.py")
 
 

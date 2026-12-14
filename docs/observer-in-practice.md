@@ -44,6 +44,14 @@ A reflexive change might be as small as deciding together that future changes to
 
 There is a point at which explanation runs out. If the evidence available to both people fits several histories, “I don't know why” may be the most accurate conclusion. If someone declines to explain, curiosity does not entitle us to the rest of their history. A person can set a boundary or ask for repair without first solving the other person's mind.
 
+## What if both of us were trying?
+
+Imagine two volunteers arranging chairs before a meeting. One knows the sign-up count, the other knows how many chairs the venue already has. Each can bring or take away chairs. If the job is to make the final count equal the sign-ups, they can divide it by a rule agreed in advance. One adds the number of sign-ups and the other removes the venue's original count. This deliberately wasteful rule shows what is possible if movements are unrestricted.
+
+Change the job. Together they should bring exactly one spare chair if the room is short, and none otherwise. Each sees only their own count. Even with perfect arithmetic and a shared goal, they may need to speak. If attendance is one or two and the room starts with one chair, the first volunteer must change their contribution by one when attendance goes from one to two. If the room starts with two, that same volunteer must change it by zero. They cannot tell which rule to follow.
+
+[The coordination proof](../research/principia_observatoris/COORDINATION.md) measures this conflict. Its simplest remedy here is one yes-or-no message revealing the attendance. Whether that conversation was available is a question about the world. Whether either person wanted to help is a different question.
+
 ## A way to use the distinction
 
 1. Say what happened in a way the other person could correct.

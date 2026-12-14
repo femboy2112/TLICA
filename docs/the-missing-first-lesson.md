@@ -102,6 +102,7 @@ Any claim of effectiveness remains **UNVERIFIED** until those tests exist and su
 
 ## Continue reading
 
+- [“I heard you.” So why did nothing change?](observer-in-practice.md) — try the same misunderstanding from both sides.
 - [The three coordinates](three-coordinates.md) and [the TLICA wiki](README.md) — descriptive apparatus and its limitations.
 - [The Anarchist's Cookbook for Operating a Mind](../applications/anarchists_cookbook_operating_a_mind_v1_0.md) — the existing, fuller, hands-on field manual; practical hypotheses, not clinical treatment.
 - [This Is Water](../applications/this_is_water_truth_respecting_choice_v0_1_0.md) — the problem of getting self-knowledge into choice *before* the choice closes.

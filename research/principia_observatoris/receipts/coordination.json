@@ -1,0 +1,78 @@
+{
+  "binary": {
+    "graphs": 19683,
+    "minimum_symbols_for_zero": {
+      "1": 8643,
+      "2": 9768,
+      "3": 1272
+    },
+    "one_symbol_error_histogram": {
+      "0": 8643,
+      "1/2": 3300,
+      "1/3": 576,
+      "1/4": 6984,
+      "1/6": 180
+    },
+    "partitions": 98415,
+    "rejections_below": 27564
+  },
+  "hostile": {
+    "bounded_single_edge": {
+      "-3": "3",
+      "0": "0",
+      "1": "0",
+      "2": "0",
+      "3": "1"
+    },
+    "deletion_controls": 6,
+    "duplicate": [
+      "1/6",
+      "0",
+      "0"
+    ],
+    "graphs": 3,
+    "pair_controls": 3,
+    "parallel_conflict": [
+      "3/2",
+      "3/2",
+      "3/2"
+    ],
+    "partitions": 15,
+    "rejections_below": 7,
+    "triangle": [
+      "1/6",
+      "0",
+      "0"
+    ]
+  },
+  "staircase": {
+    "graphs": 4,
+    "minimum_error_by_alphabet": {
+      "2": [
+        "1/4",
+        "0"
+      ],
+      "3": [
+        "1/3",
+        "1/4",
+        "0"
+      ],
+      "4": [
+        "3/8",
+        "1/4",
+        "1/4",
+        "0"
+      ],
+      "5": [
+        "2/5",
+        "1/3",
+        "1/4",
+        "1/4",
+        "0"
+      ]
+    },
+    "partitions": 74,
+    "rejections_below": 70
+  },
+  "status": "PASS"
+}

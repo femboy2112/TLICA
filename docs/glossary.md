@@ -319,6 +319,23 @@ is unearned. [→](app-referent-routing.md)
 
 ---
 
+## Finite observer research
+
+These terms belong to [Principia Observatoris](../research/principia_observatoris/README.md). Try them on [the room and the invitation](observer-in-practice.md).
+
+| Term | What to check |
+| --- | --- |
+| SUCC | The order of actual events, including refusals and missed opportunities. Which came first? |
+| FUCC | A specified reciprocal question. Which earlier situations could explain this record? Which future goal makes a difference now? The two calculations differ. |
+| Mark and CUCC | A mark identifies the event, time, source, version and conditions. CUCC joins the two accounts only where they can hold together on that mark. |
+| Operational equivalence | Every permitted check in a specified family gives the same result, or the same law for random reports. New tools can break the tie. |
+| Objective observer | The distinctions made by the whole lawful family, with contexts preserved. A formal limit can include consistent descriptions with no actual realization. |
+| Innovation | What the new record adds to the best prediction of a fixed target in a specified probability model. It need have no bearing on the present choice. |
+| μ (mu) | [File 3 §8.3](../foundation/3_formal_apparatus.md) weights probes according to focus and contact. Record which tests had positive weight, which could be performed and which actually ran separately. |
+| Source adequacy | Did the proposed source map σ include what actually produced this encounter? A correct answer can come with a wrong explanation. |
+| Toolkit closure | What existing tools can be combined to do under the rules. A route might exist yet be out of reach today. |
+| Viability | Can one policy using only available information meet the specified constraints in every allowed case? It matters which choices are still open. |
+
 ## Borrowed terms — scope pins
 
 The archive is a philosophy built *using* mathematics, so it borrows math/physics-general words
