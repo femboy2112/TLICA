@@ -1,0 +1,210 @@
+{
+  "active_families": {
+    "0": 8,
+    "1": 24,
+    "2": 24,
+    "3": 8
+  },
+  "best_after_loss": {
+    "0": "3/2",
+    "1": "1",
+    "2": "1/2",
+    "3": "0"
+  },
+  "counts": {
+    "all_ablation_replays": 512,
+    "confounded_offset": 2,
+    "constant_cue_decay": 1,
+    "correlated_forcing": 3,
+    "erase": 1,
+    "full_vs_reduced": 192,
+    "holdout_decode": 1,
+    "holdout_reduction": 2,
+    "indistinguishable_extremes": 3,
+    "new_schedule": 1,
+    "no_activation": 1,
+    "noisy_forgery": 2,
+    "omit_feedback_mutant": 2,
+    "optimal_schedule": 1,
+    "permanent_trace_mutant": 1,
+    "three_return_consensus": 72,
+    "tight_noise": 6,
+    "true_candidate_survives": 192,
+    "two_return_rank": 84,
+    "unknown_corruption": 64,
+    "worst_deletion": 256
+  },
+  "covariance": {
+    "independent": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ]
+    ],
+    "opposite": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "same": [
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "4"
+      ]
+    ]
+  },
+  "erase_adjusted": [
+    "-7/3",
+    "0",
+    "0",
+    "0"
+  ],
+  "erase_visible": [
+    1,
+    "-11/3",
+    "40/9",
+    "-823/135",
+    "2159/405",
+    "-3238/1215",
+    "-26291/18225"
+  ],
+  "estimate": "-7/3",
+  "extrapolation": {
+    "decoded": [
+      "5/2",
+      "2/3"
+    ],
+    "gates": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "input": [
+      -2,
+      1,
+      -1,
+      2,
+      0,
+      -2,
+      1,
+      -1
+    ],
+    "predicted_returns": [
+      "13",
+      "44/3",
+      "127/9",
+      "13",
+      "1093/81",
+      "3239/243"
+    ],
+    "raw": [
+      6,
+      "22/5",
+      "-156/25",
+      "1313/125",
+      "13501/625",
+      "610643/28125",
+      "6028697/281250",
+      "337519921/12656250",
+      "5052717901/189843750"
+    ]
+  },
+  "holdout": [
+    {
+      "adjusted": [
+        "-34/21",
+        "-19/42",
+        "11/84"
+      ],
+      "family": 0,
+      "gate": [
+        1,
+        1,
+        1
+      ],
+      "input": [
+        -2,
+        1,
+        -1,
+        2,
+        0
+      ],
+      "regressor": [
+        "1",
+        "1/2",
+        "1/4"
+      ],
+      "visible": [
+        1,
+        "-11/3",
+        "40/9",
+        "-5086/945",
+        "24961/5670",
+        "-9307/4860"
+      ]
+    },
+    {
+      "adjusted": [
+        "-3/7",
+        "-67/42",
+        "-3/7",
+        "-121/168",
+        "-193/336"
+      ],
+      "family": 1,
+      "gate": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "input": [
+        -1,
+        2,
+        0,
+        -2,
+        1,
+        -1,
+        2
+      ],
+      "regressor": [
+        "0",
+        "1/2",
+        "0",
+        "1/8",
+        "1/16"
+      ],
+      "visible": [
+        2,
+        "-7/3",
+        "23/9",
+        "-1637/945",
+        "-16483/5670",
+        "734/243",
+        "-4164467/1020600",
+        "4365463/1224720"
+      ]
+    }
+  ],
+  "holdout_weight": "7/15",
+  "permanent_mutant": "-77/144",
+  "status": "PASS",
+  "total": 1399
+}

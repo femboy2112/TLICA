@@ -1,0 +1,145 @@
+{
+  "decoder": {
+    "R": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        10,
+        11
+      ]
+    },
+    "R+c": {
+      "cost": "3/4",
+      "feasible": true,
+      "initial_range": true,
+      "missed_ticks": [],
+      "ranks": [
+        12,
+        12
+      ]
+    },
+    "R+c+serial": {
+      "cost": "3/4",
+      "feasible": true,
+      "initial_range": true,
+      "missed_ticks": [],
+      "ranks": [
+        16,
+        16
+      ]
+    },
+    "R+serial": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        12,
+        13
+      ]
+    },
+    "c": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        10,
+        11
+      ]
+    },
+    "c+serial": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        12,
+        13
+      ]
+    },
+    "decoded_y": {
+      "cost": "3/4",
+      "feasible": true,
+      "initial_range": true,
+      "missed_ticks": [],
+      "ranks": [
+        10,
+        10
+      ]
+    },
+    "none": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        9,
+        10
+      ]
+    },
+    "serial": {
+      "cost": null,
+      "feasible": false,
+      "initial_range": true,
+      "missed_ticks": [
+        0
+      ],
+      "ranks": [
+        10,
+        11
+      ]
+    }
+  },
+  "status": "PASS",
+  "sweep": {
+    "by_system": {
+      "closed_early": {
+        "feasible": 326,
+        "journal_failure": 444,
+        "range_failure": 0
+      },
+      "oblique": {
+        "feasible": 380,
+        "journal_failure": 390,
+        "range_failure": 0
+      },
+      "orthogonal": {
+        "feasible": 333,
+        "journal_failure": 437,
+        "range_failure": 0
+      },
+      "rank_two": {
+        "feasible": 179,
+        "journal_failure": 283,
+        "range_failure": 308
+      },
+      "redundant": {
+        "feasible": 380,
+        "journal_failure": 390,
+        "range_failure": 0
+      },
+      "zero": {
+        "feasible": 154,
+        "journal_failure": 0,
+        "range_failure": 616
+      }
+    },
+    "canonical_or_full_replays": 30,
+    "cases": 4620,
+    "journal_chains": 154,
+    "targets": 5
+  }
+}

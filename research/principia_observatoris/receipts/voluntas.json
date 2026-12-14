@@ -1,0 +1,155 @@
+{
+  "action": {
+    "laws": 81,
+    "perturbations": 243
+  },
+  "coding": {
+    "evaluations": 27783,
+    "min_labels_1_2_3_impossible": [
+      [
+        3,
+        18,
+        6,
+        316
+      ],
+      [
+        78,
+        132,
+        6,
+        127
+      ],
+      [
+        343,
+        0,
+        0,
+        0
+      ]
+    ],
+    "viable": 13716
+  },
+  "countermodels": "PASS",
+  "edit": {
+    "cases": {
+      "erased": {
+        "G_filter": 1,
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": false,
+        "remaining": 0,
+        "wins": false
+      },
+      "gain_only": {
+        "G_filter": 0,
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": true,
+        "remaining": 0,
+        "wins": false
+      },
+      "no_slack": {
+        "enabled": false
+      },
+      "no_token": {
+        "enabled": false
+      },
+      "not_certified": {
+        "enabled": false
+      },
+      "outside": {
+        "G_filter": 1,
+        "cells": [
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": false,
+        "remaining": 1,
+        "wins": true
+      },
+      "self": {
+        "G_filter": 1,
+        "cells": [
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": false,
+        "remaining": 0,
+        "wins": true
+      },
+      "uncalibrated": {
+        "G_filter": 1,
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": false,
+        "remaining": 0,
+        "wins": false
+      },
+      "wait": {
+        "G_filter": 0,
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "enabled": true,
+        "gain_changed": false,
+        "remaining": 1,
+        "wins": false
+      }
+    },
+    "guesses_by_calibration": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "holdout_supports": 1652,
+  "packets": {
+    "feasible": 565,
+    "infeasible": 587
+  },
+  "status": "PASS"
+}

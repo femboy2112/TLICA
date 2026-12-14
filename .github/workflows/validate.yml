@@ -2,7 +2,7 @@ name: Archive validation
 
 # Mirrors the local `make validate` gate in CI: link integrity, self-containment,
 # terminology pins, GitHub-math source validity (TLICA tiered + SMPTeX portable), and
-# the mobile-fallback drift check. All pure standard-library Python 3 -- no LaTeX, no
+# the mobile-fallback drift check and finite observer replays. All pure standard-library Python 3 -- no LaTeX, no
 # render toolchain, no network. The PNG *build* is deliberately NOT run here (it needs
 # Node + mathjax-full + CairoSVG + Pillow); CI only verifies committed images against
 # their sources, which is stdlib-only.
@@ -14,6 +14,9 @@ on:
       - '**/*.md'
       - '**/*.markdown'
       - 'scripts/**'
+      - 'tests/**'
+      - 'research/principia_observatoris/**'
+      - 'research/principia_observatoris_cucc_2026-12-14/**'
       - 'Makefile'
       - 'assets/mobile/**'
       - 'assets/mobile-tlica/**'
@@ -23,6 +26,9 @@ on:
       - '**/*.md'
       - '**/*.markdown'
       - 'scripts/**'
+      - 'tests/**'
+      - 'research/principia_observatoris/**'
+      - 'research/principia_observatoris_cucc_2026-12-14/**'
       - 'Makefile'
       - 'assets/mobile/**'
       - 'assets/mobile-tlica/**'

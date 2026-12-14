@@ -52,6 +52,15 @@
 - **Policy:** **do not use the GitHub Android app as the visual certification reference for SMPTeX**; use the rendered page in a real web browser. Keep app behavior separately marked as an **uncertified / presentation-degraded user report**.
 - **Provenance:** screenshot supplied in conversation (not uploaded into this public repository); exact viewed commit, app build number, and screenshot capture parameters are unavailable.
 
+## TLICA trust dossier observation · O-2026-11-13-TRUST-DISPLAY-ESCAPES
+
+- **Surface and provenance:** assistant-inspected GitHub repository Markdown in desktop Chrome on 2026-11-13 UTC (2026-11-12 America/New_York). Exact immutable URLs, commits, TeX bodies, and per-block outcomes are in the [render observation record](../../research/trust_kappa_rho_phi_2026-11-12/RENDER_OBSERVATION.json).
+- **Observed failure:** at commit `37e60fdcdad620892608c7f9c705c29599b0e0c3`, four displays in the trust formalism lost literal set braces or rendered the thin-space escape as a comma. The source guard had passed. Other equations on the page displayed mathematical notation.
+- **Narrow repair and control:** at commit `7340d8c9b66e76a0b419f40e9f6d2b63e512dd7a`, those four TeX bodies were unchanged and only their display delimiters changed to fenced math. The assistant visually observed the restored braces and corrected differential spacing in all four blocks. This is a sequential before/after comparison, not a same-page randomized experiment.
+- **Verdict:** **VISUALLY OBSERVED PASS for the four repaired blocks.** Markdown escape consumption is a plausible mechanism, not a proven parser-stage diagnosis. The observation does not justify banning dollar-pair displays globally.
+- **Cross-surface boundary:** mobile browsers, the native app, wiki, and PR/issue Markdown were not checked. Screenshots remain in the conversation; the record supplies reproducible source and immutable page references. See the [dossier validation](../../research/trust_kappa_rho_phi_2026-11-12/VALIDATION.md) for the separate mathematical and source checks.
+- **Addendum observation, O-2026-11-13-TRUST-INLINE-TARGET:** the same record binds a second repair. Six fenced displays rendered in the osmotic/social addendum at `3747ca8283945c29f6096d3285b4ea93b294d11f`, while an assumption containing starred target symbols suffered an inline Markdown collision. Four affected inline expressions were protected with GitHub's dollar-backtick delimiters, without changing their TeX. At `9ebcd65d6215b45978ae07d7d28b15ededb61bd0`, the assistant observed the repaired target subscripts, inequality, and surrounding notation after asynchronous math rendering completed. **PASS for those inspected components**, not a whole-archive or cross-surface certificate.
+
 ## How to change a verdict
 
 1. Open the exact **GitHub-rendered** page at an immutable commit. Log SHA, URL, UTC date, and browser.
@@ -88,3 +97,19 @@ editing preserved or paused work to satisfy a linter is out of scope) and are ad
 **Not touched.** The frozen foundation (`foundation/0..5_*.md`) was read for equation
 projection but not edited; its 130 single-line `$$` display blocks are the
 GitHub-documented form and were deliberately left as-is.
+
+## 2026-12-14 · Principia Observatoris
+
+[Exact page URLs, commits and observed outcomes](observer-render-review.json) · [Validation record](../../research/principia_observatoris/VALIDATION.md)
+
+Assistant observations in GitHub's desktop repository preview. The count in the record, where given, is the number of rendered math elements in the article. The reviewed pages had separate checks for literal dollar remnants and selected visual inspections. A count alone cannot certify mathematical fidelity.
+
+| Context | Challenge | Working comparison and meaning |
+| --- | --- | --- |
+| #19, 865f2e9 to 1478b7b | A focus-weight equation printed raw. Nearby arrow labels collided. | Use backtick-protected inline math and separate labels. Check the dependence on focus, outside contact and the probe set. Normalized pairing kernel sampled again at f09abf9. |
+| #31, 1478b7b to 461d39e | O-04 in a display with two star superscripts, as in `B^*(BB^*)`, became a missing-brace error. | The fenced math version rendered both adjoints and the pseudoinverse. The order of incidence factors and the subtraction from identity are unchanged. |
+| Veritas and Identitas, 461d39e to f09abf9 | `$d$th` and `lag-$k$` printed raw. | Put the isolated variables after “order” and “lag”. Same difference order and covariance index. |
+| Caloris, 461d39e to f09abf9 | The three-row aligned memory expansion with two short strict-inequality sums reported a brace error. | The preceding two-row aligned block worked. Three separate fenced equations with sums from zero through the preceding tick worked. The hidden initial condition and all earlier drives remain. No unique cause attributed to the environment or macro. |
+| Coordination, f09abf9 | Nested extrema, cycle lengths, ceiling and error fraction | Visual sample of E3–E4 confirmed the direction of the tolerance test, factor of two and final denominator. |
+
+Coverage is specific to these repository pages. Human review, Android, rendered wiki, PR comment and alternate browser surfaces remain UNVERIFIED. No universal ban or new macro follows.

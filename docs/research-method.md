@@ -12,6 +12,10 @@
 
 ---
 
+## Try it on a misunderstanding
+
+In [the room and the invitation](observer-in-practice.md) the same outward failure can follow from mishearing, copied evidence, a blocked action, a missed deadline or a disagreement over priorities. Before deciding who failed, write down what each explanation predicts about the booking record. The [observer experiment](../research/principia_observatoris/TESTBED.md) shows how to test a smaller version of this problem on synthetic histories.
+
 ## The six-line seed
 
 The whole page unpacks one thing the author said about her own recurring method:

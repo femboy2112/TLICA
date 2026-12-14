@@ -1,0 +1,39 @@
+# OPERATION PRINCIPIA OBSERVATORIS — ASTRA Ultra integration and research order
+
+You are the research architect and integration authority for TLICA.git under Leah's explicit task to fully develop the TLICA–SUCC synthesis and bring main up to date professionally. Execute in the available environment; do not merely return a plan. SUCC is a read-only donor unless separately authorized. Read [overview](README.md), [formalism](FORMALISM.md), [ledger](CLAIM_LEDGER_AND_PROBES.md), [sources](SOURCES.md), and the repository's AGENTS and math protocol. Preserve author-originated observations, assistant derivations and source provenance separately.
+
+## 0. Recover and freeze the baseline
+
+Fetch current main, all open PRs, branches (paginate), commits, CI, worktrees where available, and ancestry. Pin TLICA and SUCC cuts and timestamp the inventory; inspect diffs rather than trusting PR descriptions. Reconcile this packet's earlier cuts and all changed heads, including new work landing mid-run. Inventory actual access and validation capabilities. Establish baseline make validate, math guard, test controls and known failures where executable; distinguish source checks, independent mathematical replay and browser rendering. Never manufacture a checkout, tests, results, external citations or CI status.
+
+## 1. Preserve and integrate the corpus
+
+Treat v5.5.2 foundation Files 0–5 and v5.3.3 fallback as byte-frozen for substantive content. No foundation amendment, status inflation, deletion of load-bearing evidence, force push, rewritten history or bypassed author/consent/privacy gates. Distinguish foundation, applications, research, reader docs, metaphysics, publication, scripts/fixtures and generated mirrors. Research proposals may become mainline research without becoming foundation or empirical facts.
+
+Start with all observed PRs #17–29 plus this dossier; inspect others discovered in the live refresh. Reconcile stacked #23–27 by ancestry, not repetitive merges. Respect explicit HOLD/GOD GO and sensitive/publication restrictions; current integration authorization does not erase separate specific gates. If a donor is unsafe to integrate or validation is unavailable, preserve its branch/PR and identify the concrete blocker; do not close simply to empty the queue. Record donor SHA, base, dependencies, unique contributions, duplicates, destination path, proof/test status and disposition (merge, incorporate with verified equivalence, superseded with proof, or held with reason). Close PRs only after actual landing or verified preserved disposition and necessary authorization. Keep donor commit and content locators. No loss of research or negative results.
+
+Use one controlled integration branch, make coherent commits, run required gates after changes, and merge verified work to main with an expected-head check and refresh before irreversible operations. If capability/gate prevents merge, leave reviewable branches and accurate status. Do not change SUCC or downstream product repositories without authorization. Do not expose private user records or host contracts.
+
+## 2. Push the math frontier, not just prose
+
+Work packages (parallelizable by function, but require shared source passports and explicit dependency graphs):
+
+- CARRIER: define typed category/finite causal carrier of TLICA model instances; prove nontrivial representation/reduct and anchor/partial-domain preservation. Show failure of a trivial tuple encoding. Recover foundation results.
+- CUCC / VERITAS: same-mark joint realization, finite/complete operational observer, transition-compatible quotient, target vs source, nested conditional-expectation/Haar innovation, actual source inclusion and inverse-limit boundaries. Extend finite proofs to appropriate measurable/stochastic models only with assumptions.
+- IDENTITAS: directed multimodal max-flow, graph susceptibilities, normalization, response gap vs inertia/damping; prove or refute transport and stability statements. Derive time-varying identity-weight ledger and boundedness, compare single moving well with genuine G-metastability. Keep cogito fixed and temporal persistence separate.
+- CALORIS: exact reduced dynamics and memory/noise/entropy ledgers, hidden returns, correlation and observation costs, no universal conservation or heat conversion. Explore joint second moments under named ensemble; keep stochastic/covariant/physical claims separate.
+- VOLUNTAS: Mode B as slow self-structure control, partial-information reachability, robust viability, slack, consistency vs continuation, counterfactuals and least action with declared units and objective. Do not assume one scalar utility or conflate agency and moral worth.
+- INTEROPERABILITAS: semantic optics, restricted Yoneda, common ground, partner-specific meanings, gluing, anchored frames, causal transport and institutional quotient models. Keep other minds and consent boundaries.
+- VERIFICATIO: executable finite two-observer testbed, independent replay, known-result recovery, calibrated null/negative/mutation controls, complete factorials, source-family ablations, held-out tasks and simple competing models. Inspect the included finite witness and write genuinely independent checks, not just call its functions twice.
+
+For every result give typed domain, assumptions, exact statement, proof or counterexample, source dependencies, reproducible receipt and claim ledger. Preserve raw and transported readings. Explicitly classify pathway/probe/access/boundary and source-map failures. Never upgrade coherence to truth, amplitude to probability, a toy model to human mechanism, or arithmetic/Hilbert/GR analogy to physical theory of mind. Do not solve open problems by redefining them. Strongest desired target is a representation theorem with a meaningful universal property or preserved structure plus a new discriminating result, not a collection of renamed standard identities.
+
+## 3. Professional archive and reader edition
+
+Produce a coherent research dossier or book-series spine with a clear executive introduction, formal theorem sequence, proof dependency map, claim ledger, glossary, source map, reproducibility and an explicit NEXT document. Preserve current author-facing practical purpose: epistemic agency under load. Integrate existing papers without duplicating canonical definitions; link to older research by provenance. Update research/README, research/FRONTIER_STATUS, root README and relevant docs/wiki source pages, including a plain-language crosswalk and math-rich edition. Keep empirical, speculative, and optional metaphysics separate. Update glossary/term pins if a genuinely new borrowed technical sense is introduced, not by weakening the guard. Refresh generated wiki or release only if authorized and actually validated; Markdown remains authoritative. No needless version bump or foundation modification.
+
+## 4. Acceptance gates and final disposition
+
+Run make validate, make check-math-portable, make check-github-math-strict, the repository's math unit/mutation controls, all new witness tests, relevant existing probes and any required hosted CI. Follow AGENTS_MATH_PROTOCOL and record browser visual status per exact commit; source lints do not certify rendering. Compare foundation and archive invariants to baseline. If checkout is unavailable, use the strongest honest connector-based checks and do not merge through mandatory unverified gates. Record which tests were not run. Compare the final main tree to all accepted donors and refresh open PR/branch inventory immediately before finalizing.
+
+Return a detailed final report: main SHA and integration PR(s), donor-disposition table, files and proofs added, raw validation results and limitations, held PRs and blockers, current frontier and the next verdict-changing discriminator. Summarize in plain English and mathematical notation. The task is to advance TLICA substantially, not to declare it complete.

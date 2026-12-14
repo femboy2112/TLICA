@@ -31,6 +31,22 @@ The aim is **epistemic agency under load**: preserving enough cognitive, emotion
 
 ---
 
+## Current research · Principia Observatoris
+
+Two people agree a plan has changed. One updates the invitation. The other expected a new room.
+What did each hear, what could they check, and who could still change the booking?
+[Try the example from both sides](docs/observer-in-practice.md).
+
+[**Principia Observatoris · TLICA × SUCC**](research/principia_observatoris/README.md) asks
+how a finite observer can discover and correct a mistake. **SUCC × FUCC ∼ CUCC** connects
+the order of events with what we can reconstruct from them, requiring both accounts to fit
+the same history, sources and available actions. The proofs concern specified mathematical
+models. The human explanations remain open.
+
+[How the papers fit together](research/principia_observatoris/CROSSWALK.md) · [Open questions](research/FRONTIER_STATUS.md) · [Integration history](research/principia_observatoris/DONORS.md)
+
+---
+
 ## From the author
 
 > This is the sum total of everything I've learned after studying myself as a human
@@ -114,13 +130,13 @@ exactly what their independence predicts.
 
 ## 2. The three coordinates
 
-Every content in your field — a perception, a thought, a feeling, a memory — gets three
-measurements:
+For a perception, thought, feeling or memory, ask three separate questions.
 
 - **Contact (κ, "kappa")** — how much it is interacting with you *right now*. The world
   pressing on perception, the body in current sensation.
-- **Truth-indistinguishability (φ, "phi")** — how indistinguishable-from-true it is when
-  you reason about it. What holds up; what can't be denied without contradiction.
+- **Truth-indistinguishability (φ, "phi")** — how well it holds up under the checks
+  your toolkit makes possible. If you can construct no verification path, Tier 3 φ is
+  undefined. Even a high reading leaves open whether you traced it to the right source.
 - **Identity-correlation (ρ, "rho")** — how integrated it is into *you*: what would alter
   who you are if it were removed.
 
@@ -425,6 +441,16 @@ nothing in the frozen theory depends on them.
 
 ## 9. The documents
 
+| Where to look | Entry points |
+| --- | --- |
+| Frozen foundation | [v5.5.2 reading guide](foundation/0_reading_guide.md) · [v5.3.3 fallback](foundation/previous_v5.3.3/) |
+| Applications | [Papers](applications/) · [Plain-language summaries](docs/applications.md) |
+| Active mathematical research | [Observer proofs](research/principia_observatoris/README.md) · [Frontier](research/FRONTIER_STATUS.md) |
+| Historical research and provenance | [Dossiers](research/README.md) · [Handoffs](handoffs/) · [Publication archive](publication/semantic-interoperability/README.md) |
+| Readers | [Wiki source](docs/README.md) · [Field manual](applications/anarchists_cookbook_operating_a_mind_v1_0.md) |
+| Voluntary companion | [Metaphysics](metaphysics/README.md) |
+| Computation and checks | [Observer testbed](research/principia_observatoris/TESTBED.md) · [Replay](research/principia_observatoris/verify.py) · [Validation](Makefile) · [Scripts](scripts/) |
+
 ### Foundation (v5.5.2 — current; frozen, main-but-experimental)
 
 > **Version note.** The v5.4.x–v5.5.x line seats a new **dynamical apparatus** (Sections 8.9–8.11) that is
@@ -480,17 +506,16 @@ the [applications wiki](docs/applications.md).
 | [`self_applied_architecture_v0_8.md`](applications/self_applied_architecture_v0_8.md) | — | v0.8 | Working doc (pre-prose) | Full frozen architecture behind the prose draft |
 | [`self_applied_architecture_v0_6.md`](applications/self_applied_architecture_v0_6.md) | — | v0.6 | Working doc (pre-prose) | Earlier architecture-freeze skeleton |
 
-### Research notes (exploratory — dated, un-versioned)
+### Mathematical research and historical notes
 
-Beyond the finished application papers, an exploratory tier of working notes lives in
-[`research/`](research/) — raw derivations and dossiers, author-derived and typically
-**UNVERIFIED** as empirical models. They are dated rather than versioned and are *not* part
-of the frozen foundation. [`research/README.md`](research/README.md) is the research tier's
-full front page; the most developed threads are surfaced below. First, the grokking /
-toolkit-closure dossier, which has a full plain-language wiki page:
+Start with the [observer construction](research/principia_observatoris/README.md).
+The [research index](research/README.md) preserves its sources, alternative models,
+earlier drafts and negative results. Each carries its own scope and status. For example,
+the learning program asks when a new check becomes possible and when a learner starts using it.
 
 | Document | Date | Status | What it does |
 |---|---|---|---|
+| [Grokking Abiogenesis](research/grokking_abiogenesis_2026-11-26.md) | 2026-11-26 | **CONJECTURED / UNVERIFIED** | Asks whether rare examples showing how one tool changes another help explain a delay in generalization. |
 | [`grokking_as_toolkit_closure_2026-08-29.md`](research/grokking_as_toolkit_closure_2026-08-29.md) | 2026-08-29 | Research paper — **CONJECTURED** | Reads **grokking** (a learner's delayed jump from *memorizing* cases to *generalizing* the rule behind them) through the theory's own developmental vocabulary. It separates the moment a global understanding first becomes **constructible** (t★) from the later moment it actually **takes over behavior** (t_grok), proves an exact gauge obstruction that leaves disconnected evidence unidentifiable, and defines "nerf-grokking" (when the global route is blocked, unbuildable, or permanently subordinate). **Foundation impact: none.** |
 | [`grokking_toolkit_closure_experiment_protocol_2026-08-29.md`](research/grokking_toolkit_closure_experiment_protocol_2026-08-29.md) | 2026-08-29 | Protocol — **UNRUN** | Preregisterable bridge-topology experiment that would test the account by changing only the connectivity of the evidence while holding sample count fixed; all outcomes explicitly **UNRUN / UNVERIFIED**. |
 

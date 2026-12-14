@@ -1,0 +1,170 @@
+{
+  "composition": [
+    {
+      "composed": 8,
+      "depth": 2,
+      "extra_bits": 1,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2
+      ],
+      "n": 3
+    },
+    {
+      "composed": 16,
+      "depth": 3,
+      "extra_bits": 2,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2,
+        2
+      ],
+      "n": 4
+    },
+    {
+      "composed": 32,
+      "depth": 4,
+      "extra_bits": 3,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "n": 5
+    },
+    {
+      "composed": 64,
+      "depth": 5,
+      "extra_bits": 4,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n": 6
+    },
+    {
+      "composed": 128,
+      "depth": 6,
+      "extra_bits": 5,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n": 7
+    },
+    {
+      "composed": 256,
+      "depth": 7,
+      "extra_bits": 6,
+      "handoff": 4,
+      "isolated": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n": 8
+    }
+  ],
+  "joint": {
+    "joint_tables": 4096,
+    "strict_subproducts": 4024,
+    "suffix_comparisons": 36864
+  },
+  "reduct": {
+    "common_commands_under_veto": [
+      "decline"
+    ],
+    "inside": 7,
+    "outside": 21,
+    "raw_red_origins": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "words": 45
+  },
+  "status": "PASS",
+  "three_bit_codes": {
+    "composed": {
+      "8": 1
+    },
+    "handoff": {
+      "4": 1,
+      "5": 4,
+      "6": 6,
+      "7": 4,
+      "8": 1
+    },
+    "partitions": 4140
+  },
+  "typed": {
+    "availability_path_cases": 4,
+    "contact": [
+      [
+        "undefined",
+        0
+      ],
+      [
+        "empty",
+        0
+      ],
+      [
+        "mapped",
+        0
+      ]
+    ],
+    "invalid_inputs_rejected": 4,
+    "order": [
+      "0",
+      "1"
+    ],
+    "phi": [
+      [
+        "outside"
+      ],
+      [
+        "core",
+        1,
+        -1
+      ],
+      [
+        "undefined"
+      ],
+      [
+        "incomplete"
+      ],
+      [
+        "empirical",
+        1,
+        -1
+      ],
+      [
+        "empirical",
+        1,
+        -2
+      ]
+    ]
+  }
+}

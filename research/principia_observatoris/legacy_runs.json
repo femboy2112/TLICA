@@ -1,0 +1,240 @@
+[
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/bridge_obstruction_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-bridge_obstruction_demo",
+    "bytes": 1947
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/context_atlas_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-context_atlas_demo",
+    "bytes": 4869
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/empirical_qm_host_reflection_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-empirical_qm_host_reflection_demo",
+    "bytes": 3657
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/host_mediated_support_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-host_mediated_support_demo",
+    "bytes": 1447
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/local_realizability_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-local_realizability_demo",
+    "bytes": 2557
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/param_optic_reparam_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-param_optic_reparam_demo",
+    "bytes": 7390
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/place_square_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-place_square_demo",
+    "bytes": 2994
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/quantum_copy_transport_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-quantum_copy_transport_demo",
+    "bytes": 1746
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/semantic_optics_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-semantic_optics_demo",
+    "bytes": 2093
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/semantic_optics_2026-10-01/yoneda_transport_forms_demo.py",
+    "exit": 0,
+    "log": "semantic_optics_2026-10-01-yoneda_transport_forms_demo",
+    "bytes": 2830
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/tlica_higgs_phenomenological_mass_2026-10-21/causal_diagram_witness.py",
+    "exit": 0,
+    "log": "tlica_higgs_phenomenological_mass_2026-10-21-causal_diagram_witness",
+    "bytes": 1977
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/tlica_higgs_phenomenological_mass_2026-10-21/finite_higgs_witness.py",
+    "exit": 0,
+    "log": "tlica_higgs_phenomenological_mass_2026-10-21-finite_higgs_witness",
+    "bytes": 1471
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/tlica_higgs_phenomenological_mass_2026-10-21/frame_scattering_imprinting_witness.py",
+    "exit": 0,
+    "log": "tlica_higgs_phenomenological_mass_2026-10-21-frame_scattering_imprinting_witness",
+    "bytes": 2373
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/trust_kappa_rho_phi_2026-11-12/finite_witness.py",
+    "exit": 0,
+    "log": "trust_kappa_rho_phi_2026-11-12-finite_witness",
+    "bytes": 1354
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/one_ring_thousand_dominoes_2026-10-21/narrative_causal_witness.py",
+    "exit": 0,
+    "log": "one_ring_thousand_dominoes_2026-10-21-narrative_causal_witness",
+    "bytes": 1365
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/salience_frame_provenance_2026-10-14/finite_witness.py",
+    "exit": 0,
+    "log": "salience_frame_provenance_2026-10-14-finite_witness",
+    "bytes": 867
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/actualization_recognition_2026-09-09/structural_checks.py",
+    "exit": 0,
+    "log": "actualization_recognition_2026-09-09-structural_checks",
+    "bytes": 2951
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/distributed_institutional_realization_2026-09-15/badge_door_demo.py",
+    "exit": 0,
+    "log": "distributed_institutional_realization_2026-09-15-badge_door_demo",
+    "bytes": 1487
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/distributed_institutional_realization_2026-09-15/quotient_demo.py",
+    "exit": 0,
+    "log": "distributed_institutional_realization_2026-09-15-quotient_demo",
+    "bytes": 2079
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/geometry_of_actualization_2026-09-07/support_demo.py",
+    "exit": 0,
+    "log": "geometry_of_actualization_2026-09-07-support_demo",
+    "bytes": 3505
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/substrate_round2_metastability_2026-09-17_latency_probe.py",
+    "exit": 0,
+    "log": "research-substrate_round2_metastability_2026-09-17_latency_probe",
+    "bytes": 345
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/stickman_affective_dynamics_2026-09-26/stickman_dynamics_demo.py",
+    "exit": 0,
+    "log": "stickman_affective_dynamics_2026-09-26-stickman_dynamics_demo",
+    "bytes": 140
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/moreish_ontology_2026-09-13/greedy_vs_option_demo.py",
+    "exit": 0,
+    "log": "moreish_ontology_2026-09-13-greedy_vs_option_demo",
+    "bytes": 551
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/children_of_our_enemies_2026-09-10/toy_models.py",
+    "exit": 0,
+    "log": "children_of_our_enemies_2026-09-10-toy_models",
+    "bytes": 6290
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/manhattan_syndrome_ai_archetypes_2026-09-21/probe_e_synthetic.py",
+    "exit": 0,
+    "log": "manhattan_syndrome_ai_archetypes_2026-09-21-probe_e_synthetic",
+    "bytes": 4882
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/adultclub_ontologically_broken_2026-10-11/finite_support_dependency.py",
+    "exit": 0,
+    "log": "adultclub_ontologically_broken_2026-10-11-finite_support_dependency",
+    "bytes": 928
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/adultclub_ontologically_broken_2026-10-11/finite_update_countermodels.py",
+    "exit": 0,
+    "log": "adultclub_ontologically_broken_2026-10-11-finite_update_countermodels",
+    "bytes": 569
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/cultural_interoperability_2026-09-22/run_checks.py",
+    "exit": 0,
+    "log": "cultural_interoperability_2026-09-22-run_checks",
+    "bytes": 4503
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/cultural_interoperability_2026-09-22/mutation_checks.py",
+    "exit": 0,
+    "log": "cultural_interoperability_2026-09-22-mutation_checks",
+    "bytes": 366
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/tlica_epic_path_geometry_2026-10-03/v0.5.2/tlica_epic_read.py research/tlica_epic_path_geometry_2026-10-03/v0.5.2/examples/dryer_world_first.tlica",
+    "exit": 0,
+    "log": "dryer_world_first",
+    "bytes": 1415
+  },
+  {
+    "dir": ".",
+    "cmd": "python3 -B research/tlica_epic_path_geometry_2026-10-03/v0.5.2/tlica_epic_read.py research/tlica_epic_path_geometry_2026-10-03/v0.5.2/examples/semantic_wake_world_first.tlica",
+    "exit": 0,
+    "log": "semantic_wake_world_first",
+    "bytes": 465
+  },
+  {
+    "dir": "research/cultural_realness_atlas_2026-09-22",
+    "cmd": "python3 -B -m unittest discover -v",
+    "exit": 0,
+    "log": "cultural_realness_atlas_2026-09-22",
+    "bytes": 3017
+  },
+  {
+    "dir": "research/vernacular_dynamics_2026-10-12",
+    "cmd": "python3 -B -m unittest discover -v",
+    "exit": 0,
+    "log": "vernacular_dynamics_2026-10-12",
+    "bytes": 1481
+  },
+  {
+    "dir": "research/drosophila_tlica_bootstrap_2026-09-13/prototype",
+    "cmd": "python3 -B -m unittest discover -v -s tests",
+    "exit": 0,
+    "log": "prototype",
+    "bytes": 665
+  }
+]

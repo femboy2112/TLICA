@@ -1,0 +1,15 @@
+{
+  "T2": {
+    "associative_triples": 343,
+    "bad_grade_witness_or_fence": 3,
+    "mixed_rejected": 980,
+    "nonpresent_rejected": 6,
+    "same_frame": 245
+  },
+  "T4": {
+    "batch_pairs": 1365,
+    "naive_changed": 33543,
+    "traces": 37449
+  },
+  "status": "PASS"
+}
