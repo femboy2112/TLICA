@@ -24,11 +24,15 @@ For orthogonal frame matrices $`E_t`$ with columns ordered visible then hidden, 
 Write $`T(t,s)=D_{t-1}\cdots D_s`$ for $`t>s`$ and $T(s,s)=I$. Then
 
 ```math
-\begin{aligned}
-v_{t+1}&=A_t v_t+u_t+\sum_{s<t}K_{ts}v_s+z_t,\\
-K_{ts}&=B_t T(t,s+1) C_s,\\
-z_t&=B_t T(t,0)h_0+\sum_{s<t}B_t T(t,s+1)w_s .
-\end{aligned}
+v_{t+1}=A_t v_t+u_t+\sum_{s=0}^{t-1}K_{ts}v_s+z_t,
+```
+
+```math
+K_{ts}=B_t T(t,s+1) C_s,
+```
+
+```math
+z_t=B_t T(t,0)h_0+\sum_{s=0}^{t-1}B_t T(t,s+1)w_s .
 ```
 
 **Proof.** Iterating the hidden equation gives $`h_t=T(t,0)h_0+\sum_{s<t}T(t,s+1)(C_s v_s+w_s)`$. Substitution proves the first line. In particular $K$ can vanish when $C=0$ even though changing $`h_0`$ changes the next report. Conversely a nonzero kernel can act with zero initial forcing. For a declared readout vector $p$, the earlier visible effect of a single memory term is $`K_{ts}^{\top}p`$, by the Euclidean pairing. This is a reciprocal description. The total derivative through all feedback paths needs the entire recurrence.
