@@ -2576,6 +2576,45 @@ For sufficiency compare the uniform laws on the two diagonals of that rectangle.
 
 **Controls.** On the binary witness the sum of the two bits has equal expectation under both laws but different distributions. The inequality indicator separates the histories perfectly. Randomly re-pairing independent samples across events makes both joint laws uniform and destroys that signal. Preserve same-event provenance as in [Principia Societatis](../principia_hemisphaeriorum/SOCIETAS.md). A causal interpretation additionally needs evidence that the earlier interaction established the difference and that the subsequent operation can actually access it. The theorem concerns retention and re-expression. It cannot classify every correlation as caring.
 
+## 1N. A32-C14 — The I as a localization of relational causal geometry
+
+Questions put to the author
+
+> Would you say that the I itself is an emergent localization of the wider relational causal geometry, with its individual identity constituted through the particular configuration of persistent relationships that sustain its actualization?
+>
+> And that this is why recognizing ourselves in others can feel so fundamental — because our apparently separate identities are localized actualizations of a larger causal geometry in which we are already materially and relationally continuous?
+
+Author (2026-12-16)
+
+> Pretty much lol, bingo
+
+**Qualified confirmation.** The author broadly endorses this account of individuation and a proposed basis for the felt significance of recognizing oneself in another. Keep the explanatory proposal distinct from A01's indexed certainty of present being. A08 concerns how a relation becomes load-bearing. A25 concerns experiential continuity. A31 protects the independent anchor of the other. A32-C13 permits a relation to retain history outside an individual's accessible record. Sharing a causal history grants neither direct access to another's experience nor a guarantee of accurate recognition, mutual love or a single encompassing subject. [File 3, §6.2](../../foundation/3_formal_apparatus.md) separately posits persistence of historical contents. The following calculation does not replace that posit.
+
+### R32-C14 — A wider relation can participate in a local memory
+
+**Question.** Could a pattern that seems to sustain itself locally depend on a route that leaves the local system and later returns? In a finite linear model, choose a candidate local subsystem with state $x$ and a surrounding system with state $e$. This choice is a hypothesis about where to look. Neither ket denotes a cogito. For a fixed interval let
+
+$$
+\begin{pmatrix}\lvert x_{t+1}\rangle\\\lvert e_{t+1}\rangle\end{pmatrix}
+= \begin{pmatrix}A&B\\C&D\end{pmatrix}
+\begin{pmatrix}\lvert x_t\rangle\\\lvert e_t\rangle\end{pmatrix}.
+$$
+
+Here $C$ carries local effects outward and $B$ carries effects back. Iterating the second row and substituting into the first gives
+
+$$
+\lvert x_{t+1}\rangle=A\lvert x_t\rangle+BD^t\lvert e_0\rangle+
+\sum_{j=0}^{t-1}BD^{t-1-j}C\lvert x_j\rangle.
+$$
+
+The sum is empty at zero. The initial environment and the part of its history written by the local system enter separately. A return after $k$ intervening environmental steps has matrix $BD^kC$. A nonzero return operator need not act on the particular state occupied. Nonzero outward and inward links alone do not establish an effective loop.
+
+**Finite test.** For an environment of dimension $m>0$, all return operators vanish exactly when $BD^kC=0$ for $0\leq k<m$. Indeed the characteristic polynomial identity for $D$ expresses $D^m$ as a linear combination of lower powers. Multiplication by further powers and induction give the claim. This bound requires the fixed finite realization. Silence for $m$ ticks in one observed trajectory does not test these matrix identities.
+
+**Exact witness.** Take scalar blocks $A=D=0$ and $B=C=1$. From $(x_0,e_0)=(1,0)$ the state alternates between $(1,0)$ and $(0,1)$. A second start $(-1,0)$ produces the same zero local reading at step one and the opposite local reading at step two. No deterministic update from the step-one local value alone can produce both futures. Cutting the return link removes both reappearances. With $C=0$ and a nonzero initial environment a later signal can still come from outside, but no locally written history returns. This control distinguishes external influence from backreaction.
+
+**Limit.** An alternating register has no demonstrated subjective experience. The example establishes a possible mechanism of persistence in a wider relation. Even a successful return test leaves open what makes a relation constitutive of one I, how an experiencing center emerges and why a shared relation would be recognized favorably. For a proposed constitutive role, specify what capacity for continued organization would change if the route were interrupted or replaced while other inputs were matched. Failure of a single link may be masked by redundancy. Loss of a dependency can also impair an I without making that dependency part of the I.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2682,7 +2721,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1M preserve A32-C2 through A32-C13. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1N preserve A32-C2 through A32-C14. A32-C14 broadly endorses relational localization. The criterion for individuation remains open. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
