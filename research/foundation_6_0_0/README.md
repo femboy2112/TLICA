@@ -147,6 +147,20 @@ $$
 S_m(t)=M_m(t)-\mathrm{Pressure}_m(t).
 $$
 
+### A16 — Substrate-mediated differential experience
+
+Author answered “Yes” to: “Do you understand felt experience fundamentally as the substrate-mediated differential between the I's occupied configuration and the configuration that its causal geometry anticipates or tends toward?”
+
+Felt experience is fundamentally differential: the occupied configuration is encountered relative to the configuration anticipated or tended toward by acquired causal geometry, through the substrate. The latter is not necessarily a consciously articulated expectation. This joins A03–A06 (temporal organization, affective population, motivation and direction), A07–A09 (preservation, constitutivity and contact) and A15 (finite processing capacity).
+
+For a candidate common profile chart, let b be occupied configuration, f the effective field-reading, and write
+
+$
+\lvert\Delta_m\rangle=\lvert f_m\rangle-\lvert b_m\rangle.
+$
+
+Distinguish actual state, expected state and desired or favored state; the author confirmed the general differential principle, not their equality, a particular composition law for f, or a universal scalar loss. For example, an expected unpleasant event need not be desired; a desired outcome need not be expected. The same signed discrepancy can carry different affective significance under different constitutive geometry or substrate state. The existing identity-weighted mismatch and reactivity readout R6 is a candidate special realization, not a derivation from this atom. Unconscious operative differentials are not identical to felt phenomenal availability. A zero discrepancy in one modeled coordinate does not establish the absence of consciousness, pleasure, sensation or ongoing causal activity. No neural mechanism or exhaustive theory of qualia has been demonstrated.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -253,10 +267,10 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A15 is confirmed; A16 is not yet elicited. Proposed next question: when finite focus is allocated, how does the I's actual lived configuration relate to the configuration it reads reality as pressing it toward? Is the differential itself experienced through the substrate (including unconscious operative patterning), with pressure emerging from how urgently that difference requires a response? This is the bridge to the original reflexive-differential reading, allostatic tracking, felt salience and slack. Do not decide the answer on the author's behalf.
+A16 is now author-confirmed. A17 is not yet elicited. Proposed next question: is pressure fundamentally the finite processing demand imposed by a differential relative to the urgency or necessity of resolving it, rather than the magnitude of the differential alone? Distinguish felt salience, actual causal consequences, perceived urgency and actual processing expenditure. Do not decide the answer on the author's behalf.
 
 Following that: recover probe weighting and verification depth, the distinction between perceived and actual pressure, the emergence of reflexive versus automatic operation, consistency versus continuation under conflict, and the mathematical conditions under which a Hilbert representation is warranted. Check the original foundation's persistence, contact/source conventions, modes, other minds and both prerogatives against the atomic ledger before proposing release.
 
 ## 5. Validation and status
 
-Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
+Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Archive validation (GitHub Actions, pull request #34) completed successfully for the preceding A00–A15 commit d92ff8889ffa3b4195b3ee153d1f11e6cda14b67; this does not certify the A16 update. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
