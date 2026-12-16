@@ -241,6 +241,39 @@ In a simple finite illustrative model, let x and y denote two independently decl
 
 A candidate cross-frame reconciliation operation must transport the relevant reference configurations, preserve provenance, and account for time and computation costs. Distinguish restoration of access from reconfiguration of retained structure, and the cost of understanding from the cost of enacting a change. Neither slack alone nor greater scope guarantees truth, consistency or continued existence. Test ordinary voluntary tasks for cross-context reasoning and goal retention under matched benign workload, with rival accounts based on changed incentives, deliberative reprioritization and ordinary switching. No clinical mechanism, coercive protocol or empirical verification is established.
 
+### A21 — Recoherence, consequence and differentiated affect
+
+Author answered “Exactly. This is literally just our Differentiated affect application paper in bra-ket form” to the question whether, as pressure subsides, the I begins recohering its fragmented causal geometry and encounters the implications of its previously localized actualizations against its wider constitution.
+
+Restored bandwidth can enable previously unavailable cross-frame operations. The consequences of local actualizations can then become objects of evaluation relative to the wider lived-I. The resulting differential can support self-cluster affects, restitution, revision or renewed integration. The world and acquired geometry may already have changed; restored access is not a reversal of history or guaranteed recovery of a previous state. No particular affect follows necessarily, and reconstruction can be inaccurate. Actual consequences, perceived consequences, the recovered frame, and explicit reflexive evaluation remain distinct.
+
+The author identifies this as a recovery of the existing [Differentiated Affect v1.0.2](../../applications/differentiated_affect_v1_0_2.md), not a new independent theory. Section 4.2 already describes clusters as basis projections (orthogonal-enough operator families, not a proved orthogonal decomposition); Section 4.3 makes the reflexive PtCns bridge explicit. The bridge evaluates lived-I contents, actions, representations and standards, not the bare cogito. PCE-over-projection is preservation-orientation applied to represented futures; PCE is not itself the projection engine. Preserve the distinction between structural integration, constitutive extension and preservation priority.
+
+#### R21 — Operator crosswalk and recoherence differential (assistant proposal)
+
+In a declared common profile chart, distinguish the post-action occupied state b from the recovered wider field-reading f. The candidate residual is
+
+$$
+\lvert\Delta_{\mathrm{rec}}\rangle
+=\lvert f_{\mathrm{wider}}\rangle-\lvert b_{\mathrm{post}}\rangle.
+$$
+
+Its magnitude alone cannot determine affect. Retain the evaluated object, scope, operative standard, actual source, action availability and substrate mediation. For a model using local linear readouts, a family of maps E_j can read the corresponding aspects of an augmented differential or state. Their outputs may overlap; there is no requirement of orthogonality, completeness, idempotence, or a Born rule. An orthogonal basis decomposition is a special case requiring separate justification.
+
+Crosswalk to the existing five families (Sections 4.2 and 5–9):
+
+| Family | Preserved structural relation |
+| --- | --- |
+| Connection | Constitutive extension, Mode C, PCE over the extended configuration, PtCns over extension coherence |
+| Self | Mode B makes lived structure or actions available for reflexive PtCns; scope matters |
+| Threat | Preservation-orientation over projected futures and the availability of viable paths |
+| Boundary | Mode A/C and PtCns operations at the I/not-I boundary |
+| Embodied | Substrate-mediated perturbation of salience, focus, action readiness or profile stability, possibly source-opaque |
+
+Section 6.3 distinguishes guilt as evaluation of a particular action against an operative frame that remains coherent; Section 6.2 treats shame at broader self-evaluative scope. Guilt resolution can involve restitution, integration of a past inconsistency, or warranted frame revision. None is equivalent to deleting the causal consequences. The same event and same scalar mismatch can have different affective structure depending on its evaluation scope. Compound affects retain interacting operator families and profile regions.
+
+The proposed bra-ket realization must recover these distinctions and the original paper's predictions/exclusions before claiming a faithful translation. The author has confirmed the conceptual recoherence mechanism and its connection to the prior application, not an exhaustive quantitative emotion model or universal empirical law.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -347,10 +380,10 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A20 is now author-confirmed. A21 is not yet elicited. Proposed next question: what happens when pressure subsides and cross-frame coordination becomes possible again? Does the I encounter the consequences of locally actualized responses against its wider geometry as a new differential, potentially producing regret, shame, dissonance or reflexive reconstruction? Distinguish restored access, integration of actual consequences, valuation, and durable self-modification. Recovery need not entail any particular emotion, accurate recollection or return to the previous configuration. Do not decide the answer on the author's behalf.
+A21 is now author-confirmed and explicitly identified with the existing Differentiated Affect application. A22 is not yet elicited. Proposed next question: is differentiated affect fundamentally a directional readout of the differential relative to the operative causal geometry, including what is being evaluated, which prerogative is active, and over what scope or projected horizon, rather than a collection of independent scalar feelings? Distinguish affective readout from the underlying structural operation, phenomenal availability and the action tendency; permit compound affects. Do not decide the answer on the author's behalf.
 
 Following that: recover probe weighting and verification depth, the distinction between perceived and actual pressure, the emergence of reflexive versus automatic operation, consistency versus continuation under conflict, and the mathematical conditions under which a Hilbert representation is warranted. Check the original foundation's persistence, contact/source conventions, modes, other minds and both prerogatives against the atomic ledger before proposing release.
 
 ## 5. Validation and status
 
-Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Archive validation (GitHub Actions, pull request #34) completed successfully for the preceding A00–A15 commit d92ff8889ffa3b4195b3ee153d1f11e6cda14b67; the A16 update failed strict portable math validation (run 49679574552, job 153024931034) on two isolated single-dollar display delimiters. The A17 checkpoint repairs those delimiters without altering mathematical content; A17 passed archive validation (run 49679949151, head be0252daed863e073d3e0b8fb18ba38e09089851). A18 passed archive validation (run 49680891553, head 338dbc6a9b605c402a2a419677cc7f907e7ef16a). A19 passed archive validation (run 49681939980, head 6fe6c9ec44b1a07184f0fa00e7a1666aca49084b). A20 validation is pending. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
+Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Archive validation (GitHub Actions, pull request #34) completed successfully for the preceding A00–A15 commit d92ff8889ffa3b4195b3ee153d1f11e6cda14b67; the A16 update failed strict portable math validation (run 49679574552, job 153024931034) on two isolated single-dollar display delimiters. The A17 checkpoint repairs those delimiters without altering mathematical content; A17 passed archive validation (run 49679949151, head be0252daed863e073d3e0b8fb18ba38e09089851). A18 passed archive validation (run 49680891553, head 338dbc6a9b605c402a2a419677cc7f907e7ef16a). A19 passed archive validation (run 49681939980, head 6fe6c9ec44b1a07184f0fa00e7a1666aca49084b). A20 passed archive validation (run 49682277375, head b349c329078f4bd76ecfa75641e2ea0f31c2fec8). A21 validation is pending. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
