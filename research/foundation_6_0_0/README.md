@@ -2112,7 +2112,7 @@ Author (2026-12-16)
 
 > i mean yes to both, but it will never technically be independent of reward because "R**ecognizes something of its own fundamental being in the other, such that the other's continued actualization acquires significance in its own right**" is itself a phenomenologically rewarding feeling. And a relationship where two people love each other and reciprocate that both with emotionally impulsed actions that lead to causal cycles around each other is definitely a thing
 
-**Correction.** The qualification supersedes the proposed independence from reward. The other can matter in their own right and that very recognition can feel rewarding. Repeated actualization can integrate the relation. Emotional impulses can recur within mutual cycles. In §1A removing an initiating pulse means withdrawing that particular excitation. It does not set all experiential reward to zero. Reciprocity is an admitted configuration, not a condition for every case. Preserve [Differentiated Affect](../../applications/differentiated_affect_v1_0_2.md) on unrequited love and its distinction between joy in flourishing and embodied pleasure. Whether the author's “rewarding” requires a positive pleasure tone remains open.
+**Correction.** The qualification supersedes the proposed independence from reward. The other can matter in their own right and that very recognition can feel rewarding. Repeated actualization can integrate the relation. Emotional impulses can recur within mutual cycles. In §1A removing an initiating pulse means withdrawing that particular excitation. It does not set all experiential reward to zero. Reciprocity is an admitted configuration, not a condition for every case. Preserve [Differentiated Affect](../../applications/differentiated_affect_v1_0_2.md) on unrequited love and its distinction between joy in flourishing and embodied pleasure. A32-C3 below clarifies the sense of reward.
 
 ### R32-C2 — What can a reward observation establish? (assistant proposal)
 
@@ -2141,6 +2141,46 @@ Entries are nonnegative, $0<\eta<1$, and thresholds are positive. The off-diagon
 **Witness.** Set both diagonal entries to $1/4$, both cross entries to $1/2$, both thresholds to $1/2$ and $\eta=1/2$. One joint cycle leaves each weight at $1/2$, giving drive $3/8$. Two leave each at $3/4$, giving drive $9/16$. The second history sustains joint activity. Removing cross influence in this example leaves even maximal individual drive below threshold. Conversely with zero cross terms and sufficient diagonal strength one side can sustain its own cycle while the other remains inactive. The joint threshold applies to the shared routine only. A disrupted routine does not diagnose loss of love (A40).
 
 **Remaining debt.** The same matrix can sustain mutual convenience. To test which relation was integrated, separate evidence about the other's actual continuation from evidence about access, approval and personal reward. A case where the other's flourishing requires distance is informative only if the other’s wishes, the actor's information and feasible alternatives are established. Neither staying nor leaving alone identifies the underlying relation. The source of the core write in §1A remains a substantive hypothesis.
+
+## 1C. A32-C3 — Positive significance without pleasurable sensation
+
+Question put to the author
+
+> When you say recognition is itself rewarding, would you consider reward at this fundamental level to be the experienced positive significance of a favorable actualization relative to one's constitutive geometry, which can exist even without a conventionally pleasurable sensation?
+
+The accompanying example was heartbreak at separation alongside joy that the other is flourishing elsewhere.
+
+Author (2026-12-16)
+
+> yes that is the ideal
+
+**Scope.** Preserve the ideal qualifier. A favorable development for the beloved can carry experienced positive significance even without a pleasurable sensation. The author has not required joy during every separation or made its absence evidence against love. A32-C2's recognition can be rewarding in this sense. The scalar reward in R32-C2 is a restricted readout. Keep distinct the event, the I's representation of it, the experienced significance and embodied pleasure. The sign of a feeling does not verify the other's actual welfare. See A16, A31, A40 and [Differentiated Affect §§5.6–5.7 and 9.2](../../applications/differentiated_affect_v1_0_2.md).
+
+### R32-C3 — When can a later observation recover what a net score loses? (assistant proposal)
+
+For one observer, use coordinates $F$ for the beloved's perceived flourishing, $C$ for continuity of shared life and $P$ for embodied pleasure. These label distinct questions about one event. Orthogonal record coordinates imply no psychological independence. In a chosen local scale, let
+
+$$
+\lvert x_0\rangle=f\lvert F\rangle-c\lvert C\rangle+0\lvert P\rangle,\qquad f,c>0.
+$$
+
+The zero records absence of conventional pleasure in this example. The loss concerns shared life. The other person's flourishing can still be welcome. This also refines the §1A deletion test. Losing access to the person and projecting the end of their own continuation are different interventions. An access-loss response alone cannot establish which relation became constitutive.
+
+**Cancellation witness.** Restrict to the first two coordinates. A net readout $\langle s\rvert=\langle F\rvert+\langle C\rvert$ gives zero both for $f=c$ and for the zero ket. For any strictly positive weights a corresponding ratio of magnitudes gives the same ambiguity. Coexistence needs no assumption of equal magnitude or common units. Numerical cancellation does require a specified scale.
+
+**Two-observation theorem.** Suppose a known, unforced one-step map in this chart is $D=\mathrm{diag}(\alpha,\beta)$. Set $y_t=\langle s\rvert D^t\lvert x_0\rangle$. Then
+
+$$
+\begin{pmatrix}y_0\\y_1\end{pmatrix}
+=\begin{pmatrix}1&1\\\alpha&\beta\end{pmatrix}
+\begin{pmatrix}f\\-c\end{pmatrix}.
+$$
+
+Its determinant is $\beta-\alpha$. If the rates differ, the two observations recover both coordinates exactly in this model. If equal, $y_t=\alpha^t y_0$ forever and the ambiguity persists. For $f=c=1$, $\alpha=3/4$ and $\beta=1/2$, the net moves from zero to $1/4$ without any new input. Exchanging the rates reverses that sign.
+
+**Resolution limit.** Since $f=(y_1-\beta y_0)/(\alpha-\beta)$, absolute measurement error at most $\delta$ in each observation yields error at most $(1+\lvert\beta\rvert)\delta/\lvert\alpha-\beta\rvert$ in the recovered $f$. The bound follows by the triangle inequality. Nearly equal rates can make formal recovery practically unreliable. Unknown rates, new contact or independent pleasure variation invalidate this two-coordinate inversion without further data.
+
+**Discriminator.** Hold expected access fixed while changing credible evidence of the other's flourishing, then reverse the comparison. Record both directional reports and pleasure separately. A comforting message that changes both expectations confounds the test. A scalar trace cannot by itself establish love, a particular emotion, or a moral obligation to feel it. The decay model is illustrative and has no empirical calibration here.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -2248,7 +2288,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A and 1B give a conditional correspondence model and the A32-C2 reward qualification. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1C develop the conditional correspondence and preserve A32-C2 and A32-C3 on recognition, reward and pleasure. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
