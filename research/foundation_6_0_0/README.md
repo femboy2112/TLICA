@@ -2047,6 +2047,59 @@ The deterministic fallback leaves half the need unmet in either actual world. Th
 
 **Timing control.** A reliable identifying message arriving before the deadline can change the original decision. The same message arriving afterward can guide a second delivery without changing what was available earlier. Separately check whether a timely message could reasonably have been obtained or was knowingly ignored. For histories identical from the deadline onward, earlier records may distinguish unavoidable isolation from avoidable loss of access. Neither the shortfall nor a later explanation resolves that issue on its own.
 
+#### A81-C3 — Responsibility for becoming (developmental ideal)
+
+Questions put to the author
+
+> Would you say that an I can be genuinely incapable of making a better decision in the present while retaining responsibility for earlier actualizations that contributed to its present incapacity, insofar as meaningful alternatives were available at those earlier moments?
+>
+> And conversely, that part of mature ethical agency consists in proactively developing the causal geometry that will make better decisions phenomenologically available to one's future self?
+
+Author (2026-12-16)
+
+> ideally yes to both
+
+**Scope.** Preserve “ideally” for both propositions. The first permits attribution at an earlier opportunity. It does not retroactively make the later choice available. The second names a developmental aim, without demanding perfect anticipation. Read with A46, A53, A72, A74, A76–A78 and [Agency Architecture, §9.14](../../applications/agency_architecture_v0_3_0.md). Check whether the earlier alternative was live, whether the relevant consequences could reasonably be anticipated and whether the earlier act actually contributed. The paper's attribution tests remain distinct from the author's brief confirmation.
+
+**R81-C3 — Timing witness (assistant proposal).** In R81-C2 suppose a reliable alert could be enabled yesterday and would reveal the working route today. Enabling it raises the guaranteed delivery fraction from one half to one. Compare a person who knowingly disabled an available alert and a person whose equipment never supported it. Today's missing signal and correct fallback can coincide. The earlier option sets differ. Now disconnect the transmitter independently before dispatch. If neither setting could have delivered a signal, disabling the alert no longer explains this particular shortfall, even if the earlier choice exposed others to a foreseeable risk. Separate risk creation, actual contribution, current control and later repair. A present deficit by itself proves none of the earlier opportunities.
+
+## 1A. A32-C1 correspondence — when a relationship becomes self-sustaining
+
+**Conditional mathematical proposal, not a new author commitment.** Target [Differentiated Affect §3.1](../../applications/differentiated_affect_v1_0_2.md). A32 suggests that another's continuation may matter in its own right through shared significance. A33 suggests that repeated actualizations can carry forward what was initially vivid. A34 and A38–A40 require separating durable integration, situational priority and execution. The following is one sufficient finite model. It does not identify love from behavior.
+
+### From a pulse to a retained relation
+
+Let $X$ be a modeled other. Keep the actual other separately anchored. Represent an initial episode of shared significance by a nonnegative input $s_t$ to a Mode C route. It can motivate action without any enduring edge, consistency guarantee or established priority. This input is a proxy for the hypothesized primal relation. Its provenance must be assessed independently. A reward or a projection could counterfeit the same signal.
+
+Index genuine opportunities for a completed cycle by $t$. In this toy regime $a_t$ marks a completed act with feedback into the I's own acquired profile. One simplified response and imprint law is
+
+$$
+a_t=\mathbf{1}\{s_t+g w_t\geq c\},\qquad
+w_{t+1}=(1-\eta)w_t+\eta a_t.
+$$
+
+Here $w_0=0$, $0<\eta<1$, $g>c>0$. The threshold $c$ is the cost of initiating a routine, distinct from the later preservation ranking. Assume access and successful execution at these opportunities. Between opportunities the stored weight is held fixed. This ideal retention assumption matters for separation. Blocked execution is not evidence that the edge is absent.
+
+**Ignition theorem.** After $N$ consecutive completed cycles the weight is $w_N=1-(1-\eta)^N$ by induction. Remove the pulse permanently. If $w_N\geq c/g$, every subsequent opportunity reinforces the edge and $w_t$ tends to one. Otherwise the first unprompted action fails and all subsequent weights decay geometrically to zero. Both statements follow because the upper interval is mapped into itself by reinforcement and the lower interval into itself by decay. With $\eta=1/4$ and $c/g=1/2$, two cycles leave $7/16$ and three leave $37/64$. The same absent foreground feeling now accompanies different futures.
+
+### Three effective readouts
+
+**1. Constitutive extension.** In the candidate profile the acquired edge sends a unit forecast of non-continuation of $X$ into an existing core continuation coordinate $\lvert i\rangle$ by $W_t=w_t\lvert i\rangle\langle X\rvert$ in orthonormal coordinates. This specifies where the imprint lands. The core registers damage when the magnitude exceeds a fixed resolution $0<d<1$ calibrated independently of $X$. Under ignition the removal response $\lVert W_t\lvert X\rangle\rVert=w_t$ eventually exceeds $d$. Disconnecting the edge eliminates that contribution. An equally strong edge ending only in a reward coordinate orthogonal to the core fails this removal test. The assumption that a Mode C cycle writes into the core is load-bearing. Repetition alone cannot derive its destination.
+
+**2. PtCns coherence.** Model mismatch from an independently specified coherent profile by $\lvert z_t\rangle$. Within radius $r$ assume that the self and other labels stay distinct and the local consistency correction has norm at most $q<1$. Suppose imprint revision perturbs the profile by at most $L$ times the edge change. Thus
+
+$$
+\lVert z_{t+1}\rVert\leq q\lVert z_t\rVert+L\lvert w_{t+1}-w_t\rvert.
+$$
+
+If initially within radius and $L\eta\leq(1-q)r$, induction keeps the profile within the coherent region throughout acquisition. After ignition the forcing tends to zero, so the mismatch tends to zero. Indeed split the iterated geometric sum at a fixed late index. The finite prefix decays and the tail is bounded by the largest late forcing divided by $1-q$. An expanding update $z_{t+1}=2z_t$ from a nonzero initial mismatch can leave the region despite identical imprinting. This is a sufficient local realization of PtCns, not a general proof of personal identity.
+
+**3. Preservation priority.** Give one unit of protected core continuation value $b>0$. In a local linear valuation, preventing the modeled unit loss avoids core damage worth $bw_t$. Suppose ordinary contact, articulation and salience variations perturb this score by at most $\epsilon$ without changing the retained edge. Let $p$ be an independently fixed cutoff for the constitutive range. If $b>p+\epsilon$, ignition eventually yields $bw_t-\epsilon>p$ uniformly over these variations. This proves range stability while permitting changes in rank within the range. Neither current access nor action follows. If $b-\epsilon<p$, the worst permitted perturbation can defeat the range guarantee even at saturation. A time-varying cutoff requires a uniform upper bound. A change in the relation's actual structure requires a fresh analysis.
+
+**Joint result.** Under these assumptions a finite opportunity index suffices for all three readouts. It suffices that ignition occurs and $w_t$ exceeds both $d$ and $(p+\epsilon)/b$. Coherence already holds along the route. The coarse description retains the deletion response, the coherence verdict and the priority band. It discards the pulse history. The converse fails as an inference to primal provenance. An externally trained routine writing the same core edge can pass every readout. The scalar case does not settle general graph constitutivity, how actual love selects a core edge, or which perturbations count as ordinary in human life.
+
+**Discriminator.** Match cases for early intensity and vary completed opportunities. Test later unprompted response, reaction to projected loss and preservation ranking separately, including periods without contact. Delayed decay during separation would challenge the hold assumption. Test changed incentives, blocked action and corrected information about the other before attributing a mechanism. No human data or independent holdout has been evaluated. Extension to ideals and activities requires identifying the corresponding continuation coordinate and source tests.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2153,7 +2206,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. Prior opportunities to preserve access remain a separate attribution question.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Section 1A gives a conditional correspondence model. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
