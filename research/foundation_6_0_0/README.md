@@ -2714,6 +2714,41 @@ Given the action context, the prescribed lag predictor succeeds always under $K$
 
 **Probe.** Compare matched return content under learned, shuffled and reversed lag assignments. Test withheld action sequences before and after recalibration. Score timing prediction and reported incorporation independently. Improvement in prediction alone does not establish incorporation. Keep source marks, missed returns, available bandwidth and the observation window explicit. An effect of predictability on experienced selfhood remains an empirical hypothesis. The finite calculation establishes a discriminator between timing laws only.
 
+## 1Q. A32-C17 — Embodiment across the biological boundary
+
+Questions put to the author
+
+> Would you say that the experienced boundary of the I can extend into external objects through sufficiently coherent, persistent and operationally integrated feedback, even when the I remains intellectually aware that those objects are physically separate from its biological body?
+>
+> And conversely, that a biological component of the body can become experientially alienated when its normal causal correspondence with the I is sufficiently disrupted, despite remaining materially attached?
+
+Author (2026-12-16)
+
+> Yes to both
+
+**Confirmed scope.** These are two possibilities. Experienced incorporation can coexist with accurate recognition of physical separateness. Material attachment can persist through experiential alienation. Neither claim establishes that skilled use always yields incorporation or that disrupted feedback always yields alienation. Preserve A08 and [File 3, §5.3](../../foundation/3_formal_apparatus.md). An alienated component can still be causally load-bearing. A tool need not become the core I to participate in experienced embodiment. The cogito remains indexed.
+
+**Readouts to separate.** Record material attachment, the person's explicit account of it, task performance, dependence of control on the feedback channel, reported felt inclusion and the longer-term constitutive role separately. Someone can locate a contact at a cane's tip without necessarily describing the cane as part of themselves. Neither a bodily ownership report nor a performance score alone supplies the identity coordinate $\rho$.
+
+### R32-C17 — When does feedback actually participate in control?
+
+Use a local linear model. A command ket $\lvert u_t\rangle$ produces a return through $F$. An externally specified test variation $\lvert d_t\rangle$ enters the return channel. Let $K$ map the return into the next command and $A$ carry the remaining command dynamics.
+
+$$
+\begin{aligned}
+\lvert y_t\rangle&=F\lvert u_t\rangle+\lvert d_t\rangle,\\
+\lvert u_{t+1}\rangle&=A\lvert u_t\rangle+K\lvert y_t\rangle.
+\end{aligned}
+$$
+
+**Equivalence on ordinary trials.** When $d_t=0$, every observed command and return is identical to that of a second model with the same initial command and $F$, no feedback use and internal update $A'=A+KF$. Substitution proves the one-step identity and induction gives all later steps. Even unlimited ordinary trials with varied initial commands cannot separate these models under the stated restriction.
+
+**Separating intervention.** Starting from matched states, vary only the return by $\lvert d\rangle$ for one step. Both models receive the changed return. Their next commands differ by $K\lvert d\rangle$. If only a projection $P$ of the command is visible, a nonzero $PK\lvert d\rangle$ suffices for detection. A null result in one direction cannot rule out feedback elsewhere. The test assumes the variation has no independent path into the next command.
+
+**Witness.** For a virtual cursor take scalar $F=1$, $A=1$, $K=-1/2$ versus $A'=1/2$, $K'=0$. Both halve the command at every ordinary step. Adding $1/4$ to the displayed return once changes the next command by $-1/8$ only in the feedback model. Both can achieve the same practiced movement. The intervention identifies a use of feedback in the model. It does not establish subjective incorporation.
+
+**Probe and limit.** For a simulated tool, compare matched ordinary performance with unexpected changes to the displayed return. Ask separately whether the participant controlled the motion, where contact seemed to occur, whether the tool felt included in their body and what they understood about the apparatus. A32-C16 concerns predictable returns. This calculation asks whether the return alters subsequent action. Even a demonstrable correction can coexist with a report of externality. Whether control, felt ownership and incorporation have to coincide is a further authorial and empirical question. No participant data were collected.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2820,7 +2855,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1P preserve A32-C2 through A32-C16. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1Q preserve A32-C2 through A32-C17. A32-C17 distinguishes experienced embodiment from physical attachment. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
