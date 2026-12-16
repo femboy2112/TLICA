@@ -1858,6 +1858,50 @@ Both subsequences tend to zero. For nonzero initial displacement every first ste
 
 **Probe.** Record the declared target and any secondary values before comparing trajectories. Follow one uninterrupted history, preserve the setbacks and track which operations become feasible. A collection of best endpoints from independent restarts cannot certify within-history progress. Finite observations cannot establish convergence or diagnose absorption without additional structural assumptions.
 
+### A79 — Reconstructing meaning at the resolution of a purpose
+
+First question
+
+> Would you say that communication fundamentally consists of one I supplying causal perturbations through which another I reconstructs meaning using its own acquired causal geometry?
+
+Author (2026-12-16)
+
+> yes talking to people is literally unironically unintentional intentional witchcraft
+
+Second question
+
+> And that successful communication can occur through structurally different internal representations, provided they preserve the relevant causal relationships and consequences of the intended meaning?
+
+Author (2026-12-16)
+
+> yes to the second question, up to to resolution of the process: there will always be some uncertainty, the trick is getting that uncertainty to align with variable that wont effect the goal of communicating
+
+**Scope.** The author affirms reconstruction and qualifies success by resolution and purpose. Retain the claim of residual uncertainty as an author commitment about the process. It does not require uncertainty in every individual answer. The modeling proposal below distinguishes unresolved details of the speaker's state from ambiguity in a particular consequence. It does not assign a supernatural mechanism to the author's phrasing.
+
+The [Shared Reality paper, §5.2](../../applications/shared_reality_divergent_maps_v0_2_0.md) separates reconstruction, source maps, empirical evidence, values and strategy. Accurate reconstruction can reveal disagreement. Obtaining a desired reaction alone cannot establish understanding. Specify whose purpose is being evaluated and which implications must survive. Apply different tests when the parties have different purposes.
+
+#### R79 — Where may the uncertainty remain? (assistant proposal)
+
+Choose a finite task chart and a declared family of questions before testing. For sender $i$ and receiver $j$, let $E_i$ encode, $D_j$ reconstruct, and $L_j$ read the relevant implications in common answer coordinates. Let $G_i$ read those implications from the sender's representation. In a linear regime the desired equality on admissible kets is
+
+$$
+L_jD_jE_i\lvert m\rangle=G_i\lvert m\rangle.
+$$
+
+No identification of the two internal spaces is required. On a full finite vector space, existence of some linear readout for $T=D_jE_i$ is equivalent by R73 to $\ker T\subseteq\ker G_i$. A particular learned readout may still fail. For a family of goals, stack the readouts as in R75-C2. Adding a goal can make a formerly harmless ambiguity consequential.
+
+**Sharp finite-resolution bound.** Given one received record, let $M$ be a nonempty finite set of still-compatible source meanings. For one scalar implication $g$, write $a=\min_M g$ and $b=\max_M g$. Any common real estimate $z$ incurs worst-case error at least $(b-a)/2$, since the endpoint errors sum to at least $b-a$. The midpoint attains this bound. Thus an estimate within tolerance $\varepsilon$ for every candidate exists exactly when $b-a\leq 2\varepsilon$. The result assumes absolute error and an unrestricted real answer. For exact categorical answers agreement throughout the set is required. An omitted genuine candidate can invalidate either certificate.
+
+**Orientation witness.** Use orthonormal directions $\lvert u\rangle,\lvert v\rangle$ and a unit direction $\lvert d\rangle$. Let the candidate meanings be $\lvert m\rangle\pm r\lvert d\rangle$ with $r>0$. For the goal $\langle u\rvert$ their minimum worst-case error is
+
+$$
+r\lvert\langle u\mid d\rangle\rvert.
+$$
+
+With $d=v$ the answer is exact. With $d=u$ the error is $r$. Candidate separation remains $2r$ in both cases. This measures the consequences of uncertainty without assuming a probability distribution.
+
+**Probe.** A speaker says to wait until the dough doubles. A listener may imagine a different bowl yet know when to shape the loaf. Someone following a memorized time may shape it at the same instant by coincidence. Ask each what to do if the usual time passes and the dough has barely risen. Then change the task to choosing a bowl with sufficient capacity. Its size now matters. Test new implications and the receiver's own explanation separately from compliance. Success on these probes is local to their coverage.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1964,9 +2008,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A79: interpersonal reconstruction of meaning through distinct acquired semantic geometries; separate translation, factual/source, value and strategic disagreement.
 - A80: collective causal dynamics and distributed responsibility without presuming an unindexed collective experiencing I.
 - A81: dual-fidelity integration of self and real external constraint without assimilation or suppression.
 
