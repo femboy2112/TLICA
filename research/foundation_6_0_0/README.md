@@ -1629,6 +1629,41 @@ Use infinity for an empty set, meaning unavailable within this repertoire and wi
 
 **Boundary and probe.** A second stage that requires sustained concurrent work may lose the peak-cost advantage. If pressure changes the repertoire or cue salience, nested feasibility may fail. Actual chosen depth can rise even as minimum depth falls. Compare matched opportunities with a separately varied deadline and capacity load, then test the later response under a common cue. A difference in later response alone cannot establish which filter operated. The numerical example demonstrates possibility, not a fitted psychological law.
 
+### A75 — Qualified answer on truth and causal order (partial)
+
+Author (2026-12-16), responding to whether a truthful local encoding could become globally destructive when elevated to governance
+
+> lol this is my 'This ontology is really moreish' paper. I mean technically yes, but 'it depends on what your definition of "is" is', where 'is' is desctructive lol
+>
+> i feel like if youre actually tracking and modeling real truth, then your only issue is in the causal order in which you apply that encoding/reasoning, not the reasoning shape itself
+
+**Reading subject to clarification.** Preserve the conditional on genuine truth tracking. The author locates the possible failure in the causal order of application and questions the unqualified use of “destructive.” The separate question about a governing policy controlling its own revision evidence remains unanswered. Neither a universal harm criterion nor an identification of causal order with clock order has been accepted.
+
+[This Ontology Is Really Moreish, v1.0.2, §§3 and 6](../../applications/moreish_ontology_v1_0.md) supplies two distinct tests. Hans can correctly identify a forecast as a model while the weight assigned to the future remains a separate decision. Pain can fail to refute a proposition while still bearing on the consequences of following a policy. Section 6 describes an additional inference. Whether causal order encompasses the routing of evidence between these questions is the open issue.
+
+#### R75 — Does the audit consume the evidence? (assistant proposal)
+
+Let $\lvert e\rangle$ represent a report of pain that is relevant to reviewing a policy but insufficient to refute its premise. Use a second orthogonal coordinate $\lvert r\rangle$ for a recorded request for review. These are record flags, not truth values. Consider a shared working register, an operation $A$ clearing the pending report after its logical audit, and an operation $B$ copying a pending report into the review record. On the one-report example use
+
+$$
+A=\lvert r\rangle\langle r\rvert,\qquad
+B=I+\lvert r\rangle\langle e\rvert.
+$$
+
+The audit verdict is held fixed outside the register. Operators on the right act first. Then
+
+$$
+AB\lvert e\rangle=\lvert r\rangle,\qquad
+BA\lvert e\rangle=0,\qquad
+\langle r\mid(AB-BA)\mid e\rangle=1.
+$$
+
+The review disappears only when the audit clears the sole pending copy first. No logical verdict changed. The clearing operation is an extra architectural assumption. Logic does not require deletion.
+
+**Control.** Give each task a separate pending copy. Clearing the audit copy and recording the review copy now commute because they act on disjoint coordinates. If review still fails with an accessible independent copy and adequate slack, this particular explanation by destructive reading fails. Test whether the policy requires logical refutation as a prerequisite for review. Such a veto can persist in either time order.
+
+**Boundary.** The calculation measures a missed review opportunity. To call a consequence destructive, specify whose trajectory, the protected quantity, the horizon and a feasible comparison. If the review would change nothing, the example shows no downstream loss beyond the missing record. No empirical or normative conclusion follows from the commutator alone.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1735,9 +1770,9 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75 is partially answered. Clarify causal order before advancing. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A75: locally informative sensor versus globally governing policy; distinguish a proposition's truth from adequacy of a policy based on it.
+- A75 remaining question — does causal order include which operation has veto authority over another?
 - A76: developmental nonstationarity of the learning substrate and its interaction with acquired geometry.
 - A77: output-imprinting cascades and feedback into subsequent contact, agency and opportunity spaces.
 - A78: inaccessible, latent constructible, and externally dependent routes; absorbing versus metastable closure conditional on declared operations and probes.
