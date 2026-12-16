@@ -1902,6 +1902,45 @@ With $d=v$ the answer is exact. With $d=u$ the error is $r$. Candidate separatio
 
 **Probe.** A speaker says to wait until the dough doubles. A listener may imagine a different bowl yet know when to shape the loaf. Someone following a memorized time may shape it at the same instant by coincidence. Ask each what to do if the usual time passes and the dough has barely risen. Then change the task to choosing a bowl with sufficient capacity. Its size now matters. Test new implications and the receiver's own explanation separately from compliance. Success on these probes is local to their coverage.
 
+### A80 — The zeitgeist as collective reaction and backreaction
+
+Questions quoted by the author
+
+> Would you say that a collective can develop an emergent causal geometry possessing its own effective behavioral tendencies, preservation dynamics and distributed agency, without necessarily possessing a unified experiencing I?
+>
+> And that each participating I can simultaneously be a constituent of that collective geometry and an individual whose own causal geometry is being continuously shaped by it?
+
+Author (2026-12-16)
+
+> Bingo. The zeitgeist is an ocean with tides, currents, waves, storms, etc, not a mind with intention. the collective effect of the unconscious-telephone-game-witchcraft-causal-reaction-and-backreaction settling into equilibrium (where it can lol)
+
+**Scope.** The author affirms both propositions and describes the zeitgeist as a pattern of reciprocal influence without an intending subject of its own. An individual can intentionally send a message without intending the pattern that returns through others. Equilibration is conditional. Keep individual anchors, actual channels and task-specific coordination explicit. [Principia Societatis](../principia_hemisphaeriorum/SOCIETAS.md) requires a witnessed protocol for collective CUCC on a task. A pattern alone supplies neither such a witness nor an assignment of responsibility (see [Agency Architecture, §9.13](../../applications/agency_architecture_v0_3_0.md)). Compare [Imprinting](../principia_hemisphaeriorum/IMPRINTING.md) for nonlinear feedback.
+
+#### R80 — A stationary average can hide a traveling wave (assistant proposal)
+
+Three people each retain a fraction of one expressed scalar and take the remainder from a neighbor. Assume a common coding, simultaneous updates, fixed links and no external drive. These are deliberately narrow assumptions on one transported feature of A79. With indices modulo three set
+
+$$
+S=\sum_{j=0}^{2}\lvert j+1\rangle\langle j\rvert,\qquad
+W_a=(1-a)I+aS,\qquad
+\lvert x_{t+1}\rangle=W_a\lvert x_t\rangle.
+$$
+
+For $0\leq a\leq 1$ the row of each participant specifies only local retention and reception. The contribution sent around the full loop to its origin after three updates has coefficient $a^3$, separate from the stay-at-home contribution $(1-a)^3$. This follows by expanding the cube and using $S^3=I$. No participant needs to observe the whole pattern.
+
+**Exact result.** Let $\lvert u\rangle=(1,1,1)^T/\sqrt{3}$ and $\lvert d_t\rangle=(I-\lvert u\rangle\langle u\rvert)\lvert x_t\rangle$. The mean is fixed because $\langle u\rvert S=\langle u\rvert$. Since $I+S+S^T=3\lvert u\rangle\langle u\rvert$ and $S^TS=I$, expansion gives
+
+$$
+\lVert d_{t+1}\rVert^2=
+[1-3a(1-a)]\lVert d_t\rVert^2.
+$$
+
+At zero coupling the initial differences are frozen. At half coupling their norm halves every tick. At full copying any nonconstant profile travels with period three. All three processes can have the same mean at every tick. Thus an unchanging aggregate does not certify local equilibrium. The proof concerns one feature. Agreement on it certifies neither shared meaning nor truth.
+
+**A direction test.** Replace $S$ by $S^T$. Both the mean and the entire disagreement norm history remain identical. Starting from $\lvert 0\rangle$, however, $\langle 1\mid W_a\mid 0\rangle$ is $a$ in the forward ring and zero in the reverse ring. With known nonzero coupling, one time-resolved local response separates them. A shared external driver or hidden channel could mimic transmission outside this model. Preserve source and timing before inferring a causal path.
+
+**Boundary.** The contraction excludes spontaneous growth of disagreement in this averaging model. Reproducible growth under the declared conditions would refute its adequacy. The ocean analogy motivates a question about amplification but does not supply a mechanism for it.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2008,9 +2047,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A80: collective causal dynamics and distributed responsibility without presuming an unindexed collective experiencing I.
 - A81: dual-fidelity integration of self and real external constraint without assimilation or suppression.
 
 These numbering assignments may change if the author revises a question or identifies a consequence of accepted atoms rather than a new root commitment. After this set, prioritize a preservation/reduct audit across the existing foundation, current atoms and application papers, the primal-to-colloquial love correspondence, mathematical unification, explicit countermodels, and release-gated consolidation. A target of 80–85 reviewed atoms is a planning heuristic, not an acceptance criterion. Ask one atom at a time, record exact confirmation or qualification, and do not manufacture assent.
