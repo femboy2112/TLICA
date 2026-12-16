@@ -2100,6 +2100,48 @@ If initially within radius and $L\eta\leq(1-q)r$, induction keeps the profile wi
 
 **Discriminator.** Match cases for early intensity and vary completed opportunities. Test later unprompted response, reaction to projected loss and preservation ranking separately, including periods without contact. Delayed decay during separation would challenge the hold assumption. Test changed incentives, blocked action and corrected information about the other before attributing a mechanism. No human data or independent holdout has been evaluated. Extension to ideals and activities requires identifying the corresponding continuation coordinate and source tests.
 
+## 1B. A32-C2 — Reward within recognition and reciprocal cycles
+
+Questions put to the author
+
+> Would you say that the distinguishing feature of primal love is that the I recognizes something of its own fundamental being in the other, such that the other's continued actualization acquires significance in its own right, independently of the experiential rewards the other supplies?
+>
+> And that repeated actualization of this recognition is what eventually integrates the other's continuation into the constitutive geometry of the lived I?
+
+Author (2026-12-16)
+
+> i mean yes to both, but it will never technically be independent of reward because "R**ecognizes something of its own fundamental being in the other, such that the other's continued actualization acquires significance in its own right**" is itself a phenomenologically rewarding feeling. And a relationship where two people love each other and reciprocate that both with emotionally impulsed actions that lead to causal cycles around each other is definitely a thing
+
+**Correction.** The qualification supersedes the proposed independence from reward. The other can matter in their own right and that very recognition can feel rewarding. Repeated actualization can integrate the relation. Emotional impulses can recur within mutual cycles. In §1A removing an initiating pulse means withdrawing that particular excitation. It does not set all experiential reward to zero. Reciprocity is an admitted configuration, not a condition for every case. Preserve [Differentiated Affect](../../applications/differentiated_affect_v1_0_2.md) on unrequited love and its distinction between joy in flourishing and embodied pleasure. Whether the author's “rewarding” requires a positive pleasure tone remains open.
+
+### R32-C2 — What can a reward observation establish? (assistant proposal)
+
+For one I let $h$ measure a moment of recognition, $p$ an incidental benefit such as praise, and $r=\alpha h+p$ the modeled reward with $\alpha>0$. Suppose a local response score is $y=b h+c r$. A direct contribution $b$ is an open modeling possibility. The significance of the other might also be expressed through the rewarding quality of recognition itself.
+
+When $p=0$, observations determine at most $b+\alpha c$ from the response slope. Indeed $(b+\alpha t,c-t)$ produces the same slope for any admissible $t$. At $\alpha=1$ the distinct mechanisms $(1,0)$ and $(0,1)$ agree on every such episode. Both can feel reward. No assertion of selfishness follows. If $p$ varies independently at fixed recognition and affects this response only through the same reward coefficient, its slope identifies $c$ and the original slope then identifies $b$ given known $\alpha$. If praise changes recognition, standing or obligations, that inference fails. A distinction between causal routes is not a test of moral purity.
+
+### A reciprocal extension of §1A
+
+Let $\lvert w_t\rangle=(w_{A,t},w_{B,t})^T$ hold the two acquired weights in their respective profiles. Let $\lvert a_t\rangle$ record completed acts. Use
+
+$$
+K=\begin{pmatrix}g_A&k_{AB}\\k_{BA}&g_B\end{pmatrix},
+\qquad
+a_{i,t}=\mathbf{1}\{\langle i\mid K\mid w_t\rangle+s_{i,t}\geq c_i\},
+$$
+
+$$
+\lvert w_{t+1}\rangle=(1-\eta)\lvert w_t\rangle+\eta\lvert a_t\rangle.
+$$
+
+Entries are nonnegative, $0<\eta<1$, and thresholds are positive. The off-diagonal terms approximate the influence of the partner's prior enacted history through accessible signals. There is no direct access to the partner's private state. The diagonal terms can include renewed recognition. The $s$ inputs are additional impulses. This is a model of maintenance conditional on the core routing proposed in §1A.
+
+**Reciprocal support theorem.** Start at zero. After $N$ shared opportunities on which both acted, each weight equals $v=1-(1-\eta)^N$. With no further external pulse, both continue at every opportunity exactly when $v(g_i+k_{ij})\geq c_i$ for each participant. Necessity follows at the first unprompted step. For sufficiency both weights then grow toward one, so neither nonnegative row loses support. If a row fails, the result rules out uninterrupted mutual action from that step, not all later recovery.
+
+**Witness.** Set both diagonal entries to $1/4$, both cross entries to $1/2$, both thresholds to $1/2$ and $\eta=1/2$. One joint cycle leaves each weight at $1/2$, giving drive $3/8$. Two leave each at $3/4$, giving drive $9/16$. The second history sustains joint activity. Removing cross influence in this example leaves even maximal individual drive below threshold. Conversely with zero cross terms and sufficient diagonal strength one side can sustain its own cycle while the other remains inactive. The joint threshold applies to the shared routine only. A disrupted routine does not diagnose loss of love (A40).
+
+**Remaining debt.** The same matrix can sustain mutual convenience. To test which relation was integrated, separate evidence about the other's actual continuation from evidence about access, approval and personal reward. A case where the other's flourishing requires distance is informative only if the other’s wishes, the actor's information and feasible alternatives are established. Neither staying nor leaving alone identifies the underlying relation. The source of the core write in §1A remains a substantive hypothesis.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2206,7 +2248,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Section 1A gives a conditional correspondence model. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A and 1B give a conditional correspondence model and the A32-C2 reward qualification. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
