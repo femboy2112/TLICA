@@ -2531,7 +2531,50 @@ If the pre-existing map already gives $W_t\lvert x\rangle=\lvert r\rangle\neq 0$
 
 **Countermodel and probe.** A fixed direct channel $B=W_t$ produces exactly the same response on every cue while both maps are held fixed. Repetition alone then cannot identify the origin. Compare two matched prior histories and independently vary the current cue. The difference between their cue-on versus cue-off contrasts is $(W^{(1)}-W^{(0)})\lvert x\rangle$ in the retained model and zero for a history-invariant channel. A zero result on one cue leaves differences on other directions open. A nonzero result identifies history dependence under the controls, without identifying caring, valence or consciousness by itself.
 
-**Open boundary.** A later response can also be shaped by a changed environment or partner even if the focal recipient retains nothing new. Specify the system boundary when testing persistence. Whether a trace in the wider relation suffices for caring attributed to this recipient remains open.
+**Question before A32-C13.** A later response can also be shaped by a changed environment or partner even if the focal recipient retains nothing new. Specify the system boundary when testing persistence. Whether a trace in the wider relation suffices for caring attributed to this recipient remains open.
+
+## 1M. A32-C13 — Retention in the relation
+
+Questions put to the author
+
+> Would you consider the coupling retained if its causal consequences persist in the relational geometry between the systems, even when neither system individually possesses an accessible record of that coupling?
+>
+> And consequently, could caring in its deepest mathematical sense be a property of the relationship itself, with individual substrate-level caring being a localized realization of that wider relational structure?
+
+Author (2026-12-16)
+
+> Yes to both
+
+**Confirmed scope.** Persistent relational consequences can retain coupling despite the absence of an accessible individual record. Caring can be understood at its most abstract level as relational, with individual substrate realizations. This resolves §1L's location question for the relation. It does not attribute a current feeling, awareness, reciprocal affection or personal responsibility to either endpoint. A80 still excludes an automatic inference to a collective experiencing I. A record in a third party's archive alone does not establish a return path into the relationship.
+
+### R32-C13 — What can make an inaccessible history consequential again?
+
+**Exact local reset.** Use finite classical registers $A,B,E$ for two participants and a shared environment. Compare two earlier interactions that set a persistent routing bit $h$ in $E$. Both participants subsequently return to the same local states. The joint basis state is
+
+$$
+\lvert\Psi_h\rangle=\lvert 0\rangle_A\otimes\lvert 0\rangle_B\otimes\lvert h\rangle_E.
+$$
+
+For example, two people establish a standing instruction that later routes their requests to the same or different sessions. Neither recalls making it. A common future request can produce different encounters. Formally a shared operation sends $(a,b,h)$ to $(a,b\oplus h,h)$, where the middle coordinate records the routing result. After the operation $B$ distinguishes the histories without recovering why the route was set. With the route disconnected, the same retained bit makes no difference to either participant in this test. Resetting the bit before the request erases the contrast. The particular bit and update are illustrative.
+
+**A stronger location test.** There need not even be a separately readable history bit in a third register. Write classical probability columns in the ordered pair basis. A previous interaction chooses a uniform bit $z$ and supplies $z$ to $A$ and $z\oplus h$ to $B$, retaining no separate copy of $h$. The two laws are
+
+$$
+\lvert p_0\rangle=\frac{1}{2}(\lvert 00\rangle+\lvert 11\rangle),\qquad
+\lvert p_1\rangle=\frac{1}{2}(\lvert 01\rangle+\lvert 10\rangle).
+$$
+
+Either local marginal is uniform under both histories. No processing of one local sample alone can discriminate them above chance under equal priors. A same-event comparison recovers $h$ exactly. Here each participant holds a share. Only the first example resets both local states exactly. These are probability vectors with ordinary marginal sums. No quantum mechanism is assumed.
+
+**Return criterion for finite pairs.** Let $K$ be a common future stochastic transition from pair states to outcomes and let $f$ be a scalar outcome readout. Put $g_{ab}=\langle f\rvert K\lvert ab\rangle$. Some pair of joint histories with identical individual marginals differs in expected readout exactly when some rectangle has
+
+$$
+g_{ab}+g_{a'b'}-g_{ab'}-g_{a'b}\neq 0.
+$$
+
+For sufficiency compare the uniform laws on the two diagonals of that rectangle. The expectation difference equals half the displayed contrast. Conversely, if every contrast vanishes, fix a reference pair $(a_0,b_0)$. Then $g_{ab}=g_{ab_0}+g_{a_0b}-g_{a_0b_0}$. Each term averages using only the marginals or a constant. This proves necessity. To test full outcome distributions use each outcome indicator in turn. For a particular pair of histories one must still evaluate their own contrast. A nonzero rectangle only guarantees some detectable pair.
+
+**Controls.** On the binary witness the sum of the two bits has equal expectation under both laws but different distributions. The inequality indicator separates the histories perfectly. Randomly re-pairing independent samples across events makes both joint laws uniform and destroys that signal. Preserve same-event provenance as in [Principia Societatis](../principia_hemisphaeriorum/SOCIETAS.md). A causal interpretation additionally needs evidence that the earlier interaction established the difference and that the subsequent operation can actually access it. The theorem concerns retention and re-expression. It cannot classify every correlation as caring.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -2639,7 +2682,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1L preserve A32-C2 through A32-C12. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1M preserve A32-C2 through A32-C13. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
