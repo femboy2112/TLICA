@@ -1821,6 +1821,43 @@ With $\Theta_t=\pi/6$ both initially show $\sqrt{3}/2$. A common quarter-turn th
 
 **Interpretation and limit.** Past appearance alone cannot determine the response to all common future conditions in this model. An orientation has operational significance here through the subsequent response it changes. The rotation is an illustrative encoding. It supplies neither a quantitative scale for soul-facing nor a way to infer motives uniquely from later conduct. A common subsequent response map must be justified before attributing a difference to retained orientation.
 
+### A78 — Orienting toward an inaccessible possibility
+
+Questions put to the author
+
+> Would you say that an I can genuinely exercise agency by orienting itself toward a presently inaccessible possibility, even when it lacks any currently constructible pathway to realize that possibility?
+>
+> And that sometimes this orientation can eventually generate the necessary internal geometry, while other times reality itself must change before that geometry can become operational?
+
+Author (2026-12-16)
+
+> yes to both. for the first, its not given that you *will* reach that inaccessible possibility, but you can atleast engage in a path shaped like a limit approximation toward it (chaotic zig-zag that still converges counts lmao, my life story). shoot for the moon, even if you miss youll land amongst the stars lol
+
+**Scope.** The present exercise of agency can consist in how the I turns and tries (A46, A47, A77). A complete route to the aim need not be available. The author allows nonmonotone approximation and valuable consequences of missing the aim. Neither convergence nor a compensating benefit is guaranteed. “Chaotic” here describes the lived zigzag and carries no technical dynamical hypothesis.
+
+Keep the observer's ability to specify a route separate from existence of a route in a model. Include feasible learning, tool formation, pressure and slack in the transition rules. A tool that can be generated internally under those rules already belongs to their generative closure even before deployment. A genuinely invariant obstruction under that full closure cannot be removed by relabeling another permitted step as willing.
+
+In [Out of the Cave, C4a–C4b](../../applications/out_of_the_cave_v0_1_2.md), a metastable cave admits an endogenous way of exposing a discrepancy beyond presently deployed operations. An absorbing cave excludes this under the specified conditions. A78 allows continued orientation in either case. Desire alone supplies no missing comparator. Keep pathway closure distinct from insufficient discrimination on an existing pathway, and recognition distinct from consolidated escape. A goal missed in an ordinary task need not be an epistemic cave.
+
+#### R78 — One continuing history versus a succession of better plans (assistant proposal)
+
+Fix an initial state, target ket $\lvert g\rangle$, metric and admissible transitions. Let $R$ contain endpoints of finite feasible histories. Distinguish finite arrival, convergence along one feasible infinite history, and $g\in\overline R$ (some finite plan for every positive tolerance). The bar denotes metric closure of endpoints, distinct from generative closure of tools. Convergence implies membership by taking prefixes. Arrival also implies membership. Continuing at the goal after arrival requires an admissible way to stay there.
+
+**A genuine zigzag.** Let $e_t$ be signed displacement from a scalar target. Alternate the one-dimensional matrices $A=(-2)$ and $B=(1/4)$, starting with $A$. Since $BA=(-1/2)$,
+
+$$
+e_{2k}=(-1/2)^k e_0,\qquad
+e_{2k+1}=-2(-1/2)^k e_0.
+$$
+
+Both subsequences tend to zero. For nonzero initial displacement every first step of a pair doubles the distance, yet no finite step hits the target. More generally if all successive two-step products contract in norm by a common factor below one and intermediate gains are uniformly bounded, the same estimate proves convergence. An observer sampling only the setbacks within each pair can miss the improvement across pairs.
+
+**Counterexample to the converse.** Start at $\lvert x_0\rangle=(1,1)^T$ with target zero. While preparing, apply $D=\mathrm{diag}(1,1/2)$ as often as desired. Once committed by $C=\mathrm{diag}(0,1)$ only the identity is allowed. The phase is part of the state and distance is measured on the two displayed coordinates. After $k$ preparations commitment gives $(0,2^{-k})^T$, arbitrarily close to zero. But every single history either prepares forever at distance at least one or commits at a finite positive residual that persists. Thus even arbitrarily good finite plans need not assemble into a single convergent life.
+
+**External boundary and alternative value.** With only $D$ available the first coordinate is invariant. Its readout satisfies $\langle 1\rvert D=\langle 1\rvert$ for the first coordinate bra. Starting from $(1,1)^T$, even approximate arrival at zero below distance one is impossible. An external change allowing $C$ followed by continued $D$ removes that obstruction. Meanwhile the separate benefit $1-x_2$ already increases toward one under preparation alone. This benefit uses a stipulated valuation. Measure it separately rather than retrospectively changing the original target.
+
+**Probe.** Record the declared target and any secondary values before comparing trajectories. Follow one uninterrupted history, preserve the setbacks and track which operations become feasible. A collection of best endpoints from independent restarts cannot certify within-history progress. Finite observations cannot establish convergence or diagnose absorption without additional structural assumptions.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1927,9 +1964,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A78: inaccessible, latent constructible, and externally dependent routes; absorbing versus metastable closure conditional on declared operations and probes.
 - A79: interpersonal reconstruction of meaning through distinct acquired semantic geometries; separate translation, factual/source, value and strategic disagreement.
 - A80: collective causal dynamics and distributed responsibility without presuming an unindexed collective experiencing I.
 - A81: dual-fidelity integration of self and real external constraint without assimilation or suppression.
