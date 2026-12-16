@@ -1955,7 +1955,7 @@ Author (2026-12-16)
 
 **Author commitment.** Both affirmations are conditional on the explicit exclusion above. Preserve it as a normative limit on what the theory calls mature integration. Neither successful adaptation nor an enduring social equilibrium licenses an inference of ethical maturity. This limit is not derived from the dynamics of PtCns or PCE. It supplies no legal test for classifying particular events.
 
-**Interpretation awaiting clarification.** Distinguish recognizing that a violation occurs, being forced to endure it, accepting it as permissible, and having the power to oppose it. A69 concerns accepting the reality of a loss. A73 shows why outward stillness alone cannot identify an internal stance. A78 distinguishes an unavailable route from one the I can construct. A80 permits a stable social pattern without conferring moral authority on it. See also [Shared Reality, Divergent Maps](../../applications/shared_reality_divergent_maps_v0_2_0.md) on retaliation risk and [Agency Architecture, §9](../../applications/agency_architecture_v0_3_0.md) on role, capacity and repair. The extent of any positive duty when a person can intervene remains open.
+**Initial interpretation before A81-C1.** Distinguish recognizing that a violation occurs, being forced to endure it, accepting it as permissible, and having the power to oppose it. A69 concerns accepting the reality of a loss. A73 shows why outward stillness alone cannot identify an internal stance. A78 distinguishes an unavailable route from one the I can construct. A80 permits a stable social pattern without conferring moral authority on it. See also [Shared Reality, Divergent Maps](../../applications/shared_reality_divergent_maps_v0_2_0.md) on retaliation risk and [Agency Architecture, §9](../../applications/agency_architecture_v0_3_0.md) on role, capacity and repair. The extent of any positive duty when a person can intervene remains open.
 
 #### R81 — When appearance cannot certify a normative judgment (assistant proposal)
 
@@ -1977,6 +1977,36 @@ $$
 The difference of their basis kets vanishes under $P$ but survives under $N$. By R73 no readout of silence alone recovers this distinction. The example tests a classification rule. It does not infer endorsement from power, establish the first person's maturity, or fix an obligation to take personal risks.
 
 **Why the limit matters.** If an optimizer maximizes a real adaptation score minus a fixed finite penalty for crossing the exclusion, an excluded history wins whenever its score advantage exceeds that penalty. This is a counterexample for unrestricted score scales. For a bounded score a penalty exceeding the full range suffices when an admissible option exists. Either way the empty admissible set requires separate handling. Excluding a history from the ideal does not tell us which alternative was feasible or who was responsible.
+
+#### A81-C1 — Knowing omission, moral trajectory and a possible conflict of duties
+
+The question asked whether mature integration requires an orientation toward opposition, with action conditioned by actual leverage, available pathways, pressure, slack and competing obligations. The concrete case was knowingly protecting personal comfort at another's expense when meaningful intervention is genuinely available.
+
+Author (2026-12-16)
+
+> yes, to knowingly not intervene in that circumstance *is* to turn away from *the correct orientation* if that notion is to have any meaning at all. and just because, turning away just this once will have minimal long term effect doesnt justify it IMO: yes your overall moral arch may be genuinely good, but that was an objective negative perturbation you knowingly let propagate into reality at the expense of others. BUT then again, maybe that one negative perturbation was time-constrained collateral damage for a plan that long term *would* have a larger positive moral perturbation on the world.
+>
+> its tricky. i dont want to have a blanket rule because sometimes a good person in the right place and time can change the world, but i also dont want to just license 'do what you feel is right' because that leads to atrocity via good-intentioned-hell-path
+
+**Confirmed scope.** In the stated comfort case the author affirms a positive obligation. A good overall trajectory and a small effect on that trajectory do not excuse a knowing failure toward someone else. The author calls that local effect objectively negative and raises a genuinely time-constrained alternative as a possible complication. Preserve both reservations. No unconditional intervention rule, subjective license, general exchange rate between people, or permission to commit violations for an anticipated benefit has been affirmed. The all-things-considered status of a genuine conflict remains open.
+
+#### R81-C1 — Test the claimed necessity of the omission (assistant proposal)
+
+Keep three questions separate. What happened to each affected person? What could the I reasonably establish and do at the decision time? What response or repair remains possible now? See [Agency Architecture, §9.10](../../applications/agency_architecture_v0_3_0.md) on live options and foreseeability, [When the Map Becomes a Mandate](../../applications/when_the_map_becomes_a_mandate_v0_1_0.md) on the gap between explanation and authorization, and A72 on answerability without punitive desert.
+
+For each feasible course $a$ and candidate causal model $w$, let $\lvert Y_w(a)\rangle$ record protected outcomes indexed by person, time and concern, with higher values favorable within each coordinate. Include the effects of delay, third-party risk and the agent's legitimate obligations. Keep the agent's reputation separate. Use only within-coordinate order comparisons. The decision-time family $W$ must be nonempty and the alternatives must be executable with the information then available. An unknown outcome is not a zero.
+
+Suppose $o$ leaves a present harm unopposed to continue a plan. Seek a single feasible alternative $b$ that protects now, perhaps through a handoff, while preserving the plan. Define
+
+$$
+\lvert D_w\rangle=\lvert Y_w(b)\rangle-\lvert Y_w(o)\rangle.
+$$
+
+**Conditional rejection test.** If every component is nonnegative in every $w\in W$ and the present protection component is strictly positive throughout, then $o$ is strictly dominated under every strictly increasing evaluation of these recorded outcomes in each model. This follows directly from componentwise order. In particular no included model supports the claim that omission was necessary to preserve the plan's recorded benefits. The same alternative must work across the models. A different rescue for each hidden world may require unavailable information. The conclusion depends on the adequacy of the outcome list, feasibility and source map.
+
+**Countermodels.** Take two coordinates for present protection and later protection. Omission gives $(0,1)$. A timely handoff giving $(1,1)$ defeats the necessity claim. If the only alternative instead gives $(1,0)$, the courses are incomparable. Positive weights $(2,1)$ and $(1,2)$ reverse the ranking, so even perfect causal knowledge cannot supply the missing ethical priority. These weights witness underdetermination only. Neither weighting is proposed as a moral law. Removing the handoff establishes no permission by itself.
+
+**Probe.** Before learning the outcome, identify the deadline, check what intervention actually forecloses, solicit contrary evidence where feasible, and look for a less harmful route. Ask what would change the decision if the deadline moved or a reliable substitute appeared. A later success alone cannot show that omission was necessary or justified at the time. A later failure alone cannot establish that the original decision was reckless. Track harm and possible repair under either verdict. The test screens one justification and does not decide the hardest conflicts.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -2084,7 +2114,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. Clarify whether non-toleration entails a positive duty where meaningful action is available and how constraints enter that standard.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. Clarify what could justify a tradeoff when competing claims cannot both be met.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
