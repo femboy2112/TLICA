@@ -1596,6 +1596,39 @@ Quiet rest and active restraint have respective kets $0$ and $\lvert i\rangle+\l
 
 **Probe.** Compare quiet rest, an impulse allowed to proceed, active restraint and externally blocked movement under a common later opportunity. Establish readiness separately before attributing any effect to restraint. An external block may itself alter the later state. Without matching that effect or measuring it separately, attribution remains unresolved. The model predicts neither inevitable depletion nor inevitable practice gains. See [Choice as Filter, §10](../../applications/choice_as_filter_v0_1_0.md) for the distinction between control and realization depth.
 
+### A74 — Choice under pressure and slack
+
+Author (2026-12-16)
+
+> Absolutely to both, considering pressure and slack, etc
+
+The two propositions affirmed were that choice is the I participating in determining its own future landscape of causal accessibility, with discrete decisions emerging as coarse-grained descriptions, and that control depth can differ from the depth of material realization. The qualification is load-bearing. A15 and A17 distinguish residual capacity from perceived availability, and pressure from salience. A18 allows pressure to truncate the very frame in which alternatives are considered. A73 supplies the example of active restraint. No claim of unlimited self-authorship, universal conscious deliberation or a particular linear filter follows.
+
+#### R74 — More slack can lower the minimum control depth (assistant proposal)
+
+Fix a window, a repertoire and an initial state. Let $S=\max(0,M-P)$ be actual spare bandwidth in the A15 regime, where $M$ is capacity and $P$ is committed demand. Keep perceived slack separate. For a finite set of candidate endogenous filter sequences $f$, let $c(f)$ be peak extra bandwidth required in the window and $k(f)$ the number of control stages. Assume all other timing and availability constraints have already been checked. In a finite feature encoding write
+
+$$
+\lvert\Omega_f\rangle=F_f\lvert\Omega_0\rangle,\qquad
+w_f(\gamma)=\langle\gamma\mid\Omega_f\rangle.
+$$
+
+Coordinates are nonnegative accessibility weights. A declared selection rule on the resulting landscape must make trajectory $a$ live and select it for $f$ to belong to $W_a$. No probability or quantum interpretation is required. A coarse observation $C(a)$ can identify two distinct selected trajectories with the same visible act. Keep $a$ fixed when comparing depths, since the visible act alone can conflate different targets.
+
+For the [Choice as Filter, §10](../../applications/choice_as_filter_v0_1_0.md) minimum-depth convention define
+
+$$
+d_c(a,S)=\min\{k(f):f\in W_a,\ c(f)\leq S\}.
+$$
+
+Use infinity for an empty set, meaning unavailable within this repertoire and window. Realization depth $d_r$ describes where the selected trajectory is implemented. It is a separate annotation on the implementation path.
+
+**Conditional theorem.** With fixed costs and successful sequences, increasing slack cannot increase the minimum control depth. Every earlier feasible witness remains available, so the minimum over the enlarged set cannot rise. Equivalently the minimum bandwidth needed to succeed within $k$ stages is the least cost among successful sequences of length at most $k$. These two bounds describe the same feasible pairs.
+
+**Witness.** Suppose speaking initially outranks silence with weights $(2,1)$ and the larger coordinate wins. One direct filter adds $3$ to the silence coordinate at peak cost $3$. A staged route adds $1/2$ and then $1$ to that coordinate in separate subintervals at peak cost $1$. Both finish in time and select the same silent trajectory implemented at depth one. Only these two routes succeed. At slack zero neither is feasible. At slack one the minimum control depth is two. At slack three it is one, though the two-stage route remains available. Both routes yield silence with different final margins. A later common increment of one to the speaking coordinate reverses only the staged result if the weights persist.
+
+**Boundary and probe.** A second stage that requires sustained concurrent work may lose the peak-cost advantage. If pressure changes the repertoire or cue salience, nested feasibility may fail. Actual chosen depth can rise even as minimum depth falls. Compare matched opportunities with a separately varied deadline and capacity load, then test the later response under a common cue. A difference in later response alone cannot establish which filter operated. The numerical example demonstrates possibility, not a fitted psychological law.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1702,9 +1735,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A74: choice as transformation of a possibility landscape, with discrete choices as a possible coarse-grained representation; separate control depth and realization depth.
 - A75: locally informative sensor versus globally governing policy; distinguish a proposition's truth from adequacy of a policy based on it.
 - A76: developmental nonstationarity of the learning substrate and its interaction with acquired geometry.
 - A77: output-imprinting cascades and feedback into subsequent contact, agency and opportunity spaces.
