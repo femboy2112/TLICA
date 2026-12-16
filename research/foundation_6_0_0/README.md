@@ -2675,6 +2675,45 @@ Indeed the first two inequalities follow by taking logarithms of the amplitude t
 
 **Controls and debt.** Equal link rates give equal contrast rates and no such window. A spatially uniform initial signal looks aligned even without effective coupling, so test independent contrasts. At infinite time all sites agree in the connected model. The finite window matters. A passive network also satisfies the calculation. It cannot establish experience, identify a unique self, or show that faster channels are always more constitutive. The generator is symmetric and has real decay rates. Delays, directional asymmetry, recurrent amplification and oscillatory phase locking require additional structure. A24's experiential aperture and the external analyst's observation window should be measured separately.
 
+## 1P. A32-C16 — Timing relative to one's own actualizations
+
+Questions put to the author
+
+> Would you say that the I experiences its body as itself partly because its internal information channels maintain sufficiently coherent, predictable temporal relationships with its own actualizations, whereas external reality generally returns information through more delayed, variable and independently organized causal pathways?
+>
+> And consequently, that the distinction between self and other depends as much upon the *temporal geometry of information returning to the I* as upon the information's content?
+
+Author (2026-12-16)
+
+> Bingo and bingo
+
+**Confirmed hypothesis.** The timing of returns relative to the I's own actualizations matters alongside content. Preserve “partly” and “generally.” This is a claim about the importance of timing, without a fixed numerical weight or a requirement of periodic oscillation. A03 and A32-C15 concern differential coupling. Here the reference event for timing is explicit. [File 3 on the body](../../foundation/3_formal_apparatus.md) starts with the body as primal not-I and gives it acquired identity significance through repeated contact and imprinting. A32-C16 proposes one contributor to that integration. Retain A08's distinction between constitutive participation and explicit identification. An unpredictable bodily process need not cease to belong to the body.
+
+### R32-C16 — Predictable relative to what?
+
+Fix two equally frequent action contexts $a=0,1$ in a controlled model. Each action produces an identical return token. Pair each token with its initiating event and measure lag from that event. Use two lag bins, short and long, in that order. Compare a context-dependent timing rule with a shuffled control. Columns index action contexts and rows index lags. These are classical conditional probabilities.
+
+$$
+K=\lvert s\rangle\langle 0\rvert+\lvert l\rangle\langle 1\rvert,
+\qquad
+J=\frac12(\lvert s\rangle+\lvert l\rangle)(\langle 0\rvert+\langle 1\rvert).
+$$
+
+Both maps send the balanced context distribution to the same lag distribution. Thus return content, mean delay and even the entire lag histogram coincide. But on the signed contrast $\lvert d\rangle=\lvert 0\rangle-\lvert 1\rangle$,
+
+$$
+K\lvert d\rangle=\lvert s\rangle-\lvert l\rangle,\qquad
+J\lvert d\rangle=0.
+$$
+
+Given the action context, the prescribed lag predictor succeeds always under $K$ and half the time under $J$. This demonstrates information in the pairing. Both channels can carry the same token content while carrying different information about timing.
+
+**Jitter control.** For $K_\lambda=(1-\lambda)K+\lambda J$, $0\leq\lambda\leq1$, the same predictor succeeds with probability $1-\lambda/2$ by linearity. The marginal histogram stays fixed. A deterministic reversal of the two lags scores zero against the original rule but is perfectly predictable after relearning. Distinguish violation of a learned expectation from inherent variability. A uniform fixed additional delay also preserves predictability if the shifted responses stay observable and the predictor is recalibrated.
+
+**Source control.** An external device can implement $K$ exactly. No decision rule based solely on these paired observations can distinguish that device from a bodily channel with the same conditional law under the same actions. For equal priors, any such rule succeeds half the time because its output distribution is identical under the two sources. A replay tied only to an old schedule can instead be challenged by varying initiation times independently. A genuinely action-responsive device survives that challenge. Keep temporal predictability, causal dependence, source attribution and incorporation into the lived I separate.
+
+**Probe.** Compare matched return content under learned, shuffled and reversed lag assignments. Test withheld action sequences before and after recalibration. Score timing prediction and reported incorporation independently. Improvement in prediction alone does not establish incorporation. Keep source marks, missed returns, available bandwidth and the observation window explicit. An effect of predictability on experienced selfhood remains an empirical hypothesis. The finite calculation establishes a discriminator between timing laws only.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2781,7 +2820,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1O preserve A32-C2 through A32-C15. A32-C14 and C15 connect relational localization to differential feedback. Clarify the meaning of channel phases. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1P preserve A32-C2 through A32-C16. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
