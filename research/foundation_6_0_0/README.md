@@ -2501,6 +2501,38 @@ A zero result at one readout need not imply a zero initial difference. Even test
 
 **Open discriminator.** Consider a fleeting influence with a real recipient-state difference and no retained change in the recipient. Does this already instantiate caring in the most abstract sense, or only supply the causal material from which caring can be organized? The matrix calculation separates the cases. It cannot choose the intended meaning.
 
+## 1L. A32-C12 — A brief response in an already coupled state
+
+The example specified a momentary interaction followed by a return to the recipient's previous internal state, with possible consequences elsewhere. The alternatives were
+
+> Would you consider that fleeting causal interaction itself an instance of the most primitive mathematical form of caring?
+>
+> Or does caring properly begin when coupling leaves a retained causal modification that participates in determining subsequent interactions?
+
+Author (2026-12-16)
+
+> More towards the latter but it can look like the first in an already coupled state
+
+**Qualified direction.** A32-C11 locates the proposed mathematical root in coupling. Here the author leans toward retained causal modification that shapes subsequent interactions, while allowing an already established coupling to look momentary. This does not establish that every transient encounter must write a new memory, that all storage qualifies, or where the relevant trace has to reside. Keep those questions separate.
+
+**Proposed reading alongside A40 and A77.** Distinguish what established the relation, what presently expresses it and what the present episode changes. A relationship may be consequential before and after a brief activation. Returning to an earlier reading cannot by itself establish a complete reset. Conversely, even a complete local reset to the pre-episode state would restore whatever organization was already there. A77's participation in a causal history does not entail a positive increment in every local weight.
+
+### R32-C12 — A response can be entirely history-dependent with zero new learning
+
+Use a retained matrix $W_t$ and a fast response ket $\lvert y_t\rangle=W_t\lvert x_t\rangle$. Consider the update of §1H for a unit cue $\lvert x\rangle$, response target $\lvert r\rangle$ and $0<\eta<1$,
+
+$$
+W_{t+1}-W_t=\eta(\lvert r\rangle-W_t\lvert x\rangle)\langle x\rvert.
+$$
+
+If the pre-existing map already gives $W_t\lvert x\rangle=\lvert r\rangle\neq 0$, the update is exactly zero. The cue evokes a nonzero response, removal of the cue returns the fast response to zero, and a later presentation evokes the same response. For a matched history with $W_t\lvert x\rangle=0$, the first response before updating is zero. Thus the contrast across prior histories can be large even when the change across the present episode is zero.
+
+**Saturation is not required.** Starting at zero after $N$ identical pairings, the fraction of target response already expressed is $1-(1-\eta)^N$ and the next change in that fraction is $\eta(1-\eta)^N$. At $\eta=1/2$ after ten pairings these are $1023/1024$ and $1/2048$. Measuring only the latest increment could make the most strongly learned case look almost uncoupled. Exact equality at finite time is a separate fixed-point example.
+
+**Countermodel and probe.** A fixed direct channel $B=W_t$ produces exactly the same response on every cue while both maps are held fixed. Repetition alone then cannot identify the origin. Compare two matched prior histories and independently vary the current cue. The difference between their cue-on versus cue-off contrasts is $(W^{(1)}-W^{(0)})\lvert x\rangle$ in the retained model and zero for a history-invariant channel. A zero result on one cue leaves differences on other directions open. A nonzero result identifies history dependence under the controls, without identifying caring, valence or consciousness by itself.
+
+**Open boundary.** A later response can also be shaped by a changed environment or partner even if the focal recipient retains nothing new. Specify the system boundary when testing persistence. Whether a trace in the wider relation suffices for caring attributed to this recipient remains open.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2607,7 +2639,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1K preserve A32-C2 through A32-C11. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. Whether a transient interaction alone qualifies is open. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1L preserve A32-C2 through A32-C12. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
