@@ -2799,6 +2799,45 @@ Thus the total squared prediction remaining in this chart never rises, yet the n
 
 **Discriminator and limits.** Compare equally familiar cues at the same elapsed time with different encounter counts. Separately ask what response was anticipated, what the person explicitly believes and how the relationship still shapes their choices. An elapsed-time-only decay rule predicts no count effect at matched starting strength. This update predicts one for distinct routinely revisited directions. Rehearsal, spontaneous recollection and anticipated future scenes can also activate a cue. Calendar occasions alone are an incomplete count. A forecast error can occur for a missing appliance, while loss of a hoped-for future can cause grief without any past routine. Constitutive significance and projected continuation therefore remain separate requirements for a fuller account. No human data or diagnostic inference is claimed.
 
+## 1S. A32-C19 — Continuing influence after loss
+
+Questions put to the author
+
+> Would you say that healing from grief ideally involves reorganizing the geometry that anticipates the beloved's continued physical participation while preserving and integrating the causal significance of their having existed?
+>
+> And that, in a very literal causal sense, someone who has died can continue to participate in the actualization of reality through the geometry they helped construct in surviving I's, without requiring their continued subjective consciousness?
+
+Author (2026-12-16)
+
+> Yes to both
+
+**Confirmed scope.** Preserve “ideally” and “can.” A past interaction can continue to shape choices by a surviving I. The claim needs no new action or present experience on the part of the deceased. It settles no metaphysical question about consciousness after death. The survivor retains their own agency. Causal inheritance need not entail endorsement of everything inherited.
+
+[Differentiated Affect §5.1](../../applications/differentiated_affect_v1_0_2.md) permits both a continuing influence that no longer occupies a constitutive position and a transformed bond that remains constitutive. A32-C19 does not rank those outcomes or prescribe a timetable. A66 and A77 supply the distinction between a closed pathway and effects that still propagate. A32-C18 models one missing return. A32-C19 raises the further question of how the same history can be reorganized without losing what matters.
+
+### R32-C19 — When can a shared representation preserve influence while revising expectation?
+
+Section 1R allowed anticipation and continuing significance to vary separately. Test whether this is possible when both use a single finite real state $\lvert z\rangle$. Let $P$ read expectations of new participation by the deceased and $H$ read selected continuing effects, such as a learned practice. The target zero for $P$ is the model's reference for no expected new participation. It says nothing about remembering, imagining or missing the person. Choose $H$ before testing. Preserving every effect is not required.
+
+**Exact compatibility criterion.** For initial state $\lvert z_0\rangle$, an unrestricted revised state exists with
+
+$$
+P\lvert z_*\rangle=0,\qquad H\lvert z_*\rangle=H\lvert z_0\rangle
+$$
+
+exactly when $H\lvert z_0\rangle$ belongs to $H(\ker P)$. Equivalently, $\lvert z_0\rangle$ must belong to $\ker P+\ker H$. Indeed a solution splits the original state into the revised state in $\ker P$ and the change $\lvert z_0\rangle-\lvert z_*\rangle$ in $\ker H$. Conversely take the first summand of any such decomposition. This is representational feasibility. It does not show the I can reach that state under actual constraints.
+
+**Reorganization versus deletion.** Let $P=(1,0)$, $H=(1,1)$ and $\lvert z_0\rangle=(1,0)^T$. The first coordinate supports both a live expectation and a learned practice. Erasing it alone destroys both. Instead use
+
+$$
+T_\eta=\begin{pmatrix}1-\eta&0\\\eta&1\end{pmatrix},
+\qquad 0<\eta\leq1.
+$$
+
+Direct multiplication gives $PT_\eta=(1-\eta)P$ and $HT_\eta=H$. After $n$ updates the first readout is multiplied by $(1-\eta)^n$ while the second is unchanged. The second coordinate can carry forward what the first once supported. With only one coordinate and $P=H=(1)$, no such preservation is possible from a nonzero initial state. In that example creating a new way of carrying the practice changes what is possible. The conserved quantity is a chosen readout in a toy model, not a law of conserved love.
+
+**Causal witness.** Suppose someone learned from a parent to make room at the table for an unexpected guest. They stop expecting the parent to arrive and continue setting a place for others. A guest later adopts the practice. If matched histories differing in the original teaching yield different later practices through the specified transmission route, an earlier act has effects beyond the lifetime of its author. A shared custom could instead explain the resemblance. A similar gesture alone cannot establish transmission. Distinguish source evidence, present practice, conscious recollection and whether the bond remains constitutive. No one of these certifies the other three.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2905,7 +2944,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1R preserve A32-C2 through A32-C18. A32-C18 links interpersonal incorporation to a component of grief while retaining distinct anchors. A32-C17 distinguishes experienced embodiment from physical attachment. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1S preserve A32-C2 through A32-C19. A32-C19 distinguishes the end of live participation from the continuation of earlier causal influence. A32-C18 links interpersonal incorporation to a component of grief while retaining distinct anchors. A32-C17 distinguishes experienced embodiment from physical attachment. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
