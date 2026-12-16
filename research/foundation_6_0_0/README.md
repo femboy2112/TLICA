@@ -2463,6 +2463,44 @@ Direct subtraction cancels both additive effects. A large response to removal ca
 
 **Boundary.** The contrast identifies history-dependent sensitivity under matched inputs. A learned detector can pass it. A thermostat with a learned baseline can pass it. Neither witness decides whether all such sensitivities count as primitive caring or whether a further consequence for the substrate's own organization is required. History-dependent sensory adaptation can also mimic the proposed route. A missing cell, unmatched presentation or changed readout prevents attribution to the stated mechanism. This is a formal comparison, with no developmental data and no test for subjective experience.
 
+## 1K. A32-C11 — How far does the coupling extend? (qualified direction)
+
+Alternatives put to the author
+
+> Would you say that primitive caring requires the encountered configuration to become causally relevant to the substrate's own continued organization, rather than merely producing a detectable differential?
+>
+> Or would you go even further and say that caring, at its absolute mathematical root, exists wherever there is causal coupling at all, with biological caring and conscious caring emerging as progressively richer realizations of that universal relation?
+
+Author (2026-12-16)
+
+> More toward the latter.
+
+**Scope.** The author leans toward a common mathematical root in causal coupling. Leave open whether every coupling literally counts as primitive caring. No inference to universal experience, intention, valence or moral standing follows. A32-C7 established caring as the primitive coupling of the affective account. The converse implication from arbitrary coupling remains a proposal. A32-C8 through C10 can describe the development of a particular organization of coupling even if the underlying relation is more general.
+
+**Proposed distinction.** Keep separate a physical difference made to a recipient, its consequence for the recipient's continued organization, and its significance to an experiencing I. The last question requires an anchor. Without one, a phenomenal judgment is undefined rather than a report of felt indifference. For an I, physical influence can coexist with indifference toward the particular content. Compare [File 2, identity-neutral encapsulation](../../foundation/2_access_and_development.md) and [File 1, contact and identity-correlation](../../foundation/1_foundations.md). Do not identify an arbitrary physical coupling with either indexed contact or historical identity integration.
+
+### R32-C11 — A coupling can disappear at a chosen endpoint (assistant proposal)
+
+Fix a causal model, a recipient boundary, an observation time and two feasible interventions on a source. Hold the background and other inputs fixed. Write the contrast in the recipient state as
+
+$$
+\lvert d_t\rangle=\lvert y_t(x_1)\rangle-\lvert y_t(x_0)\rangle.
+$$
+
+This witnesses a difference under the specified contrast. An observed correlation alone supplies no such intervention. In a linear regime with an initial transfer $B$ and subsequent evolution $U$, a selected readout $P$ after $k$ further steps sees
+
+$$
+P U^k B(\lvert x_1\rangle-\lvert x_0\rangle).
+$$
+
+A zero result at one readout need not imply a zero initial difference. Even testing every time at that readout can miss a difference if propagation keeps it in the kernel. Conversely a transient change need not leave a retained alteration in the modeled recipient.
+
+**Three-way control.** Use a unit scalar contrast and $P=(1,0)$. With $B=(0,1)^T$ the second coordinate changes immediately. For $U=I$ it stays changed but remains invisible to $P$. For $U=0$ the difference vanishes after one step. For $U$ swapping the two coordinates, the next reading is one. Identical immediate readings therefore permit persistent hidden influence, transient influence and delayed visible influence. A disconnected control $B=0$ produces no state difference. The transient case asserts nothing about records elsewhere in the world.
+
+**Composition warning.** Let $B=(1,1)^T$ and $A=(1,-1)$. Both links are nonzero while $AB=0$. A report that some causal path exists and a report that the endpoint changes are different claims. Keeping all finite matrices as arrows preserves composition. Selecting only nonzero arrows fails closure. A path-sensitive account can retain the two intermediate contributions even when the final contrast cancels. This is one reason to name the pair of systems and the time horizon before asking whether a coupling is present.
+
+**Open discriminator.** Consider a fleeting influence with a real recipient-state difference and no retained change in the recipient. Does this already instantiate caring in the most abstract sense, or only supply the causal material from which caring can be organized? The matrix calculation separates the cases. It cannot choose the intended meaning.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2569,7 +2607,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1J preserve A32-C2 through A32-C10. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. The boundary between material caring and mere detection remains open. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1K preserve A32-C2 through A32-C11. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. Whether a transient interaction alone qualifies is open. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
