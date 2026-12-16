@@ -1775,6 +1775,52 @@ For $b=2$, $y=u_0=1$ and $\lambda=1/2$, absolute errors are one, one half, one q
 
 **Probe.** Independently estimate the response to a standard command before and after a change, then compare the retained command with later adaptations on held-out matched tasks. A changed response followed by compensatory command changes supports a lag account. Without independent calibration one observes only the product. For any invertible change of command coordinates $T$, the pair $BT^{-1},TG$ gives exactly the same product. Keep task drift, changed pressure, practice and loss of available pathways as rival explanations.
 
+### A77 — Present orientation and the imprint of actualization
+
+Question explicitly quoted by the author
+
+> Would you say that every actualization of the I participates in constructing the causal geometry through which its subsequent actualizations must occur, including actualizations that produce no externally observable action?
+
+Author (2026-12-16)
+
+> Absolutely.
+>
+> In a very specific sense, the purest form of agency is the way you choose to turn the soul *right now*. How you decide to do that can impact your future trajectory depending on how you chose to do it. But two identical looking paths can be constructed using different internal angles of soul-facing that produce different people internally that happened upon the same path given their same local causal-geometry and reality
+
+**Scope.** Every actualization participates. A particular difference need not persist forever or propagate through every channel. The author identifies a specific sense of agency in present reorientation and describes the possibility of divergent internal development along outwardly identical paths. Preserve A46's orientation toward trying, A73's active restraint and A74's pressure and slack. Under A08 an internal difference matters to identity insofar as it becomes constitutive. No independent metaphysical substance, unconstrained ability to turn, or universal measure of agency follows. The [Agency Architecture, §5.6](../../applications/agency_architecture_v0_3_0.md) distinguishes internal imprint, outward transmission and feedback. The first can occur without a distinguishable second.
+
+#### R77 — Identical visible histories from a common starting point (assistant proposal)
+
+R73 treats a single displacement. Can an observer watch every step and still miss a consequential difference? In a real two-dimensional chart take the same initial ket $\lvert x_0\rangle=(1,0)^T$, external conditions, feasible turns and readout $P=(1,0)$ in both histories. The chosen turns are inputs to the model. It does not explain their origin. Write
+
+$$
+U(\theta)=\begin{pmatrix}
+\cos\theta&-\sin\theta\\
+\sin\theta&\cos\theta
+\end{pmatrix},
+\qquad S=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
+
+At step $t$ apply $U(\theta_t)$ in one history and $U(-\theta_t)$ in the other. Since $SU(\theta)=U(-\theta)S$, $S\lvert x_0\rangle=\lvert x_0\rangle$ and $PS=P$, induction gives
+
+$$
+\lvert x_t^-\rangle=S\lvert x_t^+\rangle,\qquad
+P\lvert x_t^-\rangle=P\lvert x_t^+\rangle
+$$
+
+at every step. For accumulated angle $\Theta_t=\sum_{j=1}^t\theta_j$ their distance is $2\lvert\sin\Theta_t\rvert$. The paths can also reconverge. The construction assumes that both turns are feasible at each step. Sameness of local opportunity does not mean identical complete deterministic causes including the chosen turn.
+
+**Common next circumstance.** Apply the same transformation $U(\phi)$ to both final states. The signed difference in the original readout becomes
+
+$$
+P U(\phi)(\lvert x_t^+\rangle-\lvert x_t^-\rangle)
+=-2\sin\phi\sin\Theta_t.
+$$
+
+With $\Theta_t=\pi/6$ both initially show $\sqrt{3}/2$. A common quarter-turn then gives $-1/2$ and $1/2$. An unchanged readout with no turn cannot distinguish them. More generally, for admissible future transformations $V$, the differences invisible to every such test form the intersection of the kernels of $PV$. This follows directly by subtracting the two outputs. A difference detectable only by an unavailable transformation remains unresolved in the current frame.
+
+**Interpretation and limit.** Past appearance alone cannot determine the response to all common future conditions in this model. An orientation has operational significance here through the subsequent response it changes. The rotation is an illustrative encoding. It supplies neither a quantitative scale for soul-facing nor a way to infer motives uniquely from later conduct. A common subsequent response map must be justified before attributing a difference to retained orientation.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1881,9 +1927,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A77: output-imprinting cascades and feedback into subsequent contact, agency and opportunity spaces.
 - A78: inaccessible, latent constructible, and externally dependent routes; absorbing versus metastable closure conditional on declared operations and probes.
 - A79: interpersonal reconstruction of meaning through distinct acquired semantic geometries; separate translation, factual/source, value and strategic disagreement.
 - A80: collective causal dynamics and distributed responsibility without presuming an unindexed collective experiencing I.
