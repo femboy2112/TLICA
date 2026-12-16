@@ -2615,6 +2615,66 @@ The sum is empty at zero. The initial environment and the part of its history wr
 
 **Limit.** An alternating register has no demonstrated subjective experience. The example establishes a possible mechanism of persistence in a wider relation. Even a successful return test leaves open what makes a relation constitutive of one I, how an experiencing center emerges and why a shared relation would be recognized favorably. For a proposed constitutive role, specify what capacity for continued organization would change if the route were interrupted or replaced while other inputs were matched. Failure of a single link may be masked by redundancy. Loss of a dependency can also impair an I without making that dependency part of the I.
 
+## 1O. A32-C15 — Individuation through differentiated channels
+
+First question
+
+> Would you say that individuation emerges because certain regions of causal geometry become sufficiently more tightly, rapidly and recursively coupled internally than they are to their surroundings, producing a relatively coherent center of actualization?
+
+Author (2026-12-16)
+
+> Yes, information channels to and from the I and reality, including substrate dynamics, seperate into phases based on that kind of differentiation.
+
+Second question
+
+> And that the boundary of the I is consequently a dynamic feature of causal integration, capable of expanding, contracting and reorganizing through experience, rather than an absolute ontological separation from the rest of reality?
+
+Author (2026-12-16)
+
+> Yes to the latter as well.
+
+**Confirmed hypothesis.** A03's temporal organization now bears directly on individuation. Include channels in both directions and the dynamics of the substrate itself. A32-C14's localized center can remain causally continuous with its surroundings while its effective boundary changes. Preserve [File 2, §§4.2–4.6](../../foundation/2_access_and_development.md) on differentiation and integration. The proposed mechanism below addresses relative timing. The author's term “phases” has not yet been restricted to timescale bands, oscillatory phase relations or distinct dynamical regimes.
+
+### R32-C15 — A finite model of a boundary that moves without disconnection
+
+**Operational question.** Can feedback erase differences within a region well before its contrast with the surroundings has faded? Use a common scalar test signal at four sites. Sites 1 and 2 are a candidate core, 3 a channel whose participation may change, and 4 the wider environment. This is a test of one response variable. The labels make no assumption that an experiencing I already exists.
+
+Use reciprocal continuous exchange with rate $a$ on the pair 1–2, $b$ from each of 1 and 2 to 3, and $c$ from each of 1, 2 and 3 to 4. All links remain positive. Write $a>b>c>0$ and
+
+$$
+L=\sum_{i<j} w_{ij}(\lvert i\rangle-\lvert j\rangle)(\langle i\rvert-\langle j\rvert),
+\qquad
+\lvert x(t)\rangle=e^{-tL}\lvert x(0)\rangle.
+$$
+
+The constant mode has rate zero. Three mutually orthogonal contrasts, listed without normalization, have rates
+
+$$
+\begin{aligned}
+(1,-1,0,0)^T &: \quad 2a+b+c,\\
+(1,1,-2,0)^T &: \quad 3b+c,\\
+(1,1,1,-3)^T &: \quad 4c.
+\end{aligned}
+$$
+
+**Proof.** Each coordinate of $Lx$ sums the weighted differences from its neighbors. On the first contrast the symmetric contributions at 3 and 4 cancel. On the second contrast the 1–2 link drops out and the external sum at 4 cancels. On the third all internal links drop out. Substitution gives the displayed multiples. Together with the constant vector these span the space. A normalized contrast ket $\lvert v\rangle$ of rate $\lambda$ therefore has retained amplitude $\langle v\rvert e^{-tL}\lvert v\rangle=e^{-t\lambda}$.
+
+**Window theorem.** Declare a fast contrast settled at amplitude at most $\epsilon$ and a slow contrast still distinct at amplitude at least $1-\epsilon$, for $0<\epsilon<1/2$. For rates $f>s>0$ a common observation time exists exactly when
+
+$$
+\frac{\log(1/\epsilon)}{f}\leq t\leq
+\frac{-\log(1-\epsilon)}{s}
+\quad\text{for some }t,
+\qquad
+\frac{f}{s}\geq\frac{\log(1/\epsilon)}{-\log(1-\epsilon)}.
+$$
+
+Indeed the first two inequalities follow by taking logarithms of the amplitude tests. The ratio condition is exactly nonemptiness of that interval. Equality gives one time point only. For the pair use the first two rates. For the triple use the last two. This certifies separation at a declared resolution, not a biological threshold.
+
+**Two different ways to move the apparent boundary.** Take $\epsilon=0.1$, $a=100$, $b=1$, $c=0.01$. At $t=0.02$ the three retained amplitudes are approximately $(0.018,0.942,0.999)$. Only the core pair has settled together. At $t=1$ they are approximately $(0,0.049,0.961)$ and the triple has settled together. Changing the time aperture alone changed the inferred region. Now hold $t=1$ fixed and reduce $b$ to $0.02$. The middle contrast retains about $0.932$ while the first is still negligible. The pair again qualifies. This second change is a change of coupling, with no severed link. These are separate fixed-regime probes with matched initial contrasts, not a learning law for $b$.
+
+**Controls and debt.** Equal link rates give equal contrast rates and no such window. A spatially uniform initial signal looks aligned even without effective coupling, so test independent contrasts. At infinite time all sites agree in the connected model. The finite window matters. A passive network also satisfies the calculation. It cannot establish experience, identify a unique self, or show that faster channels are always more constitutive. The generator is symmetric and has real decay rates. Delays, directional asymmetry, recurrent amplification and oscillatory phase locking require additional structure. A24's experiential aperture and the external analyst's observation window should be measured separately.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2721,7 +2781,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1N preserve A32-C2 through A32-C14. A32-C14 broadly endorses relational localization. The criterion for individuation remains open. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1O preserve A32-C2 through A32-C15. A32-C14 and C15 connect relational localization to differential feedback. Clarify the meaning of channel phases. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
