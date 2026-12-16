@@ -1516,6 +1516,55 @@ $$
 
 **Discriminator.** At $d=-1/4$, changing $r$ from zero to one leaves both verdicts negative for $b=0$ but reverses the verdict for $b=1/2$. If resonance also changes the other commitments or the perceived intervention, this contrast cannot isolate the direct effect. An observed act alone cannot identify authorization. This is a feature representation of a decision boundary, with no assumption about the substrate's linearity or a distinct internal gate.
 
+#### A71-C1 — The felt difference between following a path and departing from it
+
+Author (2026-12-16)
+
+> authorization is context dependent, that person that feels nothing but is compelled by its geometry doesnt see it as authorization: its the geodesic of the situation. the person that feels the pain but doesnt authorize help is processing that cognitive-dissonance-heat through internal structure, and would require a willing perturbation of that state to help (something in their path increases the probablility of overcoming the causal boundary of helping (maybe the person suffering had just saved them or someone they care about) that gives ontological support to deviating from autopilot).
+
+**Correction to the reading of R71.** An observer's retrospective label for a permitted response need not correspond to a felt permission event. In the first example helping is already the default trajectory. In the second, internal work can occur while outward behavior stays unchanged. A history that supports departure can raise its likelihood without forcing it. Whether that history changes willingness, the default itself, or both remains open. The static score in R71 cannot distinguish these processes.
+
+#### R71-C1 — A boundary crossing with internal processing (assistant proposal)
+
+In a local Euclidean chart, start at the origin and take a unit normal $\lvert n\rangle$ pointing into the helping region. Let $\lvert v\rangle$ be the default displacement over one interval. The straight default path $t\lvert v\rangle$ for $0\leq t\leq 1$ minimizes length between its endpoints by the triangle inequality. The dynamics supply the endpoint. Geometry alone does not select it.
+
+Let $\lvert w\rangle$ be a possible willing perturbation and $h$ the threshold. Define the default margin and the endpoint test for entering the helping region by
+
+$$
+m=\langle n\mid v\rangle-h,\qquad
+m+\langle n\mid w\rangle\geq 0.
+$$
+
+When $m\geq 0$, zero perturbation suffices. When $m<0$, Cauchy–Schwarz gives $\lVert w\rVert\geq -m$ for every crossing. Equality is attained by $\lvert w\rangle=-m\lvert n\rangle$ if available. With restricted feasible perturbations the bound survives but crossing may be impossible. This measures displacement, not moral effort.
+
+For a negative margin, suppose a history cue changes the probability $p$ of engaging a willing response. Conditional on engagement let the normal displacement have law $Z$, unchanged across cues. Otherwise displacement is zero. Crossing probability is then $p\,\Pr(Z\geq -m)$. Raising $p$ matters exactly when some engaged responses can reach the boundary. If $m=-2$ and $Z$ equally often takes values 1 and 3, increasing $p$ from $1/4$ to $3/4$ raises crossing probability from $1/8$ to $3/8$. With $Z=1$ always, both probabilities vanish. These are illustrative frequencies.
+
+A separate internal residual $\lvert q\rangle$ can evolve under a contraction $K$ even at zero outward perturbation. The one-step decrease in squared residual is
+
+$$
+Q=\langle q\mid (I-K^\dagger K)\mid q\rangle\geq 0.
+$$
+
+This follows from the contraction bound. Taking $K=I/2$ removes three quarters of the squared residual without moving the endpoint. Taking $K=I$ removes none. Neither observation identifies the content of the residual. This proxy for processing assumes decay without new forcing and makes no thermodynamic claim. Increased helping alone cannot distinguish a shift in default margin from greater willingness. A discriminator would track the initial tendency and subsequent redirection separately under matched opportunities.
+
+### A72 — Accountability for repair without intrinsic punishment
+
+Question put to the author
+
+> Would you say that an I can fully own an action, be causally responsible for it, and be legitimately held accountable for repairing its consequences, while deserving no intrinsic punishment whatsoever because it did not ultimately author the causal geometry from which that action emerged?
+
+Author (2026-12-16)
+
+> absolutely. ideally, punishment is just an indication of a failure to understand the situation, in the sense that punishing is fighting fire with fire, hurt with hurt
+
+**Scope.** The author accepts this coexistence and offers an ideal concerning the reproduction of hurt. Preserve the distinctions in [Agency Architecture, §9.1](../../applications/agency_architecture_v0_3_0.md). The reply does not settle every case of reflexive self-authorship, every possible meaning of desert, or the legitimacy of any particular protective measure.
+
+#### R72 — A counterexample to an inference (assistant proposal)
+
+For one act let $O,R,A,D$ denote full ownership, causal responsibility, legitimate accountability for repair and intrinsic punitive desert. The admitted case $(1,1,1,0)$ refutes the universal implication from the first three to the fourth inside any account admitting that case. It does not establish universal absence of desert. The normative premise comes from the author, not from a dynamical equation.
+
+A proposed diagnostic holds repair, protection, future risk and all other consequences fixed. Would added suffering still be demanded solely because the agent did wrong? This isolates a retributive reason in the hypothetical. Burdensome repair alone cannot identify that reason. Real interventions may resist such matching.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1622,9 +1671,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71 confirms both dissociations. A72 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A72: ownership, causal responsibility, accountability, and desert as distinguishable relations.
 - A73: affective action-readiness versus actual selection, implementation and execution.
 - A74: choice as transformation of a possibility landscape, with discrete choices as a possible coarse-grained representation; separate control depth and realization depth.
 - A75: locally informative sensor versus globally governing policy; distinguish a proposition's truth from adequacy of a policy based on it.
