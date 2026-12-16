@@ -2234,6 +2234,47 @@ For a fixed feature ket $h$ let $m=\lVert P\lvert h\rangle\rVert$. The core resp
 
 **Boundary.** The calculation derives where an associative update lands given prior geometry and encounter encoding. It does not derive recognition itself or establish that any overlap is love. An identity-threatening rival can be repeatedly encoded in constitutive coordinates. To test the interpretation, distinguish concern for the referent's realization from concern for one's status, control or protection. A fixed prior projector also misses cases where the encounter helps form a new constitutive direction. No general necessity claim follows.
 
+## 1E. A32-C5 — Direction, idealization, repeated harm and masks
+
+Questions put to the author
+
+> Would you say that primal love specifically involves a favorable orientation toward the actualization of that which is recognized as sharing constitutive significance with oneself?
+>
+> Whereas hatred might involve equally powerful constitutive resonance, but oriented toward the suppression, transformation or destruction of what the other represents?
+>
+> And consequently, that love and hatred could coexist toward the same person along different constitutive directions?
+
+Author (2026-12-16)
+
+> absolutely to those. not only that, you can love an idea of what you think they should be which doesnt resonate with who they are, you can love someone while they perpetually hurt you if your core resonance with them is strong enough (a parent with an addict child that repeatedly steals and hurts them, yet they keep helping them trying to get them to help themselves, etc), you can love someone thats putting on a mask to make you love them, etc
+
+**Confirmed scope.** Favorable orientation toward actualization matters. Powerful opposing orientations can coexist toward the same person along different directions. The examples add a projected ideal, care persisting through repeated injury, and a presentation deliberately shaped to elicit love. They do not settle whether every masked encounter involves love of the person, the presentation, or both. Continued exposure to harm is neither required nor a measure of love.
+
+**Preservation question.** [Differentiated Affect, §§3, 5.7 and 8.5](../../applications/differentiated_affect_v1_0_2.md) allows compounds and reserves technical hate for sustained unresolved boundary opposition after integration, bracketing and ordinary differentiation fail. A relation can be central through chronic opposition without being a positively integrated extension. Mode C integration of one aspect and failure to integrate another are consistent. Opposing theft, setting limits or wanting change does not alone establish technical hate. Whether the author intends a broader technical use remains open. No revision of §8.5 is presumed.
+
+### R32-C5 — Separate the person, the model and the desired future (assistant proposal)
+
+Preserve [Foundation File 4, §9](../../foundation/4_derived_concepts_and_predictions.md). The actual other $o$ is independently anchored. Let $a$ be what appears to the observer, $h$ the observer's inferred account of $o$, and $v$ the configuration the observer wants to see realized. Both $h$ and $v$ belong to the observer. A mask can affect $a$ and thereby $h$. Idealization can bias the reconstruction of $h$ toward $v$ even without deception. Their coexistence is possible. A discrepancy alone establishes neither a mask nor intent. Assess model adequacy separately from intensity and stability of attachment.
+
+For one referent use two rows for support and opposition and columns for distinct concerns, for example the person's flourishing, conformity to an ideal, and repetition of an injurious act. A possible orientation record is
+
+$$
+B=\ell\lvert +\rangle\langle F\rvert
++v_0\lvert +\rangle\langle V\rvert
++h_0\lvert -\rangle\langle H\rvert,
+\qquad \ell,v_0,h_0\geq 0.
+$$
+
+Here the minus ket labels opposition. It does not diagnose hate. The entries need no common emotional unit unless combined numerically. The parent can support the child's capacity to act for themselves and oppose further theft. Supporting a recovery effort while refusing a particular request can express both orientations. Repeating a helping act alone cannot discriminate care, pressure, fear or attachment to an ideal. A32-C2's reciprocal maintenance model cannot make reciprocity a prerequisite for either person's love.
+
+**A separating contrast.** Suppose a local response to a case with coordinates $(f,v)$ is $y=\ell f+v_0v$. Let $f$ encode the observer's understanding of a development favorable to the other on their own terms and $v$ its match to the observer's preferred future. If all encountered cases satisfy $f=v$, only the sum of the weights is identifiable. Any reallocation preserving the sum leaves every prediction unchanged. In particular perfect agreement over a lifetime of aligned cases cannot settle which concern would survive divergence.
+
+For a baseline-adjusted aligned case $(1,1)$ and a divergence case $(1,0)$ the two rows have determinant $-1$. The second response gives $\ell$ and the difference gives $v_0$. For example, an adult child thrives in a vocation the parent never imagined for them. The inference requires stable weights, credible evidence of flourishing and matched other concerns. A disagreement over what will actually help is a rival explanation. The algebra identifies coefficients of this model, not the actual person's inner life.
+
+**Mask control.** If two histories produce identical presentations and all other accessible inputs coincide, a deterministic receiver with the same initial model and update rule constructs the same sequence of models by induction. If the histories differ in whether the presentation was deliberately staged, that intention cannot be recovered from these inputs alone. Independent evidence can change the model without retroactively making the earlier felt experience fictitious. The subsequent preservation target may persist, shift or dissolve. Distinguish correction of a belief, loss of trust, withdrawal of access and loss of care.
+
+**Correspondence boundary.** The three §1A readouts can be satisfied by a durable extension to an idealized configuration. Their success does not certify correspondence to the actual other. Report what is integrated, how well it tracks its referent, and what happens when the person departs from the ideal. Keep those judgments separate from the ethical acceptability of acting on the attachment.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2340,7 +2381,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1D develop the conditional correspondence and preserve A32-C2 through A32-C4 on recognition, reward, pleasure and nonperson objects. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1E develop the conditional correspondence and preserve A32-C2 through A32-C5. Reconcile directional opposition with the technical hate predicate before amending any definition. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
