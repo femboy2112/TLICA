@@ -155,11 +155,25 @@ Felt experience is fundamentally differential: the occupied configuration is enc
 
 For a candidate common profile chart, let b be occupied configuration, f the effective field-reading, and write
 
-$
+$$
 \lvert\Delta_m\rangle=\lvert f_m\rangle-\lvert b_m\rangle.
-$
+$$
 
 Distinguish actual state, expected state and desired or favored state; the author confirmed the general differential principle, not their equality, a particular composition law for f, or a universal scalar loss. For example, an expected unpleasant event need not be desired; a desired outcome need not be expected. The same signed discrepancy can carry different affective significance under different constitutive geometry or substrate state. The existing identity-weighted mismatch and reactivity readout R6 is a candidate special realization, not a derivation from this atom. Unconscious operative differentials are not identical to felt phenomenal availability. A zero discrepancy in one modeled coordinate does not establish the absence of consciousness, pleasure, sensation or ongoing causal activity. No neural mechanism or exhaustive theory of qualia has been demonstrated.
+
+### A17 — Salience, pressure and compelled allocation
+
+Author answered “Exactly” to: “salience describes how strongly something registers, while pressure describes how much the I is compelled to allocate itself toward dealing with it.”
+
+Salience is the strength of substrate-mediated registration of a differential (A16); pressure is the demand that a situation places on finite processing capacity (A15), relative to the perceived necessity of responding. They are distinct. A large differential may register strongly without compelling immediate action; a small differential can impose high demand when a deadline or threatened continuation makes response necessary. Perceived necessity may arise from the acquired geometry without explicit deliberation. Neither pressure nor salience is a measure of objective danger, truth or moral worth.
+
+Candidate representation: let V denote felt salience, M the total effective processing capacity, and P the demand measured in the same capacity units as M. The residual is
+
+$$
+S=M-P.
+$$
+
+An open pressure map can depend on V, urgency, anticipated consequences, retained structure, substrate state and accessible responses. Do not equate subjective urgency, actual environmental consequences, demand and actual allocation. Demand may exceed capacity; a negative residual signifies overload in this model, not negative actual allocated resources. High salience alone does not imply zero slack. The hard threshold on effective reflexive operation remains a named modeling posit; the author has not yet endorsed a specific pressure function, allocation rule or threshold.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -267,10 +281,10 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A16 is now author-confirmed. A17 is not yet elicited. Proposed next question: is pressure fundamentally the finite processing demand imposed by a differential relative to the urgency or necessity of resolving it, rather than the magnitude of the differential alone? Distinguish felt salience, actual causal consequences, perceived urgency and actual processing expenditure. Do not decide the answer on the author's behalf.
+A17 is now author-confirmed. A18 is not yet elicited. Proposed next question: when pressure consumes available capacity, does the I fall back toward the already-imprinted causal geometry because reflexive reconfiguration itself requires processing bandwidth, rather than because agency ceases to exist? Distinguish automatic operation, effective reflexive firing, chosen action and durable structural change. Do not decide the answer on the author's behalf.
 
 Following that: recover probe weighting and verification depth, the distinction between perceived and actual pressure, the emergence of reflexive versus automatic operation, consistency versus continuation under conflict, and the mathematical conditions under which a Hilbert representation is warranted. Check the original foundation's persistence, contact/source conventions, modes, other minds and both prerogatives against the atomic ledger before proposing release.
 
 ## 5. Validation and status
 
-Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Archive validation (GitHub Actions, pull request #34) completed successfully for the preceding A00–A15 commit d92ff8889ffa3b4195b3ee153d1f11e6cda14b67; this does not certify the A16 update. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
+Source snapshot and repository working agreement were retrieved. The record is a new research dossier, not an edit of foundation/0..5. The author requested durable repository preservation, not a version release or merge. Full local make validate, unit tests, strict math source guard and actual rendered-page inspection are not yet certified by this record; report real results separately. Archive validation (GitHub Actions, pull request #34) completed successfully for the preceding A00–A15 commit d92ff8889ffa3b4195b3ee153d1f11e6cda14b67; the A16 update failed strict portable math validation (run 49679574552, job 153024931034) on two isolated single-dollar display delimiters. The A17 checkpoint repairs those delimiters without altering mathematical content; its own CI result is pending. Browser math rendering remains UNVERIFIED. No empirical human data were fitted. Exact formulas above are scoped deductions or explicitly labeled candidate representations. The record is intentionally a synthesis with short author quotations rather than a verbatim archive of all assistant exposition.
