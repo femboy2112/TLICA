@@ -1629,7 +1629,7 @@ Use infinity for an empty set, meaning unavailable within this repertoire and wi
 
 **Boundary and probe.** A second stage that requires sustained concurrent work may lose the peak-cost advantage. If pressure changes the repertoire or cue salience, nested feasibility may fail. Actual chosen depth can rise even as minimum depth falls. Compare matched opportunities with a separately varied deadline and capacity load, then test the later response under a common cue. A difference in later response alone cannot establish which filter operated. The numerical example demonstrates possibility, not a fitted psychological law.
 
-### A75 — Qualified answer on truth and causal order (partial)
+### A75 — Truth and causal order (qualified, see A75-C1)
 
 Author (2026-12-16), responding to whether a truthful local encoding could become globally destructive when elevated to governance
 
@@ -1637,9 +1637,9 @@ Author (2026-12-16), responding to whether a truthful local encoding could becom
 >
 > i feel like if youre actually tracking and modeling real truth, then your only issue is in the causal order in which you apply that encoding/reasoning, not the reasoning shape itself
 
-**Reading subject to clarification.** Preserve the conditional on genuine truth tracking. The author locates the possible failure in the causal order of application and questions the unqualified use of “destructive.” The separate question about a governing policy controlling its own revision evidence remains unanswered. Neither a universal harm criterion nor an identification of causal order with clock order has been accepted.
+**Initial reading before A75-C1.** Preserve the conditional on genuine truth tracking. The author locates the possible failure in the causal order of application and questions the unqualified use of “destructive.” The separate question about a governing policy controlling its own revision evidence remains unanswered. Neither a universal harm criterion nor an identification of causal order with clock order has been accepted.
 
-[This Ontology Is Really Moreish, v1.0.2, §§3 and 6](../../applications/moreish_ontology_v1_0.md) supplies two distinct tests. Hans can correctly identify a forecast as a model while the weight assigned to the future remains a separate decision. Pain can fail to refute a proposition while still bearing on the consequences of following a policy. Section 6 describes an additional inference. Whether causal order encompasses the routing of evidence between these questions is the open issue.
+[This Ontology Is Really Moreish, v1.0.2, §§3 and 6](../../applications/moreish_ontology_v1_0.md) supplies two distinct tests. Hans can correctly identify a forecast as a model while the weight assigned to the future remains a separate decision. Pain can fail to refute a proposition while still bearing on the consequences of following a policy. Section 6 describes an additional inference. A75-C1 below resolves the scope of causal order.
 
 #### R75 — Does the audit consume the evidence? (assistant proposal)
 
@@ -1663,6 +1663,79 @@ The review disappears only when the audit clears the sole pending copy first. No
 **Control.** Give each task a separate pending copy. Clearing the audit copy and recording the review copy now commute because they act on disjoint coordinates. If review still fails with an accessible independent copy and adequate slack, this particular explanation by destructive reading fails. Test whether the policy requires logical refutation as a prerequisite for review. Such a veto can persist in either time order.
 
 **Boundary.** The calculation measures a missed review opportunity. To call a consequence destructive, specify whose trajectory, the protected quantity, the horizon and a feasible comparison. If the review would change nothing, the example shows no downstream loss beyond the missing record. No empirical or normative conclusion follows from the commutator alone.
+
+#### A75-C1 — Sequence and hierarchical authority (confirmed)
+
+Question put to the author
+
+> When you say the causal order in which reasoning is applied, do you mean both the sequence of operations and their hierarchical causal authority — which truths are permitted to constrain, contextualize, override or reorganize the application of other truths?
+
+Author (2026-12-16)
+
+> FUCKING THIS.
+>
+> ideally, the brain should operationally be doing category theory without doing category theory consciously lol
+
+The author affirms both senses and proposes an operational ideal. Preserve the qualification about what counts as destructive. Authority here concerns application. A higher-priority consideration can restrict acting on a truth without making it false. No specific neural implementation, categorical formalism or universal self-reinforcement law follows from the reply.
+
+#### R75-C1 — When may one judgment govern another? (assistant proposal)
+
+Fix a context and a finite nonempty set $E$ of admissible evidence histories. Work in the category of finite sets and functions. Let $q:E\to Q$ report the logical audit and $r:E\to R$ specify whether policy review is warranted under a separately justified standard. Restrict $Q$ to attained verdicts. The standard is an input to this test. A review request need not result in policy change.
+
+**Sole authority.** Routing the review decision exclusively through the audit requires a map $g:Q\to R$ with $r=g\circ q$. This is possible exactly when every pair of histories with the same audit verdict warrants the same review decision. Necessity follows by applying $g$ to equal verdicts. Conversely assign each verdict the review decision of any representative. Agreement makes this independent of the representative and surjectivity makes the map unique. In the language of R73, the audit can discard only distinctions irrelevant to the target task.
+
+**Minimal joint record.** Put $J=\{(q(e),r(e)):e\in E\}$ and $j(e)=(q(e),r(e))$. Coordinate projections recover each judgment. For every surjective record $s:E\to S$ supporting both judgments via $q=u\circ s$ and $r=v\circ s$, there is exactly one map $h:S\to J$ satisfying $j=h\circ s$. Indeed $h(x)=(u(x),v(x))$ lies in $J$ by surjectivity, which also forces uniqueness. Thus $J$ retains the fewest distinctions sufficient for these two outputs. This is a specification of information to preserve, not an algorithm for learning the correct judgments or a license to discard history needed by future tasks.
+
+**Bra-ket witness.** Linearize a finite function $f$ by sending each basis ket $\lvert e\rangle$ to $\lvert f(e)\rangle$ and extending linearly. This preserves identities and composition by evaluation on the basis. For two histories with the same unrefuted premise but different consequences, suppose only the second warrants review. Then
+
+$$
+\lvert d\rangle=\lvert e_1\rangle-\lvert e_0\rangle,\qquad
+\widehat q\lvert d\rangle=0,\qquad
+\widehat r\lvert d\rangle=\lvert 1\rangle-\lvert 0\rangle.
+$$
+
+No downstream function of the verdict alone can recover the distinction. The basis difference compares records and carries no quantum interpretation.
+
+**Weaker veto test.** Sole authority is stronger than a veto. If $q=1$ means refuted and $r=1$ means review warranted, requiring refutation before review fails on a single history with $(q,r)=(0,1)$. Conversely the two pairs $(1,0),(1,1)$ defeat sole authority while respecting that prerequisite. A veto can therefore survive failure of factorization in some tasks. Both a bad veto and a good policy can be well-typed functions. The criterion of adequacy must come from the task and consequences.
+
+**Distinguishing sequence from authority.** Hold both reports accessible, vary execution order, then vary whether the review operation has a direct input from the consequence record. Restoring the record can repair R75's destructive read. With a binding refutation prerequisite, neither ordering nor restoration permits review in the $(0,1)$ case. Observed nonreview alone leaves bandwidth, missing evidence and the rule itself unresolved. Compare [O-09 on the limits of reconstruction](../principia_observatoris_cucc_2026-12-14/FORMALISM.md).
+
+#### A75-C2 — Proposed mathematical setting
+
+Author (2026-12-16)
+
+> category theory of finite matricies would probably be a more specific vibe
+
+#### R75-C2 — Finite matrices as the working model (assistant proposal)
+
+Take $\mathrm{Mat}_{\mathbb R}$ with objects finite coordinate dimensions, arrows $n\to m$ given by real $m\times n$ matrices, identities $I_n$ and composition by multiplication. Associativity follows by expanding the finite sums. The scalar choice is provisional. R75-C1 supplies the deterministic subcase with one unit basis vector per column. Arbitrary real matrices allow signed contrasts and need not preserve probability. The model describes operations without requiring introspective access to their entries.
+
+Let $Q:n\to a$ and $R:n\to b$ be the audit and review matrices. The admissible readout from the audit alone must satisfy $R=GQ$. By R73 this holds exactly when $\ker Q\subseteq\ker R$ (extend the readout from the image using a basis complement). Equivalently
+
+$$
+J=\begin{pmatrix}Q\\R\end{pmatrix},\qquad
+\Delta=\mathrm{rank}(J)-\mathrm{rank}(Q)
+=\dim R(\ker Q).
+$$
+
+Indeed $\ker J=\ker Q\cap\ker R$. Apply rank-nullity first to $J,Q$ and then to the restriction of $R$ to $\ker Q$. Thus $\Delta$ counts the minimum number of extra unrestricted scalar channels needed alongside $Q$ to recover $R$ on all inputs. Each additional row can raise rank by at most one. Extend a basis of the rows of $Q$ to a basis of the rows of $J$ using rows of $R$ to attain the bound. This says nothing about whether those channels are available within the I's slack or how they are learned.
+
+**Moreish example.** Encode the common verdict as a single category and review as two categories. Take
+
+$$
+Q=\begin{pmatrix}1&1\end{pmatrix},\qquad
+R=\begin{pmatrix}1&0\\0&1\end{pmatrix}.
+$$
+
+Here $\Delta=1$. Keeping the extra row $\langle c\rvert=(0,1)$ suffices. On $\lvert x\rangle=(x_0,x_1)^T$ the audit gives the sum and the extra channel gives $x_1$, so subtraction recovers $x_0$. This repairs information loss. A rule forbidding review can still ignore the extra channel.
+
+**Joint versus separate records.** Stacking is the categorical product for linear readouts. It does not generally reproduce the linearization of the paired finite-set record. On four histories indexed by binary pairs, let $Q$ read the first bit and $R$ the second, both one-hot. The contrast
+
+$$
+\lvert d\rangle=\lvert 00\rangle+\lvert 11\rangle-\lvert 01\rangle-\lvert 10\rangle
+$$
+
+vanishes under both marginals but survives the paired record, here $I_4$. The stack has rank three because its rows have one sum relation and three are independent. Equal mixtures of matching and mismatching pairs are indistinguishable from the two marginals alone. For known basis histories the joint lift sends each basis ket to the tensor product of its two output kets and then extends linearly. Taking the tensor product of the already averaged outputs instead introduces cross terms. Which record suffices depends on whether the later task needs the correlation.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -1770,9 +1843,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75 is partially answered. Clarify causal order before advancing. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A75 remaining question — does causal order include which operation has veto authority over another?
 - A76: developmental nonstationarity of the learning substrate and its interaction with acquired geometry.
 - A77: output-imprinting cascades and feedback into subsequent contact, agency and opportunity spaces.
 - A78: inaccessible, latent constructible, and externally dependent routes; absorbing versus metastable closure conditional on declared operations and probes.
