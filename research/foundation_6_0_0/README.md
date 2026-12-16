@@ -2008,6 +2008,45 @@ $$
 
 **Probe.** Before learning the outcome, identify the deadline, check what intervention actually forecloses, solicit contrary evidence where feasible, and look for a less harmful route. Ask what would change the decision if the deadline moved or a reliable substitute appeared. A later success alone cannot show that omission was necessary or justified at the time. A later failure alone cannot establish that the original decision was reckless. Track harm and possible repair under either verdict. The test screens one justification and does not decide the hardest conflicts.
 
+#### A81-C2 — A justified decision can leave a claim for repair
+
+Questions put to the author
+
+> Would you say that even a genuinely justified decision can leave a moral residual — an actual negative perturbation toward another I that deserves recognition and, where possible, repair, regardless of whether the decision was ultimately correct?
+>
+> In other words, can an I have made the *right decision* while still owing something to the person who suffered because of it?
+
+Author (2026-12-16)
+
+> yes. thats how fucked up the world is lol. atleast in the sense that, 'they're right in that they couldnt have reasonably done better given their placement in location and time', with real world better options being technically feasible but phenomenological unavailable.
+
+**Qualified confirmation.** “Right” here includes a situated verdict that this I could not reasonably have done better there and then. A technically feasible better option may have been phenomenologically unavailable. The person harmed can still have a claim to recognition and, where possible, repair. Neither a globally optimal outcome nor intrinsic punitive desert follows (A72). This leaves open how to evaluate earlier opportunities to cultivate or preserve access and how to distribute repair.
+
+A40 separates retention, access, activation and deployment. A53 explains why recognizing an alternative afterward can help next time without establishing its earlier availability. See [Agency Architecture, §9.7](../../applications/agency_architecture_v0_3_0.md) for the distinction between phenomenal availability, source access and reflexive control. An unreported option is not thereby proven unavailable. An automatic protective response might also be executable without explicit reflective access.
+
+#### R81-C2 — The right action in each world versus a usable way to choose (assistant proposal)
+
+Consider two equally plausible situations for illustration. A person must redirect a delivery before a deadline. In one situation only the left route gets the full supply through, in the other only the right. A fallback gets half through in either. Assume all three actions are physically executable and no timely accessible probe distinguishes the situations. In columns left, right, fallback, the rows give fractions delivered.
+
+$$
+Y=\begin{pmatrix}1&0&1/2\\ 0&1&1/2\end{pmatrix},
+\qquad Q=\begin{pmatrix}1&1\end{pmatrix}.
+$$
+
+Here $Q$ encodes the common decision-time observation. Even the route labels are available. The missing content is which route actually works. This is one mechanism of unavailability. An option absent from the I's live repertoire would require restricting the columns as well.
+
+**Exact result.** A deterministic rule using only $Q$ selects the same column in both situations. Its best guaranteed delivery is one half, uniquely achieved by the fallback. Even a common randomized action ket $\lvert p\rangle$ with nonnegative entries summing to one yields two expected deliveries summing to one. Their minimum cannot exceed one half. With the distinguishing bit available, a contingent rule guarantees one. Thus
+
+$$
+\max_p\min_w\langle w\mid Y\mid p\rangle
+=\frac12
+<1=\min_w\max_p\langle w\mid Y\mid p\rangle.
+$$
+
+The deterministic fallback leaves half the need unmet in either actual world. The missing half measures an outcome shortfall only. It assigns no amount of blame or debt. The worst-case criterion is a modeling choice, not a definition of moral rightness. This witness makes the quantifier distinction in R81-C1 concrete.
+
+**Timing control.** A reliable identifying message arriving before the deadline can change the original decision. The same message arriving afterward can guide a second delivery without changing what was available earlier. Separately check whether a timely message could reasonably have been obtained or was knowingly ignored. For histories identical from the deadline onward, earlier records may distinguish unavoidable isolation from avoidable loss of access. Neither the shortfall nor a later explanation resolves that issue on its own.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2114,7 +2153,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. Clarify what could justify a tradeoff when competing claims cannot both be met.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. Prior opportunities to preserve access remain a separate attribution question.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
