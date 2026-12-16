@@ -2275,6 +2275,46 @@ For a baseline-adjusted aligned case $(1,1)$ and a divergence case $(1,0)$ the t
 
 **Correspondence boundary.** The three §1A readouts can be satisfied by a durable extension to an idealized configuration. Their success does not certify correspondence to the actual other. Report what is integrated, how well it tracks its referent, and what happens when the person departs from the ideal. Keep those judgments separate from the ethical acceptability of acting on the attachment.
 
+## 1F. A32-C6 — Primal hatred and unresolved boundary opposition
+
+Questions put to the author
+
+> Would you say that primal hatred is the recognition of a causal configuration as fundamentally antithetical to one's acquired constitutive geometry, producing an orientation toward its non-actualization?
+>
+> And that the existing paper's sustained pathological hatred might be a developed, unresolved manifestation of this more fundamental relation, much as colloquial structural love emerges from primal love?
+
+Author (2026-12-16)
+
+> Yes to both
+
+**Confirmed scope.** The author affirms the proposed primal relation and the possibility of the developed manifestation. The I's recognition is fallible (A31, A32-C5). Perceived incompatibility establishes neither actual harmfulness nor permission to act. The target may be a pattern of conduct. Opposing its actualization need imply nothing about wanting the person to cease existing. No claim that all opposition is pathological or that love and hatred exhaust the possible orientations is licensed.
+
+**Preservation of the legacy term.** Keep [Differentiated Affect §8.5](../../applications/differentiated_affect_v1_0_2.md) as the narrower technical predicate. Its three failed resolutions concern the same represented content in the same regime. The I can coherently incorporate the fact that a wrong occurred without approving the wrong. It can also settle a protective boundary without abandoning its opposition. Either possibility matters to the diagnosis of closure. The new term is a research proposal for the foundation. No amendment to the paper has been made.
+
+### R32-C6 — A conditional correspondence via reachable resolutions
+
+For each represented configuration $X$, retain two nonnegative readouts $p_X$ and $n_X$ for support and opposition as in §1E. An illustrative common record is
+
+$$
+\lvert b_X\rangle=p_X\lvert +\rangle+n_X\lvert -\rangle.
+$$
+
+The labels mark tendencies toward actualization and non-actualization. Their difference is a lossy readout. In particular equal positive entries and two zero entries give the same difference. Neither a large $n_X$ nor a small difference establishes a persistent failure of resolution. For the parent example keep the child's flourishing and the recurring theft in separate columns.
+
+**Finite model.** Fix a target and a regime of contact, available tools, slack and external conditions. Start with primal opposition. As additional hypotheses suppose an unresolved encounter begins a recurrent process. Each unresolved round includes Mode A differentiation and a PtCns appraisal that still marks the content as intolerable. Record three possible successful exits separately: coherent integration, identity-neutral bracketing and completed differentiation. An exit ends the unresolved episode, even if the judgment against the conduct survives.
+
+Let $U$ be the finite set of unresolved states, with every permitted next step either inside $U$ or a recorded exit. Encode the internal edges by a nonnegative adjacency matrix $K$ with source columns, the exits by a three-row matrix $E$, and use positive entries exactly for feasible steps. Assume each state has a next step, and include in the state all memory needed to determine feasibility. For initial state $j$ and $n$ unresolved states, define
+
+$$
+\lvert r_j\rangle=E\left(\sum_{k=0}^{n-1}K^k\right)\lvert j\rangle.
+$$
+
+**Reachability result.** A coordinate is positive precisely when its resolution is reachable. Each term is a sum of nonnegative path weights. A shortest path to any exit repeats no unresolved state, since deleting a loop gives a shorter feasible path in this fixed graph. Hence it has at most $n-1$ internal steps. If all three coordinates vanish, all continuations stay unresolved and the assumed Mode A and PtCns process recurs. Finiteness forces a repeated state along any infinite continuation. This supplies a sufficient regime for §8.5. It does not derive the appraisal mechanism, identify the true graph from behavior, or require permanent impossibility in every case covered by the paper.
+
+**Indirect exit control.** Take unresolved states $a,b$ with only $a\to b$ and $b\to a$ internally. Let only $b$ permit completed differentiation. Then $E\lvert a\rangle=0$ while $EK\lvert a\rangle$ records an exit. Removing that one edge to resolution closes the cycle. Conversely a person may traverse the loop many times without exercising a live exit. Even arbitrarily long finite observation of the loop cannot distinguish these graphs without testing available alternatives. A newly imposed threat after each successful resolution can also produce repeated opposition without a single unresolved episode.
+
+**Asymmetry with §1A.** The love model asks how a continuation becomes part of what the I preserves. The hate model asks how a boundary process can stay active without settling. Reversing the sign of the imprint in §1A supplies neither the three exit tests nor recurrent appraisal. A common space of orientations therefore supports different developmental mechanisms. The construction is conditional and has no empirical calibration.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2381,7 +2421,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1E develop the conditional correspondence and preserve A32-C2 through A32-C5. Reconcile directional opposition with the technical hate predicate before amending any definition. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1F develop conditional correspondences and preserve A32-C2 through A32-C6. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
