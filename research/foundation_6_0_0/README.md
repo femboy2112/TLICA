@@ -1492,6 +1492,30 @@ $$
 
 This containment is definitional within the scoped model, not a theorem that all real actions are exhaustively represented by the declared toolkit: unrepresented actions may occur outside D and require expansion or correction of the description. The converse inclusions need not hold. One pathway may be correctly described but unavailable because a prerequisite is absent; another may be deployable but not selected; a selected pathway may fail to achieve its intended outcome. An ideal of constructive rerouting concerns finding and making available paths that realize the target under real constraints, not maximizing the number of merely described paths. Neither positive felt dignity nor actual repair follows from containment alone. A discriminating comparison with A69 should hold knowledge of the cause fixed while independently varying path availability, enactment and appropriate support; separately assess whether the target was realized. Do not conflate conceptual availability with moral worth or posit that creating new pathways is always possible.
 
+### A71 — Empathic resonance and authorization can dissociate
+
+Author (2026-12-16): “absolutely to both”
+
+The two cases put to the author were (i) accurate understanding of another's suffering without feeling that suffering, with help authorized because failing to help would violate acquired constitutive geometry, and (ii) intense resonance with the suffering while withholding authorization for the proposed help because competing constitutive commitments take precedence.
+
+**Scope.** Resonance with this suffering is neither necessary nor sufficient for authorization of this response. The first case allows felt significance of one's own commitments. The second leaves other ways of helping open. Neither case settles execution, moral correctness, or whether authorization is a separate operation or emerges through resolution of competing prerogatives. See A31 and [Cold Frame, §4.5](../../applications/cold_frame_v0_4_3.md).
+
+#### R71 — What the two cases cannot identify (assistant proposal)
+
+Fix an accurate model and one proposed intervention. In a real two-dimensional feature space with orthonormal coordinates for commitment balance and resonance, let $d$ be the signed balance favoring the intervention from other commitments and $r$ a normalized resonance reading. Consider a candidate authorization rule
+
+$$
+\lvert z\rangle=d\lvert D\rangle+r\lvert R\rangle,
+\qquad
+\langle g_b\rvert=\langle D\rvert+b\langle R\rvert,
+\qquad
+U_b(z)=\mathbf{1}\{\langle g_b\mid z\rangle>0\}.
+$$
+
+**Conditional result.** For illustrative coordinates $(1,0)$ and $(-1,1)$ the two verdicts require exactly $b\leq 1$, since the scores are $1$ and $b-1$. Thus zero coupling and positive coupling can agree on both cases. The numerical bound depends on the chosen coordinates. The author supplied no measurements.
+
+**Discriminator.** At $d=-1/4$, changing $r$ from zero to one leaves both verdicts negative for $b=0$ but reverses the verdict for $b=1/2$. If resonance also changes the other commitments or the perceived intervention, this contrast cannot isolate the direct effect. An observed act alone cannot identify authorization. This is a feature representation of a decision boundary, with no assumption about the substrate's linearity or a distinct internal gate.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1598,9 +1622,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71 has been proposed to the author but not answered. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71 confirms both dissociations. A72 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A71: dissociability of accurate modeling, affective routing and action authorization/evaluation.
 - A72: ownership, causal responsibility, accountability, and desert as distinguishable relations.
 - A73: affective action-readiness versus actual selection, implementation and execution.
 - A74: choice as transformation of a possibility landscape, with discrete choices as a possible coarse-grained representation; separate control depth and realization depth.
