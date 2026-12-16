@@ -1737,6 +1737,44 @@ $$
 
 vanishes under both marginals but survives the paired record, here $I_4$. The stack has rank three because its rows have one sum relation and three are independent. Equal mixtures of matching and mismatching pairs are indistinguishable from the two marginals alone. For known basis histories the joint lift sends each basis ket to the tensor product of its two output kets and then extends linearly. Taking the tensor product of the already averaged outputs instead introduces cross terms. Which record suffices depends on whether the later task needs the correlation.
 
+### A76 — Learning through a changing substrate
+
+Questions put to the author
+
+> Would you say that development fundamentally involves the I learning to operate through a substrate whose own causal properties are simultaneously changing, such that the I must continually relearn how to be itself?
+>
+> And that some developmental instability arises specifically from the lag between substrate transformation and the acquired causal geometry's ability to accommodate that transformation?
+
+Author (2026-12-16)
+
+> Fucking yes to both lmao
+
+Both propositions are affirmed, including the qualifier “some.” This records authorial intent. The prevalence, timescales and attribution of instability in particular people remain empirical questions. Preserve the [developmental dossier, §4.1](../developmental_substrate_nonstationarity_2026-09-15/MANUSCRIPT_SEED.md) distinction between substrate change time and tracking time. Their ratio remains an application diagnostic. See also [When the Map Becomes a Mandate, §3.3](../../applications/when_the_map_becomes_a_mandate_v0_1_0.md) on the limits of projecting present capacity backward.
+
+#### R76 — Which part of a mismatch can relearning repair? (assistant proposal)
+
+Use the real finite matrices of R75-C2. Fix a task ket $\lvert x\rangle$, a target $\lvert y\rangle$ and a common Euclidean outcome chart across times. Let $G_t$ map task inputs to current regulatory commands and $B_t$ map commands to outcomes. The command dimension may change. Write $P_t$ for orthogonal projection onto the range of $B_t$. Suppressing time indices,
+
+$$
+\lvert y\rangle-BG\lvert x\rangle
+=(I-P)\lvert y\rangle+
+(P\lvert y\rangle-BG\lvert x\rangle).
+$$
+
+**Exact decomposition.** The first term is perpendicular to every achievable linear output. The second belongs to the achievable subspace. Their squared norms therefore add. With unrestricted commands the first squared norm is the minimum squared error, attained by any command mapping to the projection. The second measures excess squared error. With limited slack, constraints on commands or shared policies across tasks, the first remains a lower bound. The excess alone does not identify lag.
+
+**Matched failures.** Start with unit command and target one, both calibrated under unit gain. After the gain doubles, retaining the command produces two. After gain falls to zero, it produces zero. Both squared errors equal one. In the first case a half command restores the target. In the second case no command through this channel can restore it. A single observed error magnitude misses this difference. Conversely, doubling gain and simultaneously halving the command changes the apparatus with no error at all.
+
+**Conditional lag law.** In a fixed positive scalar gain regime $b$ following a change, suppose the command approaches $u^*=y/b$ by $u_{k+1}=u_k+\lambda(u^*-u_k)$ with $0<\lambda<1$. Substitution gives
+
+$$
+e_{k+1}=(1-\lambda)e_k,\qquad e_k=y-bu_k.
+$$
+
+For $b=2$, $y=u_0=1$ and $\lambda=1/2$, absolute errors are one, one half, one quarter. Persistent mismatch after repeated calibrated opportunities challenges this fixed-gain update law. The geometric decay is a prediction of the proposed update, not a general developmental law.
+
+**Probe.** Independently estimate the response to a standard command before and after a change, then compare the retained command with later adaptations on held-out matched tasks. A changed response followed by compensatory command changes supports a lag account. Without independent calibration one observes only the product. For any invertible change of command coordinates $T$, the pair $BT^{-1},TG$ gives exactly the same product. Keep task drift, changed pressure, practice and loss of available pathways as rival explanations.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1843,9 +1881,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A76: developmental nonstationarity of the learning substrate and its interaction with acquired geometry.
 - A77: output-imprinting cascades and feedback into subsequent contact, agency and opportunity spaces.
 - A78: inaccessible, latent constructible, and externally dependent routes; absorbing versus metastable closure conditional on declared operations and probes.
 - A79: interpersonal reconstruction of meaning through distinct acquired semantic geometries; separate translation, factual/source, value and strategic disagreement.
