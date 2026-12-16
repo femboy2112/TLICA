@@ -2749,6 +2749,56 @@ $$
 
 **Probe and limit.** For a simulated tool, compare matched ordinary performance with unexpected changes to the displayed return. Ask separately whether the participant controlled the motion, where contact seemed to occur, whether the tool felt included in their body and what they understood about the apparatus. A32-C16 concerns predictable returns. This calculation asks whether the return alters subsequent action. Even a demonstrable correction can coexist with a report of externality. Whether control, felt ownership and incorporation have to coincide is a further authorial and empirical question. No participant data were collected.
 
+## 1R. A32-C18 — Interpersonal incorporation and grief
+
+Questions put to the author
+
+> Would you say that sufficiently developed interpersonal love can produce an incorporation of another person into one's own operational and constitutive geometry analogous to the incorporation of a bodily faculty, while both individuals retain their independent experiencing anchors?
+>
+> And that grief is partly the ongoing experiential differential produced by the persistence of that acquired relational geometry after the reality that sustained it has ceased to exist?
+
+Author (2026-12-16)
+
+> Absolutely to both
+
+**Confirmed scope.** The analogy to embodiment concerns the roles of a relationship in regulation, expectation and continuation. The two experiencing anchors remain distinct (A01, A31, A32-C17). The missing return can leave an active expectation in the survivor. The author identifies one contributor to grief. Preserve [Differentiated Affect §5.1](../../applications/differentiated_affect_v1_0_2.md) on reorganization after loss, continuing bonds, anticipation and losses beyond death. A factual judgment, a practiced anticipation, and the continuing importance of the person can change on different schedules. Knowing the person is gone is compatible with momentarily orienting toward their familiar response.
+
+### R32-C18 — Which parts of a shared life have encountered the absence?
+
+**Candidate chart.** Let $R$ map situations to the now unavailable contribution of a particular partner. After a loss the corresponding live map is zero. Other portions of the situation can continue. Let $W_t$ be the survivor's acquired anticipation of this contribution, initially $W_0=R$. A separate explicit judgment can register the loss immediately. Let $H_t$ encode how the relationship still informs commitments, practices and self-understanding. Nothing in the following update requires $H_t$ to decay with $W_t$. This is a permitted separation, not a prediction that every bond persists unchanged.
+
+For a unit cue $\lvert x_t\rangle$ on which the absence is encountered, define the anticipated but missing return and a local revision by
+
+$$
+\lvert e_t\rangle=W_t\lvert x_t\rangle,\qquad
+W_{t+1}=W_t(I-\eta\lvert x_t\rangle\langle x_t\rvert),
+\qquad 0<\eta\leq 1.
+$$
+
+The cue may be a familiar task or an event that once prompted sharing news. This model isolates an expectation error. It supplies neither a unit of felt grief nor a claim that the person is interchangeable with a service.
+
+**Exact selective revision.** For any probe $\lvert z\rangle$,
+
+$$
+W_{t+1}\lvert z\rangle=W_t\lvert z\rangle-
+\eta\langle x_t\mid z\rangle\lvert e_t\rangle.
+$$
+
+Consequently any cue orthogonal to every cue encountered since the loss retains its original prediction, by induction. With orthonormal routine cues, the column for routine $j$ is multiplied by $(1-\eta)$ once per encounter with $j$. It is the encounter count that enters this particular law. In a more general chart, overlap transfers part of the revision to other routines.
+
+**Why a later encounter can be stronger.** In the Frobenius norm, expanding the squared update and using the unit projector identity gives
+
+$$
+\lVert W_{t+1}\rVert_F^2=
+\lVert W_t\rVert_F^2-\eta(2-\eta)\lVert e_t\rVert^2.
+$$
+
+Thus the total squared prediction remaining in this chart never rises, yet the next missing return can be larger. With $W_0=I_2$ and $\eta=1/2$, ten encounters with a daily cue leave magnitude $1/1024$ on that cue. The first encounter with a distinct annual ritual still gives magnitude one. No reversal of previous learning is required. These numbers illustrate a mechanism, not a timetable or a comparison of people's grief.
+
+**Stronger control.** Even a fixed probe can regain a response through overlap. Take $W_0=(1,0)$, $\eta=1$, and first encounter the cue $(1,1)^T/\sqrt{2}$. The new row is $(1/2,-1/2)$. Its response to the second basis cue has changed from zero to $-1/2$ while squared norm fell from one to one half. This is a signed feature example. It does not by itself predict an emotional reversal.
+
+**Discriminator and limits.** Compare equally familiar cues at the same elapsed time with different encounter counts. Separately ask what response was anticipated, what the person explicitly believes and how the relationship still shapes their choices. An elapsed-time-only decay rule predicts no count effect at matched starting strength. This update predicts one for distinct routinely revisited directions. Rehearsal, spontaneous recollection and anticipated future scenes can also activate a cue. Calendar occasions alone are an incomplete count. A forecast error can occur for a missing appliance, while loss of a hoped-for future can cause grief without any past routine. Constitutive significance and projected continuation therefore remain separate requirements for a fuller account. No human data or diagnostic inference is claimed.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2855,7 +2905,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1Q preserve A32-C2 through A32-C17. A32-C17 distinguishes experienced embodiment from physical attachment. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1R preserve A32-C2 through A32-C18. A32-C18 links interpersonal incorporation to a component of grief while retaining distinct anchors. A32-C17 distinguishes experienced embodiment from physical attachment. A32-C14 and C15 connect relational localization to differential feedback. A32-C16 emphasizes predictable timing relative to actualizations. Timing alone leaves matched sources unresolved. A32-C13 locates retained coupling in the relationship even without a locally accessible record. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. A32-C11 favors a general root in coupling. A32-C12 leans toward retained consequences while distinguishing an already coupled state from a fleeting appearance. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
