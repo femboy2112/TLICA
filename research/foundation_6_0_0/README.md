@@ -1565,6 +1565,37 @@ For one act let $O,R,A,D$ denote full ownership, causal responsibility, legitima
 
 A proposed diagnostic holds repair, protection, future risk and all other consequences fixed. Would added suffering still be demanded solely because the agent did wrong? This isolates a retributive reason in the hypothetical. Burdensome repair alone cannot identify that reason. Real interventions may resist such matching.
 
+### A73 — Active restraint is an actualization
+
+Author (2026-12-16)
+
+> Absolutely. The I is literally doing causal work to stay still lol. Suppressing the impulse is itself an actualization that changes the geometry of what happens next.
+
+The question described affect as a perturbation of relative trajectory accessibility and readiness as its material realization in the substrate. The author affirms the distinction and singles out suppression as an actualization with downstream effects. In A71-C1 terms, a stationary outward trajectory can involve active internal redirection. The report does not identify all stillness with suppression, require conscious deliberation, fix the sign of the later change, or assert a universal sequence of four stages. Causal work here carries no specified physical units.
+
+#### R73 — When can outward behavior predict the next geometry? (assistant proposal)
+
+Fix a context and an interval. In a finite real linear chart let $\lvert z\rangle$ encode the episode, $P$ read its outward displacement, and $B$ read its contribution to the next geometry relative to a shared baseline. A coordinate of that geometry might be the margin from R71-C1. Assume the full chart for the following equivalence.
+
+**Proposition.** A linear map $F$ on the image of $P$ reconstructs the update from displacement alone exactly when
+
+$$
+B=FP \quad\Longleftrightarrow\quad \ker P\subseteq\ker B.
+$$
+
+**Proof.** Factorization sends every zero-displacement episode to zero update. Conversely define $F(P\lvert z\rangle)=B\lvert z\rangle$. Two representatives of the same displacement differ by a vector in the kernel of $P$, hence by hypothesis in the kernel of $B$. This makes the definition unambiguous and linear. On restricted or nonlinear episode sets the corresponding test is equality of updates for every pair with equal outputs.
+
+**Witness.** Take orthonormal episode coordinates for impulse and restraint. Let
+
+$$
+P=\langle i\rvert-\langle s\rvert,\qquad
+B=\alpha\langle i\rvert+\beta\langle s\rvert.
+$$
+
+Quiet rest and active restraint have respective kets $0$ and $\lvert i\rangle+\lvert s\rangle$. Both give zero displacement. Their next margins differ by $\alpha+\beta$. Holding the impulse fixed and removing restraint instead changes the update by $-\beta$. These contrasts ask different questions. When $\beta=0$ the first contrast can be positive even though restraint contributes nothing to this margin. When $\beta=-\alpha\neq 0$ restraint contributes but the rest comparison misses it. Cancellation in one measured margin need not erase a change elsewhere in the geometry.
+
+**Probe.** Compare quiet rest, an impulse allowed to proceed, active restraint and externally blocked movement under a common later opportunity. Establish readiness separately before attributing any effect to restraint. An external block may itself alter the later state. Without matching that effect or measuring it separately, attribution remains unresolved. The model predicts neither inevitable depletion nor inevitable practice gains. See [Choice as Filter, §10](../../applications/choice_as_filter_v0_1_0.md) for the distinction between control and realization depth.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -1671,9 +1702,8 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
 
-- A73: affective action-readiness versus actual selection, implementation and execution.
 - A74: choice as transformation of a possibility landscape, with discrete choices as a possible coarse-grained representation; separate control depth and realization depth.
 - A75: locally informative sensor versus globally governing policy; distinguish a proposition's truth from adequacy of a policy based on it.
 - A76: developmental nonstationarity of the learning substrate and its interaction with acquired geometry.
