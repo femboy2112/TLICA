@@ -2404,7 +2404,7 @@ Author (2026-12-16)
 
 **Proposed preservation of the frozen account.** Let $t$ order substrate events from an external modeling perspective. If the first experiencing event exists as a distinct event at $\tau$, start the I-indexed clock there. In a shared discrete step convention $k=t-\tau$ is defined as lived time only for $t\geq\tau$. Earlier substrate history can shape the initial conditions at $k=0$ without assigning earlier experiences to the I. A gradual transition would require a different onset convention. This extension preserves the bare anchor in [File 2, §4.6](../../foundation/2_access_and_development.md) if accumulated dispositions can be distinguished from the near-empty lived profile. It does not demonstrate that distinction biologically.
 
-**Unresolved typing issue.** File 2 §§4.2–4.4 uses the I's own frame as consistency standard for Mode C. The author used “raw mode C” in A32-C8. A candidate pre-experiential operation could integrate a pattern against an existing substrate organization without anyone yet feeling that it belongs to them. Whether this is the same operation at two descriptive levels or a precursor of Mode C remains open. No revision of the frozen definition follows automatically.
+**Question prior to A32-C10.** File 2 §§4.2–4.4 uses the I's own frame as consistency standard for Mode C. The author used “raw mode C” in A32-C8. A candidate pre-experiential operation could integrate a pattern against an existing substrate organization without anyone yet feeling that it belongs to them. Whether this is the same operation at two descriptive levels or a precursor of Mode C remains open. No revision of the frozen definition follows automatically.
 
 ### R32-C9 — Inherited structure without earlier first-person judgments (assistant proposal)
 
@@ -2417,6 +2417,51 @@ $$
 Two developmental histories with terminal matrices $D$ and $D'$ give identical initial readouts on every cue exactly when $J(D-D')=0$. This follows by testing all basis kets. For $J=(1,0)$ the column vectors $(1,0)^T$ and $(1,1)^T$ are initially indistinguishable. A later readout $(0,1)$ distinguishes them if the stored distinction survives. Thus a sparse initial readout can coexist with accumulated structure. This is a model of inheritance conditional on experience, not an explanation of why experience occurs.
 
 **Onset countermodels.** Fix a substrate trajectory with a measured organization score taking successive values $0,1,2,3$. Give two models the same dynamics and observable response $B_t\lvert s_t\rangle$. In one model the onset label first holds at score one, in the other at score three. If the score, state and response maps are shared and the label has no independently specified effect, every predicted response agrees while the models disagree on the middle two states. The conclusion is restricted to that observation family. An onset rule needs an independently defended link from organization to experience. Merely measuring a change in integration or observing a cry cannot supply that link in this construction. The example does not assert that experience is causally inert.
+
+## 1J. A32-C10 — Raw Mode C and material caring
+
+Questions put to the author
+
+> Would you say that raw Mode C is fundamentally a process of causal integration through resonance with existing substrate geometry, which operates before subjective experience and subsequently manifests within consciousness as positive identification?
+>
+> And that the earliest form of caring is consequently a material differential in how the developing substrate responds to the continuation, alteration or removal of configurations with which it has already become coupled?
+
+Author (2026-12-16)
+
+> Bingo to both
+
+**Author commitment within the developmental hypothesis.** A32-C10 resolves the intended relation in §1I. Raw Mode C integrates through resonance with existing substrate geometry before there is an experiencing I. Positive identification is its manifestation within experience. The earliest caring is a material differential toward configurations already coupled to that substrate. No reflective judgment, explicit self-description or pre-existing feeling is required at that earlier level. This supplies a proposed origin for §1G's coupling without assuming a populated matrix of explicit preferences at birth.
+
+**Preservation map.** Keep [File 2, §§4.2–4.6](../../foundation/2_access_and_development.md) for the anchored account. Before the anchor, the substrate's organization supplies the compatibility reference. After emergence the I's own frame supplies the lived consistency standard. Later Mode B can take aspects of the resulting geometry as objects of attention. The three distinctions concern integration, experience and reflective access. They need not define three abrupt switches. A03's feedback proposal and A16's felt differential remain distinct. No proof of the emergence of experience or assignment of full PtCns to a pre-experiential substrate follows.
+
+### R32-C10 — Isolating the effect of acquired coupling (assistant proposal)
+
+Take a unit feature ket $\lvert x\rangle$ in a local real Euclidean chart. Use an orthogonal projector $P$ onto currently supported feature directions as one possible resonance rule, with $r=\langle x\mid P\mid x\rangle$. Thus $0\leq r\leq 1$. For a fixed learning window and $0<\eta<1$, let the strength of a new association satisfy
+
+$$
+w_0=0,\qquad w_{t+1}=w_t+\eta r(1-w_t).
+$$
+
+Subtracting from one and iterating gives $w_N=1-(1-\eta r)^N$. Here the pre-existing geometry selects a learning rate. Zero overlap prevents acquisition by this route. Positive overlap does not establish favorable valence. A fixed projector cannot explain how genuinely new supported directions arise. Also, asymptotic saturation is identical for all positive overlaps, so a late measurement alone can obscure the early rate differences.
+
+**Four-cell test.** Let $h=1$ denote a history with the association acquired and $h=0$ a matched history without it. Let $u=1$ denote continuation and $u=0$ removal of the same configuration. Model the response ket by
+
+$$
+\lvert Y_{hu}\rangle=\lvert b\rangle+h\lvert m\rangle+u\lvert s\rangle
++hu\,w_N\lvert v\rangle.
+$$
+
+Here $m$ is a general history effect, $s$ a direct response to presence, and $v$ a declared response direction. The four observations give
+
+$$
+\lvert D\rangle=(\lvert Y_{11}\rangle-\lvert Y_{10}\rangle)
+-(\lvert Y_{01}\rangle-\lvert Y_{00}\rangle)
+=w_N\lvert v\rangle.
+$$
+
+Direct subtraction cancels both additive effects. A large response to removal can occur with $D=0$ when the direct effect is large. Conversely with $s=-w_N v$ the coupled system shows no visible contrast in that channel, yet the comparison with the uncoupled history reveals a nonzero interaction. For a graded alteration replace $u$ by the retained fraction. The linear model predicts half the full contrast at half retention, a separately testable restriction.
+
+**Boundary.** The contrast identifies history-dependent sensitivity under matched inputs. A learned detector can pass it. A thermostat with a learned baseline can pass it. Neither witness decides whether all such sensitivities count as primitive caring or whether a further consequence for the substrate's own organization is required. History-dependent sensory adaptation can also mimic the proposed route. A missing cell, unmatched presentation or changed readout prevents attribution to the stated mechanism. This is a formal comparison, with no developmental data and no test for subjective experience.
 
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
@@ -2524,7 +2569,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1I preserve A32-C2 through A32-C9. A32-C9 locates substrate organization before first experience. Clarify the relation of raw Mode C to the anchored operation before changing Phase 0. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1J preserve A32-C2 through A32-C10. A32-C10 identifies positive identification as the conscious manifestation of raw Mode C. The boundary between material caring and mere detection remains open. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
