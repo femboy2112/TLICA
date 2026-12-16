@@ -2315,6 +2315,55 @@ $$
 
 **Asymmetry with §1A.** The love model asks how a continuation becomes part of what the I preserves. The hate model asks how a boundary process can stay active without settling. Reversing the sign of the imprint in §1A supplies neither the three exit tests nor recurrent appraisal. A common space of orientations therefore supports different developmental mechanisms. The construction is conditional and has no empirical calibration.
 
+## 1G. A32-C7 — Caring as the primitive coupling
+
+Questions put to the author
+
+> Would you say that caring, in the most technically primitive sense, is the acquisition of directional constitutive significance toward something, with love and hatred emerging as different orientations of that caring?
+>
+> And consequently, that the fundamental opposite of caring is indifference, while love and hatred occupy opposing orientations within the larger geometry of caring?
+
+Author (2026-12-16)
+
+> Yes, caring is the primitive coupling
+
+**Author commitment.** Place caring upstream of primal love and primal hatred in this account. Its technical sense concerns how something matters to an I. It can include antagonistic significance. Indifference contrasts with caring. No particular metric, biological implementation or claim that every causal interaction constitutes caring follows from the answer.
+
+**Dependency correction.** [Differentiated Affect §§3–4](../../applications/differentiated_affect_v1_0_2.md) develops the exposition from structural love toward the broader affect taxonomy. For this reconstruction start instead with caring, ask which aspect matters and in which direction, then ask what history of integration or unresolved opposition develops. Keep the legacy distinction between caring for a patient and incorporating that patient as a constitutive extension. A role commitment can make a patient's welfare significant without making the patient part of the agent's own continuation. Likewise a coupling may persist without current activation (A40). An episode of affect still needs the perturbation criterion of §4.1. Whether the same primitive accounts for all substrate-driven affect is open.
+
+### R32-C7 — Why a single signed score cannot detect indifference (assistant proposal)
+
+Fix one I, one context and a finite vocabulary of represented possibilities. Each basis ket names a specified change, with orientation declared in advance. A column may concern a person flourishing, an injury recurring or a proof becoming available. Define a candidate nonnegative matrix of significance
+
+$$
+C_I=\sum_j\left(p_j\lvert +\rangle+n_j\lvert -\rangle\right)\langle j\rvert.
+$$
+
+The upper row records support for actualization and the lower row opposition. These are two questions about the same represented change. They do not by themselves certify recognition of shared being, perceived fundamental incompatibility or the developed predicates of §§1A and 1F. No inference from a mere detector response, accurate model or benevolent action to a particular column is valid without a measurement model.
+
+For one column, assume a common calibrated scale and define two readouts
+
+$$
+c_j=(\langle +\rvert+\langle -\rvert)C_I\lvert j\rangle,\qquad
+v_j=(\langle +\rvert-\langle -\rvert)C_I\lvert j\rangle.
+$$
+
+Then $c_j\geq\lvert v_j\rvert$ and $c_j=0$ exactly when both entries vanish. Moreover
+
+$$
+p_j=\frac{c_j+v_j}{2},\qquad
+n_j=\frac{c_j-v_j}{2},\qquad
+c_j-\lvert v_j\rvert=2\min(p_j,n_j).
+$$
+
+These identities follow by adding and subtracting the two rows. The last quantity measures simultaneous opposing contributions in this encoding. For any fixed signed result $v$, the pairs $(\max(v,0)+t,\max(-v,0)+t)$ for $t\geq0$ exhaust its nonnegative realizations. Thus even an exactly known net sign and magnitude leaves the underlying involvement unbounded unless a scale limit is supplied. The proposed sum is neither an ethical score nor an identification with the existing identity coordinate $\rho$.
+
+**A different ambiguity survives both readouts.** Write $Y=G C_I X$ for accessible observations in a linear regime, where columns of $X$ are known input probes and $G$ maps significance to measured responses. With a right inverse for $X$ and a left inverse for $G$, multiplying by those inverses recovers $C_I$. If a frame blocks the response entirely, $G=0$ yields identical records for every coupling. Even two available readouts cannot detect significance toward a possibility never probed. A zero column describes indifference only within the declared representation. Silence, restraint, exhaustion and lack of access remain live rivals to an inference of indifference from behavior.
+
+**Control for the parent example.** The record $(1,1)$ toward one change and the record $(0,0)$ both give a zero signed score. In contrast, support for a child's flourishing and opposition to repeated theft belong in different columns. Summing across those columns can manufacture apparent conflict even when the two aims are mutually compatible. Compare helping the child regain autonomy while preventing another theft with an alternative that changes only access to money. Separate the predicted effects, what the parent believes and what the parent can do before interpreting any response.
+
+**Boundary.** This representation imports a choice of features, nonnegativity and additivity. It does not derive a scale of caring or show that a previously indifferent I cannot acquire a new coupling. The question of how new significance first arises is distinct from §1D's reinforcement of an existing overlap.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2421,7 +2470,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1F develop conditional correspondences and preserve A32-C2 through A32-C6. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1G preserve A32-C2 through A32-C7. Begin the dependency reconstruction with caring in §1G, then recover the oriented relations and their developed regimes. The technical hate predicate remains scoped to §8.5 of Differentiated Affect. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
