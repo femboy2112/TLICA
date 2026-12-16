@@ -2182,6 +2182,58 @@ Its determinant is $\beta-\alpha$. If the rates differ, the two observations rec
 
 **Discriminator.** Hold expected access fixed while changing credible evidence of the other's flourishing, then reverse the comparison. Record both directional reports and pleasure separately. A comforting message that changes both expectations confounds the test. A scalar trace cannot by itself establish love, a particular emotion, or a moral obligation to feel it. The decay model is illustrative and has no empirical calibration here.
 
+## 1D. A32-C4 — Shared constitutive significance beyond other I's
+
+Questions put to the author
+
+> Would you say that primal love is fundamentally the recognition of shared constitutive significance, regardless of whether the object of love is itself an experiencing I?
+>
+> For example, when you love mathematics, is there a sense in which you recognize something of your own fundamental being in the structure of mathematical truth, such that participating in its discovery and actualization becomes an expression of your own continued being?
+
+Author (2026-12-16)
+
+> absolutely
+
+**Confirmed scope.** The object need not be an experiencing I. The mathematical example concerns recognition and participation. The author has not settled the ontology of mathematical objects by this answer. [Differentiated Affect, §3](../../applications/differentiated_affect_v1_0_2.md) already includes non-conscious objects and unrequited love. A32-C4 carries that scope back to the proposed primal relation. Preserve A31's independent anchor for another person and A80's distinction between collective dynamics and a collective subject.
+
+### R32-C4 — What exactly is continued? (assistant proposal)
+
+Separate the referent, a valued realization and the lover's access to that realization. The distinction can be tested by changing one while holding another fixed.
+
+| Referent | Candidate valued realization | Contrast with access or possession |
+| --- | --- | --- |
+| Another person | Their continued life and flourishing on their own terms | They flourish elsewhere |
+| A craft | The practice lives on through skilled work | An apprentice carries it forward after the teacher retires |
+| A mathematical truth | A valid proof becomes understood, checked or transmitted | Someone else supplies the proof and receives the credit |
+| A place | The valued features of the place persist | The lover cannot return |
+
+For a fixed theorem in a fixed formal setting, losing the only known proof can disrupt human access without changing the proposition's truth value. A false conjecture supplies the reverse test. Its refutation can damage attachment to a favored description while advancing the pursuit of truth. Someone may also love the personal act of doing mathematics. Losing that participation then matters in its own right. These contrasts locate different possible objects of concern. They are not purity tests.
+
+### A candidate mechanism for the destination of imprinting
+
+Section 1A stipulated a core write. Can its direction arise from a more general update? Fix a finite real feature chart for one I. Let $P$ project orthogonally onto features already constitutive before this relation develops. Declare these features using independent prior evidence. Let $\lvert X\rangle$ be a unit input cue in a separate space. Let $\lvert h_t\rangle$ encode what the I experiences as significant in an encounter, using the same feature chart as $P$. The chart must retain source and direction of concern. Mere surface resemblance, frequency or arousal cannot identify it.
+
+Assume a generic association update for completed encounters, with $W_0=0$ and $0<\eta<1$,
+
+$$
+W_{t+1}=(1-\eta)W_t+\eta\lvert h_t\rangle\langle X\rvert.
+$$
+
+No special destination is selected by the update. Applying $P$ and evaluating on the cue gives, by iteration,
+
+$$
+P W_N\lvert X\rangle
+=\eta\sum_{t=0}^{N-1}(1-\eta)^{N-1-t}P\lvert h_t\rangle.
+$$
+
+For a fixed feature ket $h$ let $m=\lVert P\lvert h\rangle\rVert$. The core response has magnitude $m[1-(1-\eta)^N]$. For a positive deletion threshold $d$ it exceeds $d$ in finite time exactly when $m>d$. Equality at the limit never crosses a strict threshold. The result permits a reward component alongside the core component. With $m=0$ repetition alone never creates core coupling in this fixed chart.
+
+**Reduction to §1A.** For $m>0$ choose the unit core direction $P\lvert h\rangle/m$. The projected imprint is the §1A weight times $m$ in this direction. If routine feedback and avoided-loss valuation both use this projected magnitude, replace $g,b$ by $gm,bm$ in §1A and test $mw_t>d$. The earlier coherence estimate applies when its perturbation bound is verified for the full update. No step requires a return message from $X$. A person can supply a second, independently grounded update, allowing §1B reciprocity.
+
+**Failure witness.** Constant projected strength does not suffice if directions change. Let $P\lvert h_t\rangle=(-1)^t\lvert u\rangle$ for a unit core ket. The projected imprint alternates in sign with limiting magnitude $\eta/(2-\eta)$ by the alternating geometric sum. At $\eta=1/4$ this is $1/7$, versus one for aligned encounters. This tests the assumption of a common direction. Do not assign opposite signs to grief and joy on distinct coordinates merely because their hedonic tones differ (A32-C3).
+
+**Boundary.** The calculation derives where an associative update lands given prior geometry and encounter encoding. It does not derive recognition itself or establish that any overlap is love. An identity-threatening rival can be repeatedly encoded in constitutive coordinates. To test the interpretation, distinguish concern for the referent's realization from concern for one's status, control or protection. A fixed prior projector also misses cases where the encounter helps form a new constitutive direction. No general necessity claim follows.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2288,7 +2340,7 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1C develop the conditional correspondence and preserve A32-C2 and A32-C3 on recognition, reward and pleasure. General recovery remains open.
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. A81-C1 affirms the positive duty in the comfort case and leaves genuine time-constrained conflicts open. A81-C2 distinguishes situated justification from outcome and repair. A81-C3 confirms responsibility for becoming as an ideal. Sections 1A–1D develop the conditional correspondence and preserve A32-C2 through A32-C4 on recognition, reward, pleasure and nonperson objects. General recovery remains open.
 
 A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
