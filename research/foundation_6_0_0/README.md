@@ -1941,6 +1941,43 @@ At zero coupling the initial differences are frozen. At half coupling their norm
 
 **Boundary.** The contraction excludes spontaneous growth of disagreement in this averaging model. Reproducible growth under the declared conditions would refute its adequacy. The ocean analogy motivates a question about amplification but does not supply a mechanism for it.
 
+### A81 — Dual fidelity through transformation, with an ethical limit
+
+Questions put to the author
+
+> Would you say that mature integration consists in simultaneously respecting the reality of one's own constitutive being and the reality of external causal constraints, while participating in the transformation of both wherever possible?
+>
+> And that the highest expression of this integration involves becoming increasingly capable of remaining authentically oneself *through transformation*, even when preserving one's previous configuration becomes impossible?
+
+Author (2026-12-16)
+
+> i mean, yes to both. with the added caveat that mature integration can never mean tolerating atrocity/human rights violation shaped phenomena
+
+**Author commitment.** Both affirmations are conditional on the explicit exclusion above. Preserve it as a normative limit on what the theory calls mature integration. Neither successful adaptation nor an enduring social equilibrium licenses an inference of ethical maturity. This limit is not derived from the dynamics of PtCns or PCE. It supplies no legal test for classifying particular events.
+
+**Interpretation awaiting clarification.** Distinguish recognizing that a violation occurs, being forced to endure it, accepting it as permissible, and having the power to oppose it. A69 concerns accepting the reality of a loss. A73 shows why outward stillness alone cannot identify an internal stance. A78 distinguishes an unavailable route from one the I can construct. A80 permits a stable social pattern without conferring moral authority on it. See also [Shared Reality, Divergent Maps](../../applications/shared_reality_divergent_maps_v0_2_0.md) on retaliation risk and [Agency Architecture, §9](../../applications/agency_architecture_v0_3_0.md) on role, capacity and repair. The extent of any positive duty when a person can intervene remains open.
+
+#### R81 — When appearance cannot certify a normative judgment (assistant proposal)
+
+Let $H$ consist of histories with context, available options, risks, roles and responses. Let $P$ retain only visible acts. For this candidate test suppose $N$ flags whether a history crosses the author's exclusion. Its meaning needs ethical specification independent of $P$. Write $M$ for histories judged mature. Then the exclusion requires
+
+$$
+M\subseteq\{h\in H:N(h)=0\}.
+$$
+
+This is a necessary condition only. If classification is unresolved, withhold certification. A feasible set containing no certified option gives no reason by itself to assign fault to the person facing it.
+
+**Conditional witness.** Consider a person silenced under credible threat and a person with authority who silently endorses the same violation. Suppose a proposed interpretation distinguishes their stances. On the two basis histories take the same visible code for silence and different exclusion flags,
+
+$$
+P=\begin{pmatrix}1&1\end{pmatrix},\qquad
+N=\begin{pmatrix}0&1\end{pmatrix}.
+$$
+
+The difference of their basis kets vanishes under $P$ but survives under $N$. By R73 no readout of silence alone recovers this distinction. The example tests a classification rule. It does not infer endorsement from power, establish the first person's maturity, or fix an obligation to take personal risks.
+
+**Why the limit matters.** If an optimizer maximizes a real adaptation score minus a fixed finite penalty for crossing the exclusion, an excluded history wins whenever its score advantage exceeds that penalty. This is a counterexample for unrestricted score scales. For a bounded score a penalty exceeding the full range suffices when an admissible option exists. Either way the empty admissible set requires separate handling. Excluding a history from the ideal does not tell us which alternative was feasible or who was responsible.
+
 ## 2. Mathematical realization candidates (not accepted foundation axioms)
 
 These are assistant-developed representations from the dialogue. Each needs domains, preservation of existing meaning, and appropriate empirical tests. Do not infer physical quantum mechanics from the notation.
@@ -2047,11 +2084,9 @@ Other candidate constructions from the initial review (not part of the author-ap
 
 ## 4. Current frontier — next dialogue, not yet accepted
 
-A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 is next. An application-paper inventory (all 21 Markdown paths on main at the frozen baseline, including historical drafts and Stickman) surfaced the following provisional interrogation candidates; these are research questions rather than accepted atoms or claims of irreducibility:
+A70 is author-confirmed as a developmental ideal, not as a universal psychological condition. A32-C1 is an author-confirmed clarification: primal love is the proposed more general relation; the existing three-condition structural definition fits colloquial love and should be recovered by an appropriate correspondence limit. The proof of recovery is an open research obligation, not an accepted theorem. A71-C1 clarifies context-dependent authorization. A72 records accountability without intrinsic punitive desert. A73 confirms active restraint as an actualization. A74 confirms choice under pressure and slack. A75-C1 confirms both sequence and authority. A76 confirms changing substrate and possible adaptation lag. A77 records present orientation and internal imprint. A78 confirms orientation without guaranteed arrival. A79 confirms purpose-relative reconstruction under residual uncertainty. A80 confirms emergent collective dynamics and reciprocal shaping. A81 confirms dual fidelity through transformation subject to an explicit ethical limit. Clarify whether non-toleration entails a positive duty where meaningful action is available and how constraints enter that standard.
 
-- A81: dual-fidelity integration of self and real external constraint without assimilation or suppression.
-
-These numbering assignments may change if the author revises a question or identifies a consequence of accepted atoms rather than a new root commitment. After this set, prioritize a preservation/reduct audit across the existing foundation, current atoms and application papers, the primal-to-colloquial love correspondence, mathematical unification, explicit countermodels, and release-gated consolidation. A target of 80–85 reviewed atoms is a planning heuristic, not an acceptance criterion. Ask one atom at a time, record exact confirmation or qualification, and do not manufacture assent.
+A00–A81 are 82 numbered author records, not 82 independent axioms. Preserve the clarifications alongside them. The next consolidation tasks are the primal-love correspondence, dependency and preservation audit, application regressions and release-gated review. No release decision is implied.
 
 Following that: recover probe weighting and verification depth, the distinction between perceived and actual pressure, the emergence of reflexive versus automatic operation, consistency versus continuation under conflict, and the mathematical conditions under which a Hilbert representation is warranted. Check the original foundation's persistence, contact/source conventions, modes, other minds and both prerogatives against the atomic ledger before proposing release.
 
